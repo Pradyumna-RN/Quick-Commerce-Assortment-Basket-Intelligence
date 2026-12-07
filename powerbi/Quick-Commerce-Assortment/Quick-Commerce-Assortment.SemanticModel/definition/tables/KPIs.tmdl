@@ -1,13 +1,13 @@
 table KPIs
 	lineageTag: e0590a2e-a348-5af0-b6b9-ad2bc9a7c111
 
-	measure 'Orders' = MAX(KPIs[Orders])
+	measure 'Total Orders' = MAX(KPIs[Orders])
 		formatString: #,0
-		lineageTag: 7a40822d-1693-5c2e-a9d6-4be832fa485f
+		lineageTag: ece4db41-a87e-525d-a367-a398fd678eac
 
-	measure 'Customers' = MAX(KPIs[Customers])
+	measure 'Total Customers' = MAX(KPIs[Customers])
 		formatString: #,0
-		lineageTag: e07b0c5b-3b12-52fa-b39f-a8270402c508
+		lineageTag: 4947e376-9d1a-569d-8e70-003b5e3cfa09
 
 	measure 'Avg Basket' = MAX(KPIs[AvgBasket])
 		formatString: 0.00

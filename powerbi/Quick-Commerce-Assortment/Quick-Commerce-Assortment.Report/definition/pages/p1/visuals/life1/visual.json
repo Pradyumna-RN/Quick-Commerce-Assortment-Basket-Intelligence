@@ -42,10 +42,10 @@
                       "Entity": "Lifecycle"
                     }
                   },
-                  "Property": "Avg Basket"
+                  "Property": "Basket by Tenure"
                 }
               },
-              "queryRef": "Lifecycle.Avg Basket",
+              "queryRef": "Lifecycle.Basket by Tenure",
               "nativeQueryRef": "Items",
               "displayName": "Items"
             }
@@ -62,7 +62,7 @@
                     "Entity": "Lifecycle"
                   }
                 },
-                "Property": "Avg Basket"
+                "Property": "Basket by Tenure"
               }
             },
             "direction": "Descending"

@@ -1,9 +1,9 @@
 table Lifecycle
 	lineageTag: 86015717-e3b6-549a-9de9-1b3304ce7611
 
-	measure 'Avg Basket' = SUM(Lifecycle[AvgBasket])
+	measure 'Basket by Tenure' = SUM(Lifecycle[AvgBasket])
 		formatString: 0.00
-		lineageTag: cd0e38bf-05a3-5893-aa53-d814ea3f11f3
+		lineageTag: bef5876e-62ab-5293-84fa-35791c64563a
 
 	measure 'Repeat Share' = SUM(Lifecycle[ReorderPct]) / 100
 		formatString: 0.0%

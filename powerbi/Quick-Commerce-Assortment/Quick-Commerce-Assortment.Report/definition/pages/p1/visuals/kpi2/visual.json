@@ -23,12 +23,12 @@
                       "Entity": "KPIs"
                     }
                   },
-                  "Property": "Customers"
+                  "Property": "Total Customers"
                 }
               },
-              "queryRef": "KPIs.Customers",
-              "nativeQueryRef": "Customers",
-              "displayName": "Customers"
+              "queryRef": "KPIs.Total Customers",
+              "nativeQueryRef": "Total Customers",
+              "displayName": "Total Customers"
             }
           ]
         }

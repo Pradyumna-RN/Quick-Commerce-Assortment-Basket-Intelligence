@@ -23,12 +23,12 @@
                       "Entity": "KPIs"
                     }
                   },
-                  "Property": "Orders"
+                  "Property": "Total Orders"
                 }
               },
-              "queryRef": "KPIs.Orders",
-              "nativeQueryRef": "Orders",
-              "displayName": "Orders"
+              "queryRef": "KPIs.Total Orders",
+              "nativeQueryRef": "Total Orders",
+              "displayName": "Total Orders"
             }
           ]
         }
