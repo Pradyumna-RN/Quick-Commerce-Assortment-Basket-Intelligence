@@ -1,5 +1,7 @@
 # Quick-Commerce Assortment & Basket Analytics
 
+![Dashboard preview](assets/dashboard.png)
+
 **Business question:** a dark store has finite shelf space and finite picker capacity. Which products carry demand, which listings look popular but disappoint, what sells together, and when does demand land? In short — **what should a quick-commerce operator stock, delist and bundle?**
 
 [Open the dashboard](dashboard/index.html) · 3.21M orders · 206k customers · 32.4M order lines · 49,677 products
