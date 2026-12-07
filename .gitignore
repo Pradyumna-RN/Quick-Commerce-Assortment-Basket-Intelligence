@@ -4,3 +4,9 @@ __pycache__/
 .env
 data/raw/
 *.duckdb
+
+**/.pbi/
+**/cache.abf
+**/localSettings.json
+**/editorSettings.json
+**/diagramLayout.json
