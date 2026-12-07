@@ -1,0 +1,81 @@
+table KPIs
+	lineageTag: e0590a2e-a348-5af0-b6b9-ad2bc9a7c111
+
+	measure 'Orders' = MAX(KPIs[Orders])
+		formatString: #,0
+		lineageTag: 7a40822d-1693-5c2e-a9d6-4be832fa485f
+
+	measure 'Customers' = MAX(KPIs[Customers])
+		formatString: #,0
+		lineageTag: e07b0c5b-3b12-52fa-b39f-a8270402c508
+
+	measure 'Avg Basket' = MAX(KPIs[AvgBasket])
+		formatString: 0.00
+		lineageTag: de120a24-b970-5fee-ab9f-10f053ee6be9
+
+	measure 'Reorder Share' = MAX(KPIs[ReorderPct]) / 100
+		formatString: 0.0%
+		lineageTag: 51abfef3-a93c-5d05-89a7-96abdb2fa987
+
+	measure 'Products for 80%' = MAX(KPIs[ProductsFor80])
+		formatString: #,0
+		lineageTag: ecd3d881-da5a-5c74-97f0-b69e6688f385
+
+	column Orders
+		dataType: int64
+		lineageTag: 1f9ba154-68e0-5aff-ae59-dd13221e9f6d
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Orders
+
+	column Customers
+		dataType: int64
+		lineageTag: ddcc48d6-a0b6-5733-abd4-8bf5bddb2400
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Customers
+
+	column OrderLines
+		dataType: int64
+		lineageTag: f398fe80-0c1e-53d5-9df2-e034e83d18ae
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: OrderLines
+
+	column AvgBasket
+		dataType: double
+		lineageTag: 4ca6d974-6b0c-5993-ba39-11c1faa732b2
+		formatString: 0.00
+		summarizeBy: sum
+		sourceColumn: AvgBasket
+
+	column ReorderPct
+		dataType: double
+		lineageTag: fe5c4904-3504-5b13-b277-c462fcd7a018
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: ReorderPct
+
+	column Products
+		dataType: int64
+		lineageTag: 586108df-9232-5344-8a4a-4280af55792a
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Products
+
+	column ProductsFor80
+		dataType: int64
+		lineageTag: 432972bb-edd8-5359-b276-06bc3ca7b371
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: ProductsFor80
+
+	partition KPIs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\KPIs.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Orders", Int64.Type}, {"Customers", Int64.Type}, {"OrderLines", Int64.Type}, {"AvgBasket", type number}, {"ReorderPct", type number}, {"Products", Int64.Type}, {"ProductsFor80", Int64.Type}})
+				in
+				    Typed

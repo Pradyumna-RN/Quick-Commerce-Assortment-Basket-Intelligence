@@ -1,0 +1,38 @@
+table Affinity
+	lineageTag: 8135574b-a4f5-5e7e-ba69-3a66b5228c6b
+
+	column Rank
+		dataType: int64
+		lineageTag: 35d2d090-6f2c-59b0-b292-aeb095d7dda8
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Rank
+
+	column ProductA
+		dataType: string
+		lineageTag: 277b6812-4846-5867-8fab-5279fbcbbc7f
+		summarizeBy: none
+		sourceColumn: ProductA
+
+	column ProductB
+		dataType: string
+		lineageTag: 5eade04a-6261-5604-bda6-ff17b4639481
+		summarizeBy: none
+		sourceColumn: ProductB
+
+	column Lift
+		dataType: double
+		lineageTag: 89717fa2-c785-5216-b8e1-27434b930d7b
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Lift
+
+	partition Affinity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Affinity.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Rank", Int64.Type}, {"ProductA", type text}, {"ProductB", type text}, {"Lift", type number}})
+				in
+				    Typed

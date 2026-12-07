@@ -1,0 +1,38 @@
+table KeepList
+	lineageTag: 65fdd159-5e03-56cc-b2a8-47ebb1f6cb3b
+
+	column Department
+		dataType: string
+		lineageTag: c503a91c-7b13-565d-ac77-e3ed116e9d05
+		summarizeBy: none
+		sourceColumn: Department
+
+	column ProductName
+		dataType: string
+		lineageTag: 24e8e601-9337-5fef-a599-6adb670093a4
+		summarizeBy: none
+		sourceColumn: ProductName
+
+	column Lines
+		dataType: int64
+		lineageTag: b4a4e4e1-92b2-5099-9a5f-e0a49a60412b
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Lines
+
+	column ReorderPct
+		dataType: double
+		lineageTag: 4aae211d-ea15-5266-aa7f-c4307cf935a5
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: ReorderPct
+
+	partition KeepList = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\KeepList.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"ProductName", type text}, {"Lines", Int64.Type}, {"ReorderPct", type number}})
+				in
+				    Typed

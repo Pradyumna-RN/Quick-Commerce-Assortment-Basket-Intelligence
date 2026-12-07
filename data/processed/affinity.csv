@@ -1,0 +1,21 @@
+product_a,product_b,department,pair_orders,orders_a,orders_b,support_pct,lift
+Frozen Organic Wild Blueberries,Organic Whole Strawberries,frozen,6763,29905,31445,0.21,23.12
+Sparkling Lemon Water,Lime Sparkling Water,beverages,8546,32788,46546,0.266,18.0
+Pure Sparkling Water,Sparkling Lemon Water,beverages,3925,28884,32788,0.122,13.32
+Lime Sparkling Water,Sparkling Water Grapefruit,beverages,13284,46546,75886,0.413,12.09
+Sparkling Lemon Water,Sparkling Water Grapefruit,beverages,9224,32788,75886,0.287,11.92
+Pure Sparkling Water,Lime Sparkling Water,beverages,4004,28884,46546,0.125,9.57
+Jalapeno Peppers,Bunched Cilantro,produce,5758,42561,45530,0.179,9.55
+Soda,Clementines,beverages,3275,35791,30843,0.102,9.54
+Organic Black Beans,Organic Garbanzo Beans,canned goods,3373,38001,30055,0.105,9.49
+Pure Sparkling Water,Sparkling Water Grapefruit,beverages,6273,28884,75886,0.195,9.2
+Clementines,Hass Avocados,produce,4038,30843,50221,0.126,8.38
+Orange Bell Pepper,Red Peppers,produce,5193,39188,55280,0.162,7.71
+Green Bell Pepper,Red Peppers,produce,6742,55484,55280,0.21,7.07
+Bunched Cilantro,Red Onion,produce,4267,45530,43009,0.133,7.01
+Organic Red Bell Pepper,Green Bell Pepper,produce,6828,57485,55484,0.212,6.88
+Organic Carrot Bunch,Organic Small Bunch Celery,produce,4875,35820,68091,0.152,6.43
+Jalapeno Peppers,Organic Cilantro,produce,5840,42561,69524,0.182,6.34
+Clementines,Raspberries,produce,3503,30843,57640,0.109,6.33
+Limes,Bunched Cilantro,produce,12491,140627,45530,0.389,6.27
+Organic Extra Firm Tofu,Organic Garbanzo Beans,deli,1669,29124,30055,0.052,6.13

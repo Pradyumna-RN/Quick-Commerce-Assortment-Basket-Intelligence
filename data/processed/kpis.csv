@@ -1,0 +1,2 @@
+orders,customers,order_lines,avg_basket_size,reorder_line_pct,avg_days_between_orders
+3214874,206209,32434489,10.09,58.97,11.1

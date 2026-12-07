@@ -1,0 +1,39 @@
+table Hours
+	lineageTag: 6f0d9676-8eaa-5a90-bfe2-c9f40b27bc8c
+
+	column Day
+		dataType: string
+		lineageTag: b53d07d0-bd8e-570b-8efb-318a8e47f476
+		summarizeBy: none
+		sourceColumn: Day
+
+	column DayNum
+		dataType: int64
+		lineageTag: a8da4ef1-1b30-56b6-8023-e889c5a907ff
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: DayNum
+
+	column Hour
+		dataType: int64
+		lineageTag: 95774703-1a6e-5ecc-baef-a03a342714d2
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Hour
+
+	column Orders
+		dataType: int64
+		lineageTag: a290caa0-8cdd-5bbf-adf1-3518edde74b7
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Orders
+
+	partition Hours = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Hours.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Day", type text}, {"DayNum", Int64.Type}, {"Hour", Int64.Type}, {"Orders", Int64.Type}})
+				in
+				    Typed

@@ -1,0 +1,37 @@
+table Basket
+	lineageTag: 78bbc71c-10a9-5d3f-bc9d-a46bb8a168e8
+
+	measure 'Share of Orders' = SUM(Basket[PctOrders]) / 100
+		formatString: 0.0%
+		lineageTag: 3de09db0-a072-52be-a00b-eaeb94cf9a17
+
+	column BasketSize
+		dataType: int64
+		lineageTag: c9d88ca1-ead7-5ca8-a5f0-1c16267d0aa9
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: BasketSize
+
+	column Orders
+		dataType: int64
+		lineageTag: a996310a-bfc5-5619-8b0c-573fb7c498d9
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Orders
+
+	column PctOrders
+		dataType: double
+		lineageTag: 3a23dfc0-a1e5-5d19-aabe-be627d91235a
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: PctOrders
+
+	partition Basket = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Basket.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"BasketSize", Int64.Type}, {"Orders", Int64.Type}, {"PctOrders", type number}})
+				in
+				    Typed

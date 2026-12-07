@@ -1,0 +1,1095 @@
+department,product_name,lines,orders,customers,reorder_pct,lines_per_order
+dairy eggs,Whole Organic Omega 3 Milk,9108,9108,1273,86.02,1.0
+dairy eggs,Organic Lactose Free Whole Milk,8477,8477,1195,85.9,1.0
+dairy eggs,"Milk, Organic, Vitamin D",20198,20198,2942,85.43,1.0
+dairy eggs,Organic Reduced Fat Milk,35663,35663,5325,85.07,1.0
+dairy eggs,Goat Milk,5185,5185,778,85.0,1.0
+produce,Banana,472565,472565,73956,84.35,1.0
+dairy eggs,Organic  Whole Milk,9842,9842,1563,84.12,1.0
+dairy eggs,Organic Lowfat 1% Milk,14869,14869,2381,83.99,1.0
+dairy eggs,Organic Reduced Fat Omega-3 Milk,5159,5159,834,83.83,1.0
+dairy eggs,"Organic Milk Reduced Fat, 2% Milkfat",12737,12737,2070,83.75,1.0
+dairy eggs,Organic Low Fat Milk,8438,8438,1398,83.43,1.0
+produce,Bag of Organic Bananas,379450,379450,63537,83.26,1.0
+dairy eggs,Organic Fat Free Milk,26591,26591,4472,83.18,1.0
+dairy eggs,Organic Whole Milk,137905,137905,23395,83.04,1.0
+dairy eggs,0% Greek Strained Yogurt,13238,13238,2280,82.78,1.0
+dairy eggs,Organic Whole Milk with DHA Omega-3,13528,13528,2428,82.05,1.0
+snacks,Extra Fancy Unsalted Mixed Nuts,9709,9709,1770,81.77,1.0
+dairy eggs,Fat Free Skim Milk,9130,9130,1696,81.42,1.0
+beverages,Italian Sparkling Mineral Water,30937,30937,5764,81.37,1.0
+dairy eggs,Organic Lactose Free 1% Lowfat Milk,7569,7569,1416,81.29,1.0
+dairy eggs,1% Lowfat Milk,14231,14231,2666,81.27,1.0
+beverages,Zero Calorie Cola,8558,8558,1605,81.25,1.0
+beverages,Spring Water,56087,56087,10529,81.23,1.0
+beverages,Pure Sparkling Water,28884,28884,5421,81.23,1.0
+dairy eggs,Unsweetened Almond Milk,6486,6486,1221,81.17,1.0
+dairy eggs,Organic Milk,27992,27992,5279,81.14,1.0
+dairy eggs,Organic Unsweetened Vanilla Almond Milk,15935,15935,3012,81.1,1.0
+dairy eggs,Organic Original Almond Milk,10060,10060,1918,80.93,1.0
+dairy eggs,Lactose Free 2% Reduced Fat Milk,7114,7114,1380,80.6,1.0
+dairy eggs,Organic Reduced Fat 2% Milk,47839,47839,9295,80.57,1.0
+dairy eggs,Yotoddler Organic Pear Spinach Mango Yogurt,6125,6125,1197,80.46,1.0
+dairy eggs,Organic 1% Low Fat Milk,12121,12121,2371,80.44,1.0
+bakery,Organic Honey Sweet Whole Wheat Bread,11705,11705,2309,80.27,1.0
+dairy eggs,Yobaby Organic Plain Yogurt,8337,8337,1660,80.09,1.0
+dairy eggs,Organic Whole Grassmilk Milk,15459,15459,3114,79.86,1.0
+dairy eggs,Half And Half Cream,6281,6281,1265,79.86,1.0
+dairy eggs,"Milk, Reduced Fat, 2% Milkfat",7558,7558,1529,79.77,1.0
+produce,Organic Hass Avocado,213584,213584,43453,79.66,1.0
+dairy eggs,Dha Omega 3 Vitamin D Milk,7751,7751,1578,79.64,1.0
+dairy eggs,Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,6281,6281,1289,79.48,1.0
+dairy eggs,Wild Berry Smoothie,8043,8043,1655,79.42,1.0
+dairy eggs,2% Reduced Fat DHA Omega-3 Reduced Fat Milk,13397,13397,2771,79.32,1.0
+dairy eggs,1% Low Fat Milk,8621,8621,1805,79.06,1.0
+dairy eggs,Fresh CA Grown Eggs,10260,10260,2149,79.05,1.0
+beverages,New Orleans Iced Coffee,7011,7011,1471,79.02,1.0
+beverages,100% Raw Coconut Water,37973,37973,8034,78.84,1.0
+dairy eggs,Dha Omega 3 Reduced Fat 2% Milk,10148,10148,2153,78.78,1.0
+dairy eggs,YoKids Squeeze! Organic Strawberry Flavor Yogurt,6807,6807,1470,78.4,1.0
+produce,Baby Cucumbers,14399,14399,3117,78.35,1.0
+snacks,Trail Mix,12068,12068,2625,78.25,1.0
+beverages,Trilogy Kombucha Drink,16791,16791,3656,78.23,1.0
+dairy eggs,Organic Half & Half,76360,76360,16688,78.15,1.0
+beverages,Sparkling Mineral Water,18161,18161,3998,77.99,1.0
+produce,Apples,12575,12575,2780,77.89,1.0
+dairy eggs,Whole Milk,35633,35633,7884,77.87,1.0
+produce,Organic Strawberries,264683,264683,58838,77.77,1.0
+beverages,Soda,35791,35791,8000,77.65,1.0
+dairy eggs,Organic Large Brown Grade AA Cage Free Eggs,32105,32105,7178,77.64,1.0
+dairy eggs,2% Reduced Fat Milk,37091,37091,8303,77.61,1.0
+dairy eggs,Large Alfresco Eggs,40376,40376,9055,77.57,1.0
+dairy eggs,Organic Strawberry Smoothie,11610,11610,2621,77.42,1.0
+dairy eggs,Organic Large Grade AA Brown Eggs,25523,25523,5771,77.39,1.0
+dairy eggs,Organic 2% Reduced Fat Milk,23244,23244,5276,77.3,1.0
+produce,Organic Baby Spinach,241921,241921,55037,77.25,1.0
+beverages,Enlightened Organic Raw Kombucha,7007,7007,1600,77.17,1.0
+beverages,Sparkling Water Grapefruit,75886,75886,17373,77.11,1.0
+dairy eggs,Grassmilk 2% Reduced Fat Milk,5049,5049,1159,77.04,1.0
+beverages,Electrolyte Enhanced Water,20735,20735,4771,76.99,1.0
+dairy eggs,Skim Milk,14289,14289,3291,76.97,1.0
+deli,Tuna Salad,6044,6044,1392,76.97,1.0
+dairy eggs,Organic Large Brown Eggs,14255,14255,3284,76.96,1.0
+produce,Organic Raspberries,137057,137057,31648,76.91,1.0
+dairy eggs,Goo Berry Pie Probugs Kefir,6187,6187,1429,76.9,1.0
+dairy eggs,Fat Free Milk,29345,29345,6786,76.88,1.0
+beverages,Organic Orange Juice,9403,9403,2184,76.77,1.0
+deli,Avocado Roll,5885,5885,1368,76.75,1.0
+beverages,Organic Raw Kombucha Gingerade,20707,20707,4827,76.69,1.0
+snacks,Milk Chocolate Almonds,5019,5019,1173,76.63,1.0
+produce,Packaged Grape Tomatoes,13355,13355,3122,76.62,1.0
+dairy eggs,Organic Greek Whole Milk Blended Vanilla Bean Yogurt,9417,9417,2205,76.58,1.0
+produce,Bananas,5140,5140,1205,76.56,1.0
+dairy eggs,Organic Whole String Cheese,59676,59676,14037,76.48,1.0
+dairy eggs,Reduced Fat 2% Milk,17320,17320,4074,76.48,1.0
+dairy eggs,Organic Vanilla Almond Milk,11621,11621,2738,76.44,1.0
+beverages,Alpine Spring Water,10603,10603,2505,76.37,1.0
+dairy eggs,Mild Cheddar Cheese Sticks,11339,11339,2696,76.22,1.0
+snacks,Corn Chips,8566,8566,2038,76.21,1.0
+dairy eggs,Half & Half,69217,69217,16489,76.18,1.0
+dairy eggs,Vanilla Skyr Style Yogurt,8910,8910,2122,76.18,1.0
+produce,Organic Large Extra Fancy Fuji Apple,75165,75165,17964,76.1,1.0
+dairy eggs,2% Reduced Fat Organic Milk,16356,16356,3912,76.08,1.0
+produce,Clementines,30843,30843,7413,75.97,1.0
+beverages,Purified Water,10998,10998,2648,75.92,1.0
+beverages,Natural Spring Water,19518,19518,4716,75.84,1.0
+produce,Organic Avocado,176815,176815,42771,75.81,1.0
+dairy eggs,Organic Unsweetened Almond Milk,57895,57895,14020,75.78,1.0
+beverages,Natural Artesian Water,13727,13727,3342,75.65,1.0
+snacks,Peanut Butter Bar,5345,5345,1304,75.6,1.0
+dairy eggs,Organic Vanilla Soymilk,5294,5294,1296,75.52,1.0
+dairy eggs,Organic Strawana Probugs Kefir,6318,6318,1550,75.47,1.0
+dairy eggs,Total 2% Lowfat Greek Strained Yogurt with Peach,19908,19908,4887,75.45,1.0
+dairy eggs,Unsweetened Almondmilk,49569,49569,12226,75.34,1.0
+dairy eggs,Vitamin D Organic Whole Milk,10329,10329,2548,75.33,1.0
+dairy eggs,100% Lactose Free Fat Free Milk,7226,7226,1788,75.26,1.0
+dairy eggs,Organic Plain Whole Milk Yogurt,13732,13732,3404,75.21,1.0
+dairy eggs,Low Fat 1% Milk,8731,8731,2167,75.18,1.0
+dairy eggs,Total 2% Lowfat Greek Strained Yogurt With Blueberry,20758,20758,5165,75.12,1.0
+bakery,Authentic French Brioche,7561,7561,1883,75.1,1.0
+dairy eggs,Total 2% with Strawberry Lowfat Greek Strained Yogurt,29893,29893,7474,75.0,1.0
+dairy eggs,Organic YoKids Very Berry Smoothies,7329,7329,1835,74.96,1.0
+dairy eggs,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,18044,18044,4534,74.87,1.0
+beverages,Cold-Brew Black Coffee,5701,5701,1435,74.83,1.0
+dairy eggs,Cage Free Large White Eggs,9917,9917,2497,74.82,1.0
+deli,Roasted Turkey,10195,10195,2573,74.76,1.0
+deli,Oven Roasted Turkey,11684,11684,2950,74.75,1.0
+bulk,Dried Mango,10150,10150,2567,74.71,1.0
+dairy eggs,Organic YoKids Smoothie Strawberry Banana Lowfat Yogurt,7273,7273,1842,74.67,1.0
+dairy eggs,Non Fat Raspberry Yogurt,16377,16377,4150,74.66,1.0
+beverages,Energy Drink,6461,6461,1637,74.66,1.0
+beverages,Organic Coconut Water,5474,5474,1391,74.59,1.0
+beverages,Sparkling Lemon Water,32788,32788,8385,74.43,1.0
+dairy eggs,Organic Yokids Lemonade/Blueberry Variety Pack Yogurt Squeezers Tubes,6359,6359,1627,74.41,1.0
+produce,Hass Avocados,50221,50221,12856,74.4,1.0
+dairy eggs,Original Pure Creamy Almond Milk,14712,14712,3785,74.27,1.0
+dairy eggs,Icelandic Style Skyr Blueberry Non-fat Yogurt,19257,19257,4957,74.26,1.0
+dairy eggs,Grade A Large Brown Eggs,6388,6388,1645,74.25,1.0
+beverages,Lime Sparkling Water,46546,46546,12008,74.2,1.0
+produce,Mini Seedless Cucumbers,7559,7559,1950,74.2,1.0
+dairy eggs,Reduced Fat Milk 100% Lactose Free,10130,10130,2619,74.15,1.0
+snacks,Original Beef Jerky,6476,6476,1679,74.07,1.0
+produce,Watermelon Chunks,24534,24534,6368,74.04,1.0
+dairy eggs,Organic String Cheese,6196,6196,1610,74.02,1.0
+bakery,100% Whole Wheat Bread,60816,60816,15982,73.72,1.0
+dairy eggs,Total 2% All Natural Low Fat 2% Milkfat Greek Strained Yogurt,14621,14621,3853,73.65,1.0
+dairy eggs,Organic Plain Greek Whole Milk Yogurt,11552,11552,3044,73.65,1.0
+beverages,Smartwater,11504,11504,3040,73.57,1.0
+produce,Large Pineapple Chunks,5485,5485,1452,73.53,1.0
+produce,Apple Honeycrisp Organic,85020,85020,22510,73.52,1.0
+bakery,Gluten Free 7 Grain Bread,8564,8564,2268,73.52,1.0
+dairy eggs,Plain Greek Yogurt,13861,13861,3680,73.45,1.0
+beverages,Sparkling Natural Mineral Water,42934,42934,11434,73.37,1.0
+dairy eggs,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,7223,7223,1924,73.36,1.0
+beverages,Organic Raw Multigreen Kobmbucha,6584,6584,1754,73.36,1.0
+beverages,Diet Coke,6720,6720,1792,73.33,1.0
+produce,Organic Gala Apples,72846,72846,19440,73.31,1.0
+beverages,Freshly Squeezed Orange Juice,6220,6220,1661,73.3,1.0
+snacks,Popcorn,6829,6829,1826,73.26,1.0
+bakery,Organic Soft Wheat Bread,5109,5109,1366,73.26,1.0
+dairy eggs,Cherry Pomegranate Greek Yogurt,6858,6858,1835,73.24,1.0
+beverages,Orange Juice,16987,16987,4547,73.23,1.0
+beverages,Organic & Raw Strawberry Serenity Kombucha,7018,7018,1881,73.2,1.0
+beverages,Natural Artisan Water,11110,11110,2979,73.19,1.0
+dairy eggs,Organic Sticks Low Moisture Part Skim Mozzarella String Cheese,34209,34209,9176,73.18,1.0
+snacks,Apple Cinnamon GoGo Squeez,8839,8839,2377,73.11,1.0
+dairy eggs,Vitamin D Milk,5354,5354,1446,72.99,1.0
+dairy eggs,Total 2% All Natural Greek Strained Yogurt with Honey,23034,23034,6227,72.97,1.0
+dairy eggs,Vanilla Almond Breeze Almond Milk,30935,30935,8393,72.87,1.0
+beverages,100% Natural Spring Water,6938,6938,1886,72.82,1.0
+dairy eggs,Grade A Large Eggs Cage Free Omega 3,8568,8568,2330,72.81,1.0
+beverages,Grapefruit Sparkling Water,14928,14928,4060,72.8,1.0
+produce,Organic Romaine Leaf,11431,11431,3112,72.78,1.0
+deli,Grilled Chicken Breast,6639,6639,1808,72.77,1.0
+bakery,Organic California Style Sprouted Bread,5403,5403,1472,72.76,1.0
+frozen,Air Chilled Breaded Chicken Breast Nuggets,8548,8548,2329,72.75,1.0
+beverages,Mineral Water,5936,5936,1619,72.73,1.0
+dairy eggs,Colby Cheese Sticks,12191,12191,3328,72.7,1.0
+deli,Lemon Hummus,16439,16439,4491,72.68,1.0
+produce,Seedless Cucumbers,13571,13571,3730,72.51,1.0
+dairy eggs,Icelandic Style Fat Free Plain Yogurt,7771,7771,2138,72.49,1.0
+produce,Honeycrisp Apple,79769,79769,21951,72.48,1.0
+deli,Original Hummus,71314,71314,19624,72.48,1.0
+dairy eggs,Original Enriched Rice Drink,5497,5497,1516,72.42,1.0
+alcohol,Vodka,5475,5475,1511,72.4,1.0
+dairy eggs,Total 0% Raspberry Yogurt,12153,12153,3356,72.39,1.0
+beverages,Synergy Organic Kombucha Gingerberry,8910,8910,2462,72.37,1.0
+beverages,Vitamin Water Zero Squeezed Lemonade,5635,5635,1557,72.37,1.0
+beverages,Water,13494,13494,3735,72.32,1.0
+beverages,Distilled Water,15871,15871,4398,72.29,1.0
+produce,Yellow Grape Tomatoes,7535,7535,2092,72.24,1.0
+dairy eggs,Toasted Coconut Almondmilk Blend,12749,12749,3543,72.21,1.0
+beverages,Synergy Organic & Raw Cosmic Cranberry,6065,6065,1690,72.14,1.0
+dairy eggs,Total 0% Blueberry Acai Greek Yogurt,5976,5976,1665,72.14,1.0
+dairy eggs,Whole Milk Plain Yogurt,15267,15267,4255,72.13,1.0
+beverages,All Natural Virgin Lemonade,5590,5590,1561,72.08,1.0
+dairy eggs,Almond Breeze Original Almond Milk,10950,10950,3059,72.06,1.0
+bakery,Organic Good Seed Bread,12705,12705,3554,72.03,1.0
+dairy eggs,Fat Free Strawberry Yogurt,9813,9813,2756,71.91,1.0
+canned goods,Organic AppleApple,16129,16129,4536,71.88,1.0
+dairy eggs,Vanilla Almond Breeze,7860,7860,2222,71.73,1.0
+bakery,"Bread, Country Buttermilk",6337,6337,1793,71.71,1.0
+meat seafood,Ground Buffalo,5691,5691,1610,71.71,1.0
+dairy eggs,Cream Top Smooth & Creamy Vanilla Yogurt,6045,6045,1711,71.7,1.0
+produce,Organic Baby Spinach Salad,17672,17672,5021,71.59,1.0
+dairy eggs,Honey Greek Yogurt,8486,8486,2411,71.59,1.0
+bakery,Organic Bread with 21 Whole Grains,23006,23006,6538,71.58,1.0
+dairy eggs,Organic Large Grade AA Omega-3 Eggs,8921,8921,2535,71.58,1.0
+beverages,Smartwater Electrolyte Enhanced Water,5084,5084,1446,71.56,1.0
+dairy eggs,Organic Grade A Free Range Large Brown Eggs,40045,40045,11395,71.54,1.0
+beverages,Fridge Pack Cola,18269,18269,5202,71.53,1.0
+bakery,Plain Bagelettes,5439,5439,1550,71.5,1.0
+snacks,Organic Apple Slices,6842,6842,1952,71.47,1.0
+dairy eggs,Fat Free Blueberry Yogurt,7170,7170,2046,71.46,1.0
+beverages,Coke Zero,5746,5746,1640,71.46,1.0
+dairy eggs,Cream Top Smooth & Creamy Maple Yogurt,5020,5020,1433,71.45,1.0
+produce,Organic Broccoli,38720,38720,11066,71.42,1.0
+dairy eggs,Unsweetened Original Almond Breeze Almond Milk,34583,34583,9893,71.39,1.0
+bakery,Soft Pretzel Mini Buns,6005,6005,1718,71.39,1.0
+dairy eggs,Almond Milk Strawberry Yogurt,5719,5719,1639,71.34,1.0
+produce,Organic Kiwi,50141,50141,14376,71.33,1.0
+beverages,All Natural Apricot Sparkling Water,5497,5497,1577,71.31,1.0
+dairy eggs,Total 0% with Honey Nonfat Greek Strained Yogurt,11234,11234,3224,71.3,1.0
+snacks,Crackers Harvest Whole Wheat,6994,6994,2007,71.3,1.0
+beverages,Organic Orange Fruit Juice,5436,5436,1560,71.3,1.0
+dairy eggs,Vitamin D Whole Milk,8996,8996,2591,71.2,1.0
+produce,Organic Fuji Apple,89632,89632,25821,71.19,1.0
+dairy eggs,Organic Small Curd Cottage Cheese,11570,11570,3347,71.07,1.0
+dairy eggs,Mozzarella String Cheese,10521,10521,3045,71.06,1.0
+frozen,Chicken Breast Tenders Breaded,8436,8436,2448,70.98,1.0
+snacks,Fig Newmans Fruit Filled Cookies,5709,5709,1657,70.98,1.0
+produce,Sweet Kale Salad Mix,11362,11362,3308,70.89,1.0
+deli,Jalapeno Hummus,7707,7707,2245,70.87,1.0
+dairy eggs,Organic Egg Whites,19400,19400,5656,70.85,1.0
+dairy eggs,Half And Half,5130,5130,1497,70.82,1.0
+produce,Organic Bartlett Pear,37706,37706,11014,70.79,1.0
+beverages,Orange Sparkling Water,14439,14439,4219,70.78,1.0
+dairy eggs,Organic Raspberry Lowfat Yogurt,5271,5271,1540,70.78,1.0
+beverages,Organic Fresh Squeezed Orange Juice,5518,5518,1614,70.75,1.0
+produce,Organic Granny Smith Apple,58779,58779,17213,70.72,1.0
+beverages,Passionfruit Sparkling Water,7518,7518,2205,70.67,1.0
+dairy eggs,Total Greek Strained Yogurt,26443,26443,7764,70.64,1.0
+dairy eggs,"Yogurt, Lowfat, Strawberry",8030,8030,2364,70.56,1.0
+babies,Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,5581,5581,1645,70.52,1.0
+beverages,Florida Orange Juice With Calcium & Vitamin D,7049,7049,2081,70.48,1.0
+beverages,Sparkling Water Berry,17411,17411,5144,70.46,1.0
+produce,Baby Seedless Cucumbers,9881,9881,2919,70.46,1.0
+dairy eggs,Unsweetened Vanilla Almond Milk,26307,26307,7777,70.44,1.0
+dairy eggs,French Vanilla Creamer,8987,8987,2661,70.39,1.0
+beverages,Cold Brew Coffee,8971,8971,2661,70.34,1.0
+dairy eggs,Organic Extra Large Grade AA Brown Eggs,13587,13587,4033,70.32,1.0
+beverages,Premium Unsweetened Iced Tea,6242,6242,1855,70.28,1.0
+dairy eggs,Organic Large Grade A Brown Eggs,13881,13881,4135,70.21,1.0
+dairy eggs,Organic American Cheese Singles,18040,18040,5376,70.2,1.0
+dairy eggs,Blueberry on the Bottom Nonfat Greek Yogurt,6374,6374,1900,70.19,1.0
+snacks,Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,10978,10978,3279,70.13,1.0
+snacks,Plantain Chips,7192,7192,2149,70.12,1.0
+bakery,Organic Whole Wheat Bread,11165,11165,3337,70.11,1.0
+dairy eggs,Vanilla Almond Milk Yogurt,5444,5444,1632,70.02,1.0
+dairy eggs,Nonfat Icelandic Style Strawberry Yogurt,10663,10663,3202,69.97,1.0
+produce,Strawberries,142951,142951,43149,69.82,1.0
+dairy eggs,"YoKids Squeezers Organic Low-Fat Yogurt, Strawberry",19611,19611,5918,69.82,1.0
+frozen,Macaroni & Cheese,17420,17420,5257,69.82,1.0
+deli,Original Rotisserie Chicken,7335,7335,2220,69.73,1.0
+produce,Organic Cucumber,80392,80392,24341,69.72,1.0
+produce,Organic Yellow Onion,113426,113426,34354,69.71,1.0
+beverages,Lemon Sparkling Water,9496,9496,2883,69.64,1.0
+dairy eggs,Liquid Egg Whites,6763,6763,2053,69.64,1.0
+dairy eggs,Raspberry on the Bottom Nonfat Greek Yogurt,5029,5029,1527,69.64,1.0
+frozen,Organic Cheese Frozen Pizza,14313,14313,4347,69.63,1.0
+dairy eggs,YoBaby Peach Pear Yogurt,8641,8641,2625,69.62,1.0
+produce,Large Lemon,152657,152657,46402,69.6,1.0
+bakery,Whole Wheat Bread,10512,10512,3198,69.58,1.0
+produce,Organic Lacinato (Dinosaur) Kale,43067,43067,13131,69.51,1.0
+produce,Michigan Organic Kale,67449,67449,20608,69.45,1.0
+dairy eggs,"Milk, Vitamin D",8732,8732,2675,69.37,1.0
+bakery,California Sourdough Bread,7177,7177,2198,69.37,1.0
+dairy eggs,Total 2% All Natural Plain Greek Yogurt,16636,16636,5097,69.36,1.0
+dairy eggs,Vanilla Pure Almond Milk,11455,11455,3511,69.35,1.0
+frozen,Organic Multigrain Waffles,10704,10704,3283,69.33,1.0
+dairy eggs,Lowfat Vanilla Yogurt,8303,8303,2547,69.32,1.0
+produce,Organic Red Delicious Apple,13833,13833,4245,69.31,1.0
+dairy eggs,Cage Free Grade A Large Brown Eggs,6351,6351,1953,69.25,1.0
+beverages,Sparkling Water,12321,12321,3790,69.24,1.0
+beverages,Sparkling Natural Spring Water,5709,5709,1756,69.24,1.0
+dairy eggs,Low Fat Plain Yogurt,5934,5934,1826,69.23,1.0
+produce,Cucumber Kirby,97315,97315,30002,69.17,1.0
+dairy eggs,Mini Babybel Light Semisoft Edam Cheeses,6638,6638,2047,69.16,1.0
+bakery,Honey Wheat Bread,5845,5845,1803,69.15,1.0
+dairy eggs,"Yogurt, Strained Low-Fat, Coconut",12123,12123,3742,69.13,1.0
+dairy eggs,Total 0% Greek Yogurt,26154,26154,8083,69.09,1.0
+snacks,Mixed Fruit Fruit Snacks,9955,9955,3079,69.07,1.0
+produce,Organic D'Anjou Pears,48915,48915,15135,69.06,1.0
+produce,Medium Scarlet Raspberries,5037,5037,1559,69.05,1.0
+bakery,Sourdough Bread,16318,16318,5053,69.03,1.0
+snacks,Organic Mini Sandwich Crackers Peanut Butter,7069,7069,2189,69.03,1.0
+dairy eggs,Whipped Cream Cheese,31192,31192,9667,69.01,1.0
+dairy eggs,Peach on the Bottom Nonfat Greek Yogurt,7783,7783,2412,69.01,1.0
+produce,Organic Lemon,87746,87746,27210,68.99,1.0
+beverages,Cola Soft Drink,6880,6880,2139,68.91,1.0
+dairy eggs,Vanilla Skyr Nonfat Yogurt,18142,18142,5643,68.9,1.0
+dairy eggs,YoBaby Blueberry Apple Yogurt,7898,7898,2459,68.87,1.0
+beverages,100% Pure Apple Juice,5351,5351,1666,68.87,1.0
+produce,Organic Zucchini,104823,104823,32658,68.84,1.0
+dairy eggs,Plain Whole Milk Yogurt,7338,7338,2289,68.81,1.0
+snacks,Iced Oatmeal Cookie Kid Z Bar,5641,5641,1760,68.8,1.0
+frozen,Chicken & Maple Breakfast Sausage,18602,18602,5809,68.77,1.0
+alcohol,Chardonnay,6153,6153,1923,68.75,1.0
+beverages,"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",8025,8025,2509,68.74,1.0
+babies,"Organic Pears, Peas and Broccoli Puree Stage 1",5033,5033,1576,68.69,1.0
+dairy eggs,French Vanilla Coconut Milk Creamer,5517,5517,1728,68.68,1.0
+snacks,Crunchy Oats 'n Honey Granola Bars,8723,8723,2734,68.66,1.0
+snacks,ZBar Organic Chocolate Brownie Energy Snack,7923,7923,2489,68.59,1.0
+frozen,Organic Homestyle Mini Waffles,5361,5361,1684,68.59,1.0
+produce,Raspberries,57640,57640,18133,68.54,1.0
+dairy eggs,Organic Greek Plain Nonfat Yogurt,6812,6812,2144,68.53,1.0
+canned goods,Gogo Squeez Organic Apple Strawberry Applesauce on the Go,5508,5508,1735,68.5,1.0
+produce,Kumato Tomatoes,5157,5157,1627,68.45,1.0
+snacks,"Crispy Wheat, Crackers",7494,7494,2365,68.44,1.0
+produce,Organic Baby Arugula,72829,72829,23031,68.38,1.0
+produce,Butterhead Lettuce,5943,5943,1880,68.37,1.0
+produce,Rainbow Bell Peppers,11451,11451,3627,68.33,1.0
+produce,Organic Snipped Green Beans,17423,17423,5524,68.29,1.0
+dairy eggs,YoKids Blueberry & Strawberry/Vanilla Yogurt,12179,12179,3863,68.28,1.0
+bakery,Presliced Everything Bagels,7333,7333,2330,68.23,1.0
+dairy eggs,Strawberry on the Bottom Nonfat Greek Yogurt,7639,7639,2428,68.22,1.0
+bakery,Everything Bagels,7723,7723,2456,68.2,1.0
+dairy eggs,Total 0% Nonfat Greek Yogurt,26878,26878,8551,68.19,1.0
+produce,Organic Bosc Pear,21431,21431,6824,68.16,1.0
+dairy eggs,Organic Extra Large Brown Eggs,9564,9564,3049,68.12,1.0
+beverages,No Pulp Calcium & Vitamin D Pure Orange Juice,8825,8825,2813,68.12,1.0
+alcohol,Sauvignon Blanc,8246,8246,2629,68.12,1.0
+produce,Limes,140627,140627,44859,68.1,1.0
+bakery,Cinnamon Raisin Bread,6384,6384,2037,68.09,1.0
+bakery,Organic 21 Grain Thin Sliced Bread,11736,11736,3746,68.08,1.0
+produce,Organic Garlic,109778,109778,35115,68.01,1.0
+produce,Sinfully Sweet Campari Tomatoes,15774,15774,5050,67.99,1.0
+dairy eggs,Grade AA Large White Eggs,6506,6506,2084,67.97,1.0
+dairy eggs,Reduced Fat Milk,9514,9514,3051,67.93,1.0
+dairy eggs,Strawberry Rhubarb Yogurt,6575,6575,2109,67.92,1.0
+beverages,Blackberry Cucumber Sparkling Water,11237,11237,3608,67.89,1.0
+beverages,Peach Pear Flavored Sparkling Water,21233,21233,6826,67.85,1.0
+snacks,Organic Simply Naked Pita Chips,8957,8957,2881,67.84,1.0
+snacks,100 Calorie  Per Bag Popcorn,12822,12822,4126,67.82,1.0
+breakfast,Ancient Grain Original Granola,6542,6542,2108,67.78,1.0
+snacks,Kids Organic Chocolate Chip ZBars,11798,11798,3803,67.77,1.0
+bakery,Sprouted Multi-Grain Bread,5358,5358,1727,67.77,1.0
+dairy eggs,YoKids Strawberry Banana/Strawberry Yogurt,6739,6739,2174,67.74,1.0
+snacks,Organic Dark Chocolate Peanut Butter Cups,11264,11264,3635,67.73,1.0
+bakery,Organic Whole Grain Wheat English Muffins,13692,13692,4421,67.71,1.0
+beverages,Major Dickason's Blend Ground Coffee Dark Roast,5930,5930,1919,67.64,1.0
+produce,Honeycrisp Apples,13880,13880,4503,67.56,1.0
+bakery,Plain Bagels,10274,10274,3337,67.52,1.0
+bakery,Whole Wheat English Muffins,6527,6527,2120,67.52,1.0
+produce,Organic Hothouse Cucumbers,23892,23892,7768,67.49,1.0
+bakery,White Sandwich Bread,6511,6511,2121,67.42,1.0
+meat seafood,Natural Chicken & Sage Breakfast Sausage,14577,14577,4752,67.4,1.0
+meat seafood,Air Chilled Organic Boneless Skinless Chicken Breasts,16816,16816,5483,67.39,1.0
+bakery,Sonoma Traditional Flour Tortillas 10 Count,7869,7869,2571,67.33,1.0
+dairy eggs,Organic Shredded Mild Cheddar,8326,8326,2721,67.32,1.0
+breakfast,Original Multigrain Spoonfuls Cereal,5509,5509,1803,67.27,1.0
+bakery,Good Seed Organic Thin Sliced Bread,5608,5608,1836,67.26,1.0
+dairy eggs,Mini Original Babybel Cheese,15377,15377,5037,67.24,1.0
+bakery,Plain Pre-Sliced Bagels,8900,8900,2916,67.24,1.0
+frozen,Gluten Free Whole Grain Bread,13715,13715,4497,67.21,1.0
+dairy eggs,Low Fat Strawberry Yogurt Tubes,6135,6135,2012,67.2,1.0
+produce,Small Hass Avocado,49021,49021,16097,67.16,1.0
+dairy eggs,Non Fat Acai & Mixed Berries Yogurt,8662,8662,2851,67.09,1.0
+alcohol,Beer,5844,5844,1929,66.99,1.0
+frozen,Organic Gluten Free Non-Dairy Beans & Rice Burrito,5022,5022,1659,66.97,1.0
+produce,Organic Spring Mix,31768,31768,10496,66.96,1.0
+beverages,French Roast Ground Coffee,5116,5116,1692,66.93,1.0
+dairy eggs,Sharp Cheddar Thick Slices Cheese,5022,5022,1661,66.93,1.0
+dairy eggs,Low Fat Vanilla Yogurt,7259,7259,2402,66.91,1.0
+beverages,Lemonade,19692,19692,6519,66.9,1.0
+bakery,Plain Mini Bagels,7761,7761,2569,66.9,1.0
+deli,Classic Chicken Salad,5029,5029,1665,66.89,1.0
+frozen,Organic Blueberry Waffles,8202,8202,2718,66.86,1.0
+frozen,Seven Grain Crispy Tenders,7082,7082,2349,66.83,1.0
+bakery,Gluten Free White Sandwich Bread,6607,6607,2192,66.82,1.0
+dairy eggs,Organic Muenster Cheese Slices,7709,7709,2559,66.81,1.0
+produce,Seedless Red Grapes,82689,82689,27512,66.73,1.0
+frozen,Cheese Pizza Snacks,8483,8483,2825,66.7,1.0
+beverages,Curate Cherry Lime Sparkling Water,8974,8974,2989,66.69,1.0
+produce,Grape White/Green Seedless,38971,38971,13003,66.63,1.0
+snacks,Almonds & Sea Salt in Dark Chocolate,12905,12905,4308,66.62,1.0
+deli,Organic Roasted Turkey Breast,28384,28384,9491,66.56,1.0
+produce,Organic Broccoli Crowns,18341,18341,6133,66.56,1.0
+beverages,Diet Ginger Ale All Natural Soda,6168,6168,2064,66.54,1.0
+dairy eggs,"Almondmilk Creamer, Vanilla",5431,5431,1817,66.54,1.0
+frozen,Organic Chicken Strips,11110,11110,3732,66.41,1.0
+meat seafood,Boneless Skinless Chicken Breast,22590,22590,7592,66.39,1.0
+dairy eggs,Original Coconut Milk Creamer,5120,5120,1721,66.39,1.0
+dairy eggs,Honey Yoghurt,9427,9427,3170,66.37,1.0
+deli,Organic Extra Firm Tofu,29124,29124,9797,66.36,1.0
+produce,Organic Golden Delicious Apple,9929,9929,3340,66.36,1.0
+beverages,Cola,11585,11585,3900,66.34,1.0
+frozen,Organic Jasmine Rice,6676,6676,2249,66.31,1.0
+beverages,Pure Water,5287,5287,1782,66.29,1.0
+dairy eggs,Unsalted Pure Irish Butter,19846,19846,6693,66.28,1.0
+snacks,Original Veggie Straws,16850,16850,5686,66.26,1.0
+produce,Organic Garnet Sweet Potato (Yam),51939,51939,17531,66.25,1.0
+bakery,Sweet Baguette,6953,6953,2347,66.24,1.0
+bakery,Classic White Bread,6872,6872,2320,66.24,1.0
+meat seafood,Boneless Skinless Chicken Breasts,50281,50281,16995,66.2,1.0
+frozen,Bean & Cheese Burrito,6045,6045,2046,66.15,1.0
+deli,Uncured Black Forest Ham,8370,8370,2837,66.11,1.0
+produce,Organic Red Bell Pepper,57485,57485,19517,66.05,1.0
+deli,Guacamole,17960,17960,6100,66.04,1.0
+deli,Uncured Genoa Salami,41473,41473,14101,66.0,1.0
+produce,Cherubs Heavenly Salad Tomatoes,21552,21552,7328,66.0,1.0
+beverages,Organic Apple Juice,11666,11666,3975,65.93,1.0
+meat seafood,Organic Boneless Skinless Chicken Breast,10424,10424,3554,65.91,1.0
+beverages,Apple Juice,8121,8121,2769,65.9,1.0
+produce,Broccoli Florettes,7311,7311,2493,65.9,1.0
+snacks,Organic White Cheddar Popcorn,7517,7517,2566,65.86,1.0
+beverages,Pulp Free Orange Juice,9733,9733,3329,65.8,1.0
+snacks,Organic Stoneground Wheat Crackers,5880,5880,2011,65.8,1.0
+produce,Organic Tomato Cluster,64289,64289,22028,65.74,1.0
+dairy eggs,Pure Irish Butter,33908,33908,11626,65.71,1.0
+dairy eggs,Organic Whipping Cream,10687,10687,3666,65.7,1.0
+dairy eggs,Organic Greek Lowfat Yogurt With Strawberries,6311,6311,2166,65.68,1.0
+snacks,Whole Grain Cheddar Baked Snack Crackers,7321,7321,2514,65.66,1.0
+produce,Organic Baby Carrots,76896,76896,26424,65.64,1.0
+beverages,Classic Soda,5687,5687,1954,65.64,1.0
+beverages,Coke Classic,10772,10772,3709,65.57,1.0
+produce,Organic Grape Tomatoes,84255,84255,29025,65.55,1.0
+produce,European Cucumber,18413,18413,6344,65.55,1.0
+snacks,Hint Of Sea Salt Almond Nut Thins,11945,11945,4119,65.52,1.0
+dairy eggs,Organic Cottage Cheese,7885,7885,2719,65.52,1.0
+produce,Broccoli Crown,42044,42044,14504,65.5,1.0
+breakfast,Cherrios Honey Nut,7452,7452,2574,65.46,1.0
+dairy eggs,Coconut Yoghurt,6292,6292,2173,65.46,1.0
+produce,Golden Delicious Apple,5175,5175,1788,65.45,1.0
+dairy eggs,Organic Greek Nonfat Yogurt With Mixed Berries,6891,6891,2386,65.38,1.0
+dairy eggs,Light Semisoft Cheese,7472,7472,2594,65.28,1.0
+dairy eggs,Cold Brew Coffee Double Espresso with Almond Milk,6027,6027,2093,65.27,1.0
+produce,Organic Blackberries,61746,61746,21451,65.26,1.0
+frozen,Broccoli & Cheddar Bake Meal Bowl,7176,7176,2493,65.26,1.0
+babies,Organic Mixed Berry Yogurt & Fruit Snack,5563,5563,1935,65.22,1.0
+produce,Organic Fuji Apples,5526,5526,1923,65.2,1.0
+produce,Organic Cripps Pink Apples,12834,12834,4467,65.19,1.0
+frozen,Organic Broccoli Florets,32887,32887,11458,65.16,1.0
+bakery,Soft Pretzel Burger Buns,6513,6513,2269,65.16,1.0
+deli,Organic Original Hommus,13340,13340,4653,65.12,1.0
+dairy eggs,Lemon Yogurt,8941,8941,3121,65.09,1.0
+beverages,Organic Lemonade,8869,8869,3098,65.07,1.0
+produce,Granny Smith Apples,36187,36187,12650,65.04,1.0
+babies,Gluten Free SpongeBob Spinach Littles,7083,7083,2478,65.01,1.0
+produce,Bartlett Pears,35413,35413,12398,64.99,1.0
+produce,Organic Baby Broccoli,31792,31792,11152,64.92,1.0
+dairy eggs,Lowfat Small Curd Cottage Cheese,7562,7562,2658,64.85,1.0
+snacks,Veggie Chips,8377,8377,2946,64.83,1.0
+bakery,Authentic French Brioche Hamburger Buns,10379,10379,3652,64.81,1.0
+snacks,Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,10701,10701,3767,64.8,1.0
+meat seafood,93% Ground Beef,7630,7630,2686,64.8,1.0
+dairy eggs,Traditional Plain Greek Yogurt,8371,8371,2954,64.71,1.0
+beverages,Pure Coconut Water,18183,18183,6421,64.69,1.0
+dairy eggs,Unsweetened Coconut Milk Beverage,7973,7973,2815,64.69,1.0
+beverages,Coconut Water,8848,8848,3125,64.68,1.0
+babies,Baby Food Stage 2 Blueberry Pear & Purple Carrot,8793,8793,3108,64.65,1.0
+produce,Mache Rosettes French Salad Mix,6720,6720,2376,64.64,1.0
+produce,Golden Pineapple,5188,5188,1835,64.63,1.0
+produce,Mandarins Bag,5445,5445,1927,64.61,1.0
+frozen,Pesto Tortellini  Bowls,8391,8391,2977,64.52,1.0
+babies,Spinach Peas & Pear Stage 2 Baby Food,8035,8035,2855,64.47,1.0
+beverages,Kiwi Sandia Sparkling Water,9148,9148,3252,64.45,1.0
+produce,Organic Kale Greens,6942,6942,2473,64.38,1.0
+snacks,Baked Aged White Cheddar Rice and Corn Puffs,13691,13691,4879,64.36,1.0
+produce,Red Raspberries,26220,26220,9361,64.3,1.0
+meat seafood,Ground Turkey Breast,26721,26721,9542,64.29,1.0
+dairy eggs,Shredded Parmesan,36365,36365,12994,64.27,1.0
+produce,Fresh Cauliflower,71584,71584,25615,64.22,1.0
+dairy eggs,Organic Mexican Blend Finely Shredded Cheese,18367,18367,6578,64.19,1.0
+produce,Organic Roma Tomato,29296,29296,10506,64.14,1.0
+frozen,Organic Dark Sweet Cherries,7040,7040,2525,64.13,1.0
+bakery,Original Nooks & Crannies English Muffins,14973,14973,5382,64.06,1.0
+produce,Carrots,72736,72736,26164,64.03,1.0
+meat seafood,Organic Chicken & Apple Sausage,12992,12992,4677,64.0,1.0
+deli,Organic Uncured Sliced Black Forest Ham,11747,11747,4229,64.0,1.0
+dairy eggs,Organic Nonfat Greek Yogurt With Peaches,6067,6067,2185,63.99,1.0
+produce,Red Vine Tomato,54409,54409,19597,63.98,1.0
+produce,Organic Navel Orange,42721,42721,15389,63.98,1.0
+bulk,Organic Rolled Oats,6380,6380,2298,63.98,1.0
+dairy eggs,Original Semisoft Cheese,10990,10990,3963,63.94,1.0
+frozen,Organic Homestyle Waffles,8653,8653,3120,63.94,1.0
+produce,Super Greens Salad,15298,15298,5522,63.9,1.0
+frozen,Thin Crust Pepperoni Pizza,10386,10386,3753,63.86,1.0
+produce,Organic Baby Kale,18358,18358,6643,63.81,1.0
+snacks,Dark Chocolate Pretzels with Sea Salt,8080,8080,2924,63.81,1.0
+produce,Roma Tomato,40212,40212,14570,63.77,1.0
+deli,Oven Roasted Turkey Breast,20069,20069,7277,63.74,1.0
+frozen,Natural Classic Pork Breakfast Sausage,8162,8162,2961,63.72,1.0
+breakfast,Flax Plus Organic Pumpkin Flax Granola,5575,5575,2025,63.68,1.0
+babies,Broccoli & Apple Stage 2 Baby Food,6837,6837,2484,63.67,1.0
+produce,Fresh Asparagus,5869,5869,2132,63.67,1.0
+dairy eggs,Grade A Large White Eggs,12441,12441,4524,63.64,1.0
+international,Organic Sea Salt Roasted Seaweed Snacks,10345,10345,3765,63.61,1.0
+produce,Cantaloupe,23900,23900,8719,63.52,1.0
+meat seafood,Organic Turkey Bacon,15302,15302,5590,63.47,1.0
+frozen,Naturals Chicken Nuggets,10462,10462,3825,63.44,1.0
+beverages,Original Orange Juice,24918,24918,9115,63.42,1.0
+breakfast,Original Instant Oatmeal,6162,6162,2258,63.36,1.0
+deli,Mild Salsa Roja,5075,5075,1860,63.35,1.0
+produce,Red Peppers,55280,55280,20267,63.34,1.0
+beverages,Cran Raspberry Sparkling Water,10365,10365,3806,63.28,1.0
+frozen,Organic Beans & Rice Cheddar Cheese Burrito,7979,7979,2932,63.25,1.0
+beverages,Orange Calcium & Vitamin D Pulp Free,10390,10390,3828,63.16,1.0
+produce,Organic Small Bunch Celery,68091,68091,25120,63.11,1.0
+snacks,Gluten Free Pretzel Sticks,5118,5118,1888,63.11,1.0
+snacks,Boomchickapop Sea Salt Popcorn,9938,9938,3670,63.07,1.0
+produce,Organic Peeled Whole Baby Carrots,55371,55371,20455,63.06,1.0
+meat seafood,Organic Air Chilled Whole Chicken,5784,5784,2142,62.97,1.0
+breakfast,Original Puffins Cereal,5636,5636,2087,62.97,1.0
+bakery,Ezekiel 4:9 Bread Organic Sprouted Whole Grain,17789,17789,6600,62.9,1.0
+produce,Organic Blueberries,100060,100060,37138,62.88,1.0
+snacks,Organic Milk Chocolate Peanut Butter Cups,5038,5038,1871,62.86,1.0
+meat seafood,Grilled Chicken Breast Strips,6673,6673,2482,62.81,1.0
+snacks,Lightly Salted Baked Snap Pea Crisps,24950,24950,9287,62.78,1.0
+dairy eggs,Organic Stringles Mozzarella String Cheese,7924,7924,2950,62.77,1.0
+frozen,Organic Whole Strawberries,31445,31445,11715,62.74,1.0
+snacks,Organic Tortilla Chips,13776,13776,5138,62.7,1.0
+frozen,Wheat Gluten Free Waffles,6562,6562,2449,62.68,1.0
+produce,Blackberries,22864,22864,8539,62.65,1.0
+produce,Green Seedless Grapes,12437,12437,4647,62.64,1.0
+breakfast,Apple Cinnamon Instant Oatmeal,5615,5615,2098,62.64,1.0
+snacks,Almond Nut & Rice Cracker Snacks,8775,8775,3279,62.63,1.0
+frozen,Gluten Free Blueberry Waffles,6922,6922,2587,62.63,1.0
+produce,Small Macintosh Apple,5034,5034,1881,62.63,1.0
+dry goods pasta,Marinara Sauce,19998,19998,7477,62.61,1.0
+meat seafood,Boneless Skinless Chicken Breast Fillets,6572,6572,2457,62.61,1.0
+produce,Organic White Onions,23641,23641,8848,62.57,1.0
+bakery,Organic Sprouted English Muffin,6258,6258,2347,62.5,1.0
+produce,Gala Apples,24086,24086,9046,62.44,1.0
+snacks,Sea Salt & Vinegar Potato Chips,14800,14800,5561,62.43,1.0
+deli,Organic Smoked Turkey Breast,7314,7314,2750,62.4,1.0
+bakery,Organic Ezekiel 4:9 Sesame Bread,5379,5379,2023,62.39,1.0
+dairy eggs,Large Brown Eggs,11655,11655,4386,62.37,1.0
+beverages,Organic Apple Juice Boxes,5698,5698,2144,62.37,1.0
+meat seafood,85% Lean Ground Beef,12123,12123,4567,62.33,1.0
+dairy eggs,Dairy Free Mozarella Style Shreds,5274,5274,1988,62.31,1.0
+snacks,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,7642,7642,2886,62.24,1.0
+frozen,Four Cheese Thin Crust Pizza,6066,6066,2294,62.18,1.0
+frozen,Frozen Organic Wild Blueberries,29905,29905,11328,62.12,1.0
+deli,Uncured Slow Cooked Ham,13571,13571,5145,62.09,1.0
+dairy eggs,Cage Free  100% Liquid Egg Whites,5860,5860,2224,62.05,1.0
+dairy eggs,Blueberry Yoghurt,9788,9788,3716,62.04,1.0
+snacks,Oats & Honey Gluten Free Granola,7987,7987,3033,62.03,1.0
+produce,Organic Cilantro,69524,69524,26421,62.0,1.0
+produce,Organic Green Seedless Grapes,21745,21745,8264,62.0,1.0
+meat seafood,Organic Sunday Bacon,12391,12391,4711,61.98,1.0
+snacks,Organic Chocolate Chip Chewy Granola Bars,6445,6445,2452,61.96,1.0
+snacks,Thick & Crispy Tortilla Chips,7559,7559,2877,61.94,1.0
+dairy eggs,Special Reserve Extra Sharp Cheddar Cheese,6536,6536,2488,61.93,1.0
+produce,Organic Shredded Carrots,20211,20211,7711,61.85,1.0
+produce,Asparagus,67283,67283,25698,61.81,1.0
+produce,Organic Romaine Lettuce,34874,34874,13326,61.79,1.0
+produce,Organic Red Onion,66986,66986,25657,61.7,1.0
+meat seafood,Uncured Hickory Smoked Sunday Bacon,20775,20775,7956,61.7,1.0
+deli,Firm Tofu,10652,10652,4081,61.69,1.0
+produce,Organic Romaine,23642,23642,9060,61.68,1.0
+dairy eggs,Salted Tub of Butter,11053,11053,4237,61.67,1.0
+produce,Pink Lady (Cripps) Apple,7668,7668,2942,61.63,1.0
+produce,Broccoli Florets,5778,5778,2219,61.6,1.0
+dairy eggs,"Cage Free Brown Eggs-Large, Grade A",12424,12424,4772,61.59,1.0
+babies,"Peach,  Apricot & Banana Stage 2 Baby Food",5097,5097,1958,61.59,1.0
+beverages,Drinking Water,5403,5403,2076,61.58,1.0
+beverages,Natural Premium Coconut Water,11908,11908,4579,61.55,1.0
+beverages,100% Apple Juice,5481,5481,2108,61.54,1.0
+produce,XL Emerald White Seedless Grapes,15740,15740,6058,61.51,1.0
+dairy eggs,Tart Cherry Yoghurt,5934,5934,2284,61.51,1.0
+produce,"Organic Red Radish, Bunch",27226,27226,10488,61.48,1.0
+dairy eggs,Sharp Cheddar Cheese,30170,30170,11629,61.46,1.0
+beverages,Original No Pulp 100% Florida Orange Juice,19345,19345,7461,61.43,1.0
+meat seafood,Tilapia Filet,14707,14707,5672,61.43,1.0
+produce,Peeled Garlic,6259,6259,2416,61.4,1.0
+frozen,Ice Cream Sandwiches Vanilla,6394,6394,2472,61.34,1.0
+produce,Mini Cucumbers,7752,7752,3000,61.3,1.0
+babies,Free & Clear Unscented Baby Wipes,6315,6315,2444,61.3,1.0
+produce,Organic Italian Parsley Bunch,60621,60621,23480,61.27,1.0
+produce,Organic Russet Potato,32534,32534,12601,61.27,1.0
+snacks,Thin & Light Tortilla Chips,7302,7302,2829,61.26,1.0
+snacks,Barbecue Potato Chips,5417,5417,2104,61.16,1.0
+dairy eggs,Raspberry Yoghurt,8368,8368,3252,61.14,1.0
+dairy eggs,Grated Parmesan,45238,45238,17603,61.09,1.0
+produce,Large Yellow Flesh Nectarine,15301,15301,5953,61.09,1.0
+frozen,Frozen Broccoli Florets,15458,15458,6018,61.07,1.0
+produce,Green Bell Pepper,55484,55484,21627,61.02,1.0
+snacks,Sea Salt Potato Chips,13086,13086,5108,60.97,1.0
+meat seafood,Applewood Smoked Bacon,6925,6925,2705,60.94,1.0
+produce,Organic Sliced Crimini Mushrooms,7812,7812,3053,60.92,1.0
+breakfast,Raisin Bran Cereal,15415,15415,6026,60.91,1.0
+deli,Traditional Hummus,8170,8170,3194,60.91,1.0
+deli,Roasted Pine Nut Hummus,11381,11381,4457,60.84,1.0
+snacks,Crackers Cheddar Bunnies Snack Packs,12315,12315,4827,60.8,1.0
+dairy eggs,Coconut Almond Unsweetened Creamer Blend,5054,5054,1984,60.74,1.0
+produce,Organic Sliced White Mushrooms,8131,8131,3194,60.72,1.0
+produce,Organic Nectarine,13101,13101,5150,60.69,1.0
+deli,Organic Roasted Sliced Chicken Breast,12056,12056,4739,60.69,1.0
+produce,Red Leaf Lettuce,8754,8754,3444,60.66,1.0
+produce,Sliced Baby Bella Mushrooms,5453,5453,2149,60.59,1.0
+frozen,Margherita Pizza,6700,6700,2642,60.57,1.0
+dairy eggs,Large Grade AA Eggs,6796,6796,2681,60.55,1.0
+snacks,Organic Whole Cashews,12816,12816,5062,60.5,1.0
+snacks,Organic 85% Cacao Dark Chocolate Bar,5488,5488,2168,60.5,1.0
+snacks,Organic Thompson Seedless Raisins,12430,12430,4911,60.49,1.0
+produce,Gourmet Tomato Medley,6961,6961,2751,60.48,1.0
+snacks,Pretzel Crisps Original Deli Style Pretzel Crackers,15831,15831,6258,60.47,1.0
+dairy eggs,Total Plain Greek Strained Yogurt,5095,5095,2014,60.47,1.0
+meat seafood,Organic Beef Hot Dogs,17140,17140,6783,60.43,1.0
+dairy eggs,Salted Butter,19163,19163,7587,60.41,1.0
+breakfast,Frosted Mini-Wheats Original Cereal,5560,5560,2201,60.41,1.0
+produce,Baby Arugula,10893,10893,4315,60.39,1.0
+dairy eggs,Organic Shredded Mozzarella,18449,18449,7309,60.38,1.0
+dairy eggs,Cream Cheese Spread,11975,11975,4747,60.36,1.0
+snacks,6 OZ LA PANZANELLA CROSTINI ORIGINAL CRACKERS,5388,5388,2136,60.36,1.0
+snacks,Original Popcorn,9410,9410,3731,60.35,1.0
+snacks,Roasted Salted Cashews,6935,6935,2750,60.35,1.0
+snacks,Jalapeno Potato Chips,6515,6515,2584,60.34,1.0
+snacks,Backyard Barbeque Potato Chips,8329,8329,3304,60.33,1.0
+dairy eggs,Medium Cheddar Cheese Block,10652,10652,4228,60.31,1.0
+produce,"Clementines, Bag",39825,39825,15809,60.3,1.0
+alcohol,Cabernet Sauvignon,6115,6115,2428,60.29,1.0
+produce,Baby Spinach,23129,23129,9193,60.25,1.0
+beverages,Curate Melon Pomelo Sparking Water,7050,7050,2803,60.24,1.0
+snacks,Chocolate Chip Cookies,14148,14148,5627,60.23,1.0
+snacks,Organic Wheat-Free & Gluten-Free Original Crackers,8213,8213,3266,60.23,1.0
+produce,Orange Bell Pepper,39188,39188,15595,60.2,1.0
+produce,Organic Spring Mix Salad,21416,21416,8534,60.15,1.0
+produce,Organic Banana,18583,18583,7411,60.12,1.0
+dairy eggs,Total 2% Lowfat Plain Greek Yogurt,16246,16246,6479,60.12,1.0
+breakfast,Peanut Butter Cereal,6536,6536,2608,60.1,1.0
+beverages,Fruit Punch Sports Drink,5219,5219,2083,60.09,1.0
+frozen,Eggo Homestyle Waffles,8880,8880,3545,60.08,1.0
+produce,Organic Yellow Peaches,21301,21301,8512,60.04,1.0
+beverages,Club Soda,7528,7528,3008,60.04,1.0
+deli,Honey & Maple Turkey Breast,5504,5504,2204,59.96,1.0
+produce,Organic Italian Salad,10388,10388,4160,59.95,1.0
+household,Sustainably Soft Bath Tissue,18231,18231,7307,59.92,1.0
+produce,Organic Red Grapes,9284,9284,3722,59.91,1.0
+frozen,Kidz All Natural Baked Chicken Nuggets,7093,7093,2845,59.89,1.0
+produce,Lacinato Kale Og,5740,5740,2303,59.88,1.0
+snacks,Organic Summer Strawberry Bunny Fruit Snacks,12568,12568,5045,59.86,1.0
+snacks,Roasted & Salted Almonds,8347,8347,3351,59.85,1.0
+produce,Romaine Hearts,25974,25974,10447,59.78,1.0
+dairy eggs,Organic Salted Butter,15035,15035,6047,59.78,1.0
+deli,Medium Salsa Roja,6141,6141,2472,59.75,1.0
+produce,Hass Avocado,17565,17565,7075,59.72,1.0
+deli,Roasted Turkey Breast,17332,17332,6989,59.68,1.0
+frozen,Spinach Pizza,5112,5112,2061,59.68,1.0
+produce,Sliced White Mushrooms,8361,8361,3372,59.67,1.0
+deli,Organic Genoa Salami,5797,5797,2338,59.67,1.0
+dairy eggs,Organic Heavy Whipping Cream,24664,24664,9950,59.66,1.0
+produce,Tommy/Kent/Keitt/Haden Mango,8400,8400,3395,59.58,1.0
+snacks,Organic Bunny Fruit Snacks Berry Patch,13372,13372,5418,59.48,1.0
+dairy eggs,Shredded Mild Cheddar Cheese,26777,26777,10852,59.47,1.0
+snacks,Multigrain Tortilla Chips,7340,7340,2983,59.36,1.0
+pantry,Cinnamon Rolls with Icing,12102,12102,4919,59.35,1.0
+snacks,Goldfish Cheddar Baked Snack Crackers,7381,7381,3003,59.31,1.0
+dry goods pasta,All Natural Marinara Sauce,8548,8548,3480,59.29,1.0
+snacks,Gluten Free Peanut Butter Dark Chocolate Chewy With a Crunch Granola Bars,6692,6692,2729,59.22,1.0
+meat seafood,90% Lean Ground Beef,6784,6784,2768,59.2,1.0
+produce,Yellow Onions,73167,73167,29898,59.14,1.0
+bakery,Sourdough Baguette,6019,6019,2460,59.13,1.0
+household,100% Recycled Paper Towels,27864,27864,11392,59.12,1.0
+deli,Green Tea With Ginseng and Honey,11079,11079,4529,59.12,1.0
+produce,Frozen Organic Blueberries,6423,6423,2626,59.12,1.0
+household,100% Recycled Bathroom Tissue,7264,7264,2971,59.1,1.0
+produce,Organic Baby Rainbow Carrots,19639,19639,8041,59.06,1.0
+produce,Organic Green Leaf Lettuce,14016,14016,5739,59.05,1.0
+dairy eggs,Strawberry Rhubarb Yoghurt,9961,9961,4080,59.04,1.0
+produce,Organic Bell Pepper,23388,23388,9582,59.03,1.0
+produce,Organic Purple Kale,7374,7374,3024,58.99,1.0
+snacks,Blueberry Muffin Bar,5751,5751,2363,58.91,1.0
+canned goods,Organic Black Beans,38001,38001,15649,58.82,1.0
+produce,Garlic,36617,36617,15107,58.74,1.0
+produce,Supergreens!,9240,9240,3820,58.66,1.0
+meat seafood,Boneless Skinless Chicken Thighs,10550,10550,4364,58.64,1.0
+produce,Mini Seedless Watermelon Pack,5270,5270,2180,58.63,1.0
+beverages,Raspberry Lemonade,5315,5315,2202,58.57,1.0
+frozen,Organic Mango Chunks,7477,7477,3103,58.5,1.0
+dairy eggs,Mexican Finely Shredded Cheese,5261,5261,2186,58.45,1.0
+snacks,Sea Salt Pita Chips,16626,16626,6910,58.44,1.0
+beverages,Naked Green Machine Boosted Juice Smoothie,5874,5874,2441,58.44,1.0
+dairy eggs,Organic Grade A Large Brown Eggs,15703,15703,6528,58.43,1.0
+snacks,Original Real Vegetable Chips,7746,7746,3223,58.39,1.0
+canned goods,Apple Sauce,6367,6367,2650,58.38,1.0
+dairy eggs,Plain Non-Fat Greek Yogurt,5376,5376,2238,58.37,1.0
+breakfast,Cheerios Cereal,7830,7830,3262,58.34,1.0
+snacks,Apple Pie Fruit & Nut Food Bar,7476,7476,3116,58.32,1.0
+produce,White Corn,18906,18906,7881,58.31,1.0
+produce,Green Beans,29069,29069,12127,58.28,1.0
+frozen,Blueberries,55946,55946,23354,58.26,1.0
+breakfast,Cereal,12184,12184,5090,58.22,1.0
+bakery,"Tortillas, Corn, Organic",6100,6100,2549,58.21,1.0
+pantry,Cucumber & Garlic  Tzatziki,7112,7112,2973,58.2,1.0
+produce,Celery Hearts,13039,13039,5451,58.19,1.0
+snacks,Gluten Free Chocolate Chip Cookies,9279,9279,3880,58.19,1.0
+meat seafood,Boneless And Skinless Chicken Breast,5735,5735,2400,58.15,1.0
+produce,Jalapeno Peppers,42561,42561,17820,58.13,1.0
+dry goods pasta,Four Cheese Pasta Sauce,5866,5866,2456,58.13,1.0
+beverages,No Pulp Calcium & Vitamin D Pure Premium 100% Pure Orange Juice,7501,7501,3144,58.09,1.0
+breakfast,Organic Quick Oats,9893,9893,4149,58.06,1.0
+canned goods,No Salt Added Black Beans,27924,27924,11719,58.03,1.0
+produce,Organic Carrot Bunch,35820,35820,15057,57.96,1.0
+produce,Organic Spinach Bunch,11843,11843,4980,57.95,1.0
+produce,Medium Navel Orange,9959,9959,4190,57.93,1.0
+produce,Baby Portabella Mushrooms,5671,5671,2386,57.93,1.0
+pantry,Sliced Black Olives,10816,10816,4560,57.84,1.0
+produce,Collard Greens,10455,10455,4411,57.81,1.0
+produce,Honeydew Melon,8291,8291,3498,57.81,1.0
+deli,Garlic Hummus,8179,8179,3453,57.78,1.0
+snacks,Sweet Potato Tortilla Chips,7920,7920,3345,57.77,1.0
+produce,Mandarin Oranges,11238,11238,4753,57.71,1.0
+beverages,Root Beer,7642,7642,3232,57.71,1.0
+dairy eggs,ALMONDBREEZE UNSWEETENED,9541,9541,4040,57.66,1.0
+snacks,White Cheddar Popcorn,7788,7788,3298,57.65,1.0
+produce,"Super Spinach! Baby Spinach, Baby Bok Choy, Sweet Baby Kale",14572,14572,6180,57.59,1.0
+frozen,Organic Brown Rice,14276,14276,6059,57.56,1.0
+produce,Organic Red Chard Greens,11029,11029,4693,57.45,1.0
+produce,Organic Whole White Mushrooms,6515,6515,2774,57.42,1.0
+frozen,Shoestring Fries,5391,5391,2296,57.41,1.0
+breakfast,Honey Nut Cheerios,26741,26741,11401,57.37,1.0
+dairy eggs,Vanilla Unsweetened Almond Milk,10972,10972,4678,57.36,1.0
+dry goods pasta,Bunny Pasta with Yummy Cheese Macaroni & Cheese,8103,8103,3455,57.36,1.0
+frozen,Pineapple Chunks,24950,24950,10650,57.31,1.0
+produce,Organic Ginger Root,52087,52087,22239,57.3,1.0
+produce,Large Greenhouse Tomato,10405,10405,4444,57.29,1.0
+snacks,Classic Mix Variety,5099,5099,2178,57.29,1.0
+frozen,Berry Medley,14227,14227,6081,57.26,1.0
+pantry,Crunchy Almond Butter,8324,8324,3565,57.17,1.0
+produce,Organic Iceberg Lettuce,14476,14476,6216,57.06,1.0
+produce,Red Mango,8259,8259,3553,56.98,1.0
+dairy eggs,Original Whipped Cream Cheese,11179,11179,4815,56.93,1.0
+dairy eggs,Natural Sharp Cheddar Sliced Cheese,7508,7508,3235,56.91,1.0
+produce,Whole White Mushrooms,6285,6285,2708,56.91,1.0
+frozen,Whole Strawberries,8822,8822,3802,56.9,1.0
+snacks,Cherry Pie Fruit & Nut Bar,5541,5541,2390,56.87,1.0
+produce,Cauliflower Florets,8135,8135,3510,56.85,1.0
+produce,Bunched Cilantro,45530,45530,19653,56.84,1.0
+snacks,Salt & Pepper Krinkle Chips,6438,6438,2781,56.8,1.0
+pantry,Organic Creamy Peanut Butter,18040,18040,7795,56.79,1.0
+frozen,Natural Chicken & Maple Breakfast Sausage Patty,5225,5225,2259,56.77,1.0
+dry goods pasta,Organic Macaroni Shells & Real Aged Cheddar,10907,10907,4720,56.73,1.0
+pantry,Creamy Almond Butter,21490,21490,9312,56.67,1.0
+breakfast,GOLEAN Crunch! Cereal,5158,5158,2235,56.67,1.0
+snacks,Organic Medjool Dates,10360,10360,4491,56.65,1.0
+produce,Organic Yellow Squash,11223,11223,4870,56.61,1.0
+produce,Organic Yams,20217,20217,8776,56.59,1.0
+produce,Organic Jalapeno Pepper,20262,20262,8800,56.57,1.0
+deli,Uncured Pepperoni,8010,8010,3480,56.55,1.0
+snacks,Original Fresh Stack Crackers,5055,5055,2199,56.5,1.0
+produce,Artichokes,6536,6536,2845,56.47,1.0
+deli,"Hummus, Hope, Original Recipe",5925,5925,2579,56.47,1.0
+dairy eggs,Provolone,8337,8337,3636,56.39,1.0
+produce,Kale Greens,12141,12141,5298,56.36,1.0
+beverages,Extra Ginger Brew Jamaican Style Ginger Beer,5381,5381,2348,56.36,1.0
+snacks,Sour Cream & Onion Potato Chips,6220,6220,2715,56.35,1.0
+dairy eggs,Organic Unsalted Butter,21509,21509,9392,56.33,1.0
+frozen,Organic Frozen Peas,20228,20228,8834,56.33,1.0
+produce,Russet Potato,29313,29313,12806,56.31,1.0
+frozen,Organic Seasoned Yukon Select Potatoes Hashed Browns,5413,5413,2365,56.31,1.0
+frozen,Cheese Pizza,7010,7010,3066,56.26,1.0
+frozen,Mango Chunks,17699,17699,7760,56.16,1.0
+produce,Vine Ripe Tomatoes,15367,15367,6737,56.16,1.0
+produce,Large Grapefruit,21451,21451,9428,56.05,1.0
+produce,English Seedless Cucumber,13034,13034,5729,56.05,1.0
+dry goods pasta,Organic Shells And White Cheddar,6370,6370,2800,56.04,1.0
+produce,Organic Bagged Carrots,8165,8165,3591,56.02,1.0
+dairy eggs,Total 0% Nonfat Plain Greek Yogurt,14549,14549,6407,55.96,1.0
+produce,Organic Orange Bell Pepper,10518,10518,4632,55.96,1.0
+produce,Organic Braeburn Apple,9720,9720,4288,55.88,1.0
+dairy eggs,Monterey Jack Cheese,6543,6543,2888,55.86,1.0
+dairy eggs,Feta Cheese Crumbles,32351,32351,14282,55.85,1.0
+produce,Organic Baby Kale Mix,10725,10725,4747,55.74,1.0
+snacks,Raisins,7821,7821,3463,55.72,1.0
+produce,Frozen Organic Strawberries,6141,6141,2719,55.72,1.0
+canned goods,Organic Garbanzo Beans,30055,30055,13313,55.7,1.0
+frozen,Naturals Savory Turkey Breakfast Sausage,8212,8212,3638,55.7,1.0
+snacks,Organic Lightly Salted Brown Rice Cakes,8357,8357,3703,55.69,1.0
+beverages,Lemon Lime Soda,5134,5134,2275,55.69,1.0
+dairy eggs,Organic Sour Cream,26691,26691,11840,55.64,1.0
+snacks,Blue Chips Corn Tortilla Chips,5154,5154,2287,55.63,1.0
+dairy eggs,Unsalted Butter,35667,35667,15837,55.6,1.0
+produce,Pineapple,7350,7350,3268,55.54,1.0
+produce,I Heart Baby Kale,12361,12361,5509,55.43,1.0
+bakery,Ezekiel 4:9 Sprouted Grain Tortillas,5868,5868,2618,55.39,1.0
+beverages,Organic Super Fruit Punch Juice Drink,5743,5743,2562,55.39,1.0
+snacks,Whole Almonds,12474,12474,5569,55.36,1.0
+produce,Organic Sugar Snap Peas,8423,8423,3768,55.27,1.0
+dry goods pasta,Fusilli No. 34,6773,6773,3031,55.25,1.0
+deli,Smoked Turkey Breast Slices,9746,9746,4369,55.17,1.0
+produce,Red Grapefruit,5708,5708,2559,55.17,1.0
+deli,Roasted Red Pepper Hummus,17038,17038,7660,55.04,1.0
+produce,White Onion,16155,16155,7264,55.04,1.0
+dairy eggs,Butter,7503,7503,3374,55.03,1.0
+frozen,Chicken Pot Pie,5484,5484,2466,55.03,1.0
+dairy eggs,Mozzarella Cheese,6558,6558,2950,55.02,1.0
+frozen,Sweet Potatoes,8229,8229,3702,55.01,1.0
+dairy eggs,Organic Whipped Naturally Buttery Spread,12648,12648,5693,54.99,1.0
+frozen,Organic Frozen Mango Chunks,10584,10584,4764,54.99,1.0
+snacks,Organic Blue Corn Tortilla Chips,13040,13040,5875,54.95,1.0
+produce,Organic Large Green Asparagus,19286,19286,8690,54.94,1.0
+dairy eggs,Goat Cheese Crumbles,13450,13450,6060,54.94,1.0
+produce,Asparation/Broccolini/Baby Broccoli,16535,16535,7458,54.9,1.0
+produce,Red Onion,43009,43009,19400,54.89,1.0
+canned goods,Black Beans No Salt Added,5740,5740,2590,54.88,1.0
+produce,Organic Whole Crimini Mushrooms,6757,6757,3052,54.83,1.0
+meat seafood,Organic Beef Uncured Hot Dogs,12230,12230,5529,54.79,1.0
+frozen,Organic Mixed Vegetables,9877,9877,4470,54.74,1.0
+snacks,Organic Wheat Square Crackers,6814,6814,3086,54.71,1.0
+breakfast,Vanilla Blueberry Clusters With Flax Seeds Granola,6122,6122,2773,54.7,1.0
+produce,Organic Mint,19745,19745,8948,54.68,1.0
+beverages,Sparkling Clementine Juice,6301,6301,2859,54.63,1.0
+produce,Iceberg Lettuce,12698,12698,5763,54.61,1.0
+household,White Giant Paper Towel Rolls,5878,5878,2671,54.56,1.0
+produce,Spinach,16829,16829,7653,54.52,1.0
+beverages,Arancita Rossa,6986,6986,3177,54.52,1.0
+meat seafood,Hardwood SmokedCenter Cut Original Bacon,5124,5124,2331,54.51,1.0
+produce,Gold Potato,8677,8677,3951,54.47,1.0
+meat seafood,Organic Chicken Thighs,7917,7917,3605,54.47,1.0
+produce,Stringless Sugar Snap Peas,5410,5410,2465,54.44,1.0
+produce,Baby Spinach Salad,5571,5571,2542,54.37,1.0
+snacks,Dark with 70% Cacao Content Organic Chocolate Bar,5201,5201,2377,54.3,1.0
+frozen,Organic Berry Blend,6500,6500,2973,54.26,1.0
+frozen,Gluten-Free Chicken Nuggets,5377,5377,2462,54.21,1.0
+dairy eggs,Unsalted Cultured Butter,6890,6890,3156,54.19,1.0
+produce,White Sliced Mushrooms,7004,7004,3211,54.15,1.0
+produce,Yellow Bell Pepper,25459,25459,11682,54.11,1.0
+frozen,Organic Sliced Peaches,9922,9922,4555,54.09,1.0
+dairy eggs,Emmentaler Swiss Slices,8215,8215,3774,54.06,1.0
+breakfast,Organic Old Fashioned Rolled Oats,20140,20140,9259,54.03,1.0
+produce,Bing Cherries,14618,14618,6723,54.01,1.0
+international,Taco Seasoning,8992,8992,4149,53.86,1.0
+frozen,Chocolate Ice Cream,13273,13273,6127,53.84,1.0
+meat seafood,Chicken & Apple Breakfast Sausage,5730,5730,2645,53.84,1.0
+produce,Bosc Pear,5711,5711,2636,53.84,1.0
+breakfast,Whole Grain Oat Cereal,6132,6132,2831,53.83,1.0
+pantry,Mild Salsa,14664,14664,6774,53.81,1.0
+produce,Brussels Sprouts,22275,22275,10294,53.79,1.0
+produce,Globe Eggplant,17257,17257,7982,53.75,1.0
+dry goods pasta,Macaroni & Cheese Dinner Original Flavor,6081,6081,2814,53.72,1.0
+deli,Classic Hummus Family Size,5873,5873,2728,53.55,1.0
+dry goods pasta,Penne Rigate,9097,9097,4231,53.49,1.0
+produce,Organic Rainbow Chard Vegetable,7292,7292,3401,53.36,1.0
+breakfast,Organic Cinnamon Crunch Cereal,8073,8073,3766,53.35,1.0
+produce,Organic Baby Bella Mushrooms,7118,7118,3322,53.33,1.0
+bakery,Large Burrito Flour Tortillas,6023,6023,2817,53.23,1.0
+meat seafood,Turkey Bacon,5132,5132,2401,53.22,1.0
+dairy eggs,Sour Cream,21540,21540,10082,53.19,1.0
+snacks,Multigrain Pita Chips,5307,5307,2486,53.16,1.0
+dairy eggs,Organic Coconut Milk,27255,27255,12769,53.15,1.0
+produce,Sweet Onion,19501,19501,9163,53.01,1.0
+snacks,Cheddar Bunnies Snack Crackers,10557,10557,4962,53.0,1.0
+produce,Organic Bunch Beets,14433,14433,6790,52.96,1.0
+produce,Organic Green Beans,6704,6704,3159,52.88,1.0
+beverages,Canned Aranciata Orange,6257,6257,2948,52.88,1.0
+canned goods,Organic Chicken Bone Broth,8479,8479,3997,52.86,1.0
+dry goods pasta,Organic Tomato Basil Pasta Sauce,16824,16824,7932,52.85,1.0
+produce,Kiwi,10872,10872,5127,52.84,1.0
+produce,Organic Peeled & Cooked Beets,5512,5512,2600,52.83,1.0
+produce,Red Plums,8869,8869,4185,52.81,1.0
+dry goods pasta,Original Rice Pilaf Mix,8329,8329,3933,52.78,1.0
+deli,Classic Hummus,12196,12196,5760,52.77,1.0
+dry goods pasta,Organic Penne Rigate,7545,7545,3568,52.71,1.0
+frozen,Organic Chopped Spinach,11925,11925,5647,52.65,1.0
+produce,White Peach,8856,8856,4196,52.62,1.0
+dry goods pasta,Organic Whole Wheat Fusilli,6948,6948,3292,52.62,1.0
+household,Ultra Soft Facial Tissues,6394,6394,3032,52.58,1.0
+produce,Black Plum,9270,9270,4397,52.57,1.0
+dry goods pasta,Macaroni Shells & White Cheddar Cheese,8200,8200,3891,52.55,1.0
+produce,Garnet Sweet Potato (Yam),6735,6735,3196,52.55,1.0
+produce,Bicolor Sweet Corn,9399,9399,4461,52.54,1.0
+dairy eggs,Dairy Free Unsweetened Coconut Milk,8076,8076,3837,52.49,1.0
+produce,Organic Celery Hearts,23826,23826,11328,52.46,1.0
+pantry,Creamy Peanut Butter,20033,20033,9530,52.43,1.0
+pantry,Crescent Rolls,8150,8150,3877,52.43,1.0
+produce,Sweet Corn On The Cob,5355,5355,2548,52.42,1.0
+dry goods pasta,Marinara Pasta Sauce,11066,11066,5271,52.37,1.0
+frozen,Milk and Cookies Ice Cream,5003,5003,2383,52.37,1.0
+dairy eggs,Garlic & Fine Herbs Gournay Cheese,8082,8082,3856,52.29,1.0
+dry goods pasta,Organic Spaghetti Pasta,6310,6310,3018,52.17,1.0
+beverages,Ginger Ale,12536,12536,6002,52.12,1.0
+pantry,Organic Strawberry Fruit Spread,11238,11238,5385,52.08,1.0
+produce,Red Seedless Grapes,9182,9182,4406,52.01,1.0
+produce,Organic Leek,19671,19671,9444,51.99,1.0
+dairy eggs,Shredded Sharp Cheddar Cheese,7117,7117,3417,51.99,1.0
+produce,Green Onions,26536,26536,12749,51.96,1.0
+bakery,Hot Dog Buns,6742,6742,3244,51.88,1.0
+produce,Organic Green Cabbage,21352,21352,10278,51.86,1.0
+dairy eggs,Goat Cheese Log,5942,5942,2863,51.82,1.0
+dairy eggs,Fresh Mozzarella Ball,10101,10101,4882,51.67,1.0
+dairy eggs,Shredded Mozzarella,21999,21999,10637,51.65,1.0
+dairy eggs,Sweet Cream Salted Butter,5276,5276,2555,51.57,1.0
+produce,Organic Mango,9382,9382,4555,51.45,1.0
+produce,Sugar Snap Peas,14120,14120,6860,51.42,1.0
+produce,Organic Red On the Vine Tomato,11466,11466,5573,51.4,1.0
+produce,Parsley,5362,5362,2610,51.32,1.0
+dry goods pasta,Spaghetti,15813,15813,7701,51.3,1.0
+frozen,Shredded Hash Browns,6925,6925,3373,51.29,1.0
+produce,Organic Basil,26668,26668,13000,51.25,1.0
+produce,Organic Green Onions,8138,8138,3969,51.23,1.0
+produce,Celery Sticks,7393,7393,3608,51.2,1.0
+dairy eggs,Salted Sweet Cream Butter,6240,6240,3051,51.11,1.0
+pantry,Flaky Biscuits,6877,6877,3363,51.1,1.0
+frozen,Mediterranean Mint Gelato,7319,7319,3585,51.02,1.0
+produce,Seedless Small Watermelon,13996,13996,6859,50.99,1.0
+snacks,Original Restaurant Style Tortilla Chips,6243,6243,3060,50.99,1.0
+frozen,Organic Cut Green Beans,7144,7144,3504,50.95,1.0
+frozen,Pad Thai,5321,5321,2611,50.93,1.0
+breakfast,Organic Honey Nut O's Cereal,5216,5216,2564,50.84,1.0
+produce,Organic Fresh Basil,11930,11930,5877,50.74,1.0
+produce,Organic Red Cabbage,15055,15055,7419,50.72,1.0
+produce,"Organic Butterhead (Boston, Butter, Bibb) Lettuce",12137,12137,5982,50.71,1.0
+produce,Organic English Cucumber,8158,8158,4021,50.71,1.0
+canned goods,Organic Creamy Tomato Soup,7212,7212,3555,50.71,1.0
+deli,Sliced Prosciutto,5051,5051,2494,50.62,1.0
+babies,Kids Sensible Foods Broccoli Littles,5700,5700,2817,50.58,1.0
+dairy eggs,Heavy Whipping Cream,20684,20684,10228,50.55,1.0
+bakery,Super Soft Taco Flour Tortillas,7063,7063,3500,50.45,1.0
+frozen,Mint Chip,5502,5502,2732,50.35,1.0
+produce,Organic Rainbow Carrots,14687,14687,7306,50.26,1.0
+deli,Prosciutto,5135,5135,2558,50.19,1.0
+dairy eggs,Organic Cream Cheese Bar,10653,10653,5307,50.18,1.0
+produce,Organic Cauliflower,12492,12492,6229,50.14,1.0
+meat seafood,Low Sodium Bacon,5116,5116,2552,50.12,1.0
+produce,Yellow Straightneck Squash,6481,6481,3234,50.1,1.0
+dry goods pasta,Organic Whole Wheat Penne Rigate,5519,5519,2763,49.94,1.0
+meat seafood,Beef Franks,6409,6409,3211,49.9,1.0
+produce,Peach,6274,6274,3143,49.9,1.0
+dairy eggs,Cultured Low Fat Buttermilk,5504,5504,2758,49.89,1.0
+dry goods pasta,Organic Marinara Pasta Sauce,6436,6436,3232,49.78,1.0
+produce,Shallot,17401,17401,8742,49.76,1.0
+snacks,Walnut Halves & Pieces,10531,10531,5291,49.76,1.0
+produce,Sweet Onions,7024,7024,3529,49.76,1.0
+produce,Organic Broccoli Crown,5902,5902,2966,49.75,1.0
+produce,Organic Dill,15954,15954,8018,49.74,1.0
+frozen,Vanilla Ice Cream,12117,12117,6107,49.6,1.0
+produce,Sweet Potato Yam,6262,6262,3156,49.6,1.0
+dry goods pasta,Shells & Real Aged Cheddar Macaroni & Cheese,7460,7460,3766,49.52,1.0
+canned goods,Black Beans,13525,13525,6829,49.51,1.0
+snacks,Original Black Box Tablewater Cracker,7464,7464,3774,49.44,1.0
+dairy eggs,Philadelphia Cream Cheese Spread,5115,5115,2587,49.42,1.0
+snacks,Scoops! Tortilla Chips,7625,7625,3862,49.35,1.0
+canned goods,Organic Whole Kernel Sweet Corn No Salt Added,12738,12738,6457,49.31,1.0
+canned goods,"Tomatoes, Whole Peeled",6213,6213,3151,49.28,1.0
+pantry,Organic Medium Salsa,14678,14678,7447,49.26,1.0
+pantry,Organic Extra Virgin Olive Oil,13216,13216,6710,49.23,1.0
+pantry,Strawberry Preserves,15253,15253,7745,49.22,1.0
+dry goods pasta,Penne Rigate #41 Pasta,6763,6763,3434,49.22,1.0
+canned goods,Organic No Salt Added Diced Tomatoes,10303,10303,5238,49.16,1.0
+pantry,Raspberry Preserves,9989,9989,5078,49.16,1.0
+frozen,Americone Dream® Ice Cream,6155,6155,3135,49.07,1.0
+canned goods,Organic Pinto Beans,10829,10829,5547,48.78,1.0
+frozen,Frozen Peaches,5260,5260,2695,48.76,1.0
+produce,Organic Red Potato,9381,9381,4811,48.72,1.0
+produce,Fresh Ginger Root,24130,24130,12445,48.43,1.0
+produce,Romaine Lettuce,10281,10281,5307,48.38,1.0
+bakery,White Corn Tortillas,6575,6575,3394,48.38,1.0
+produce,Organic Black Plum,5341,5341,2757,48.38,1.0
+produce,Yukon Gold Potatoes 5lb Bag,7673,7673,3967,48.3,1.0
+produce,Organic Russet Potato Bag,5448,5448,2818,48.27,1.0
+dairy eggs,Light Sour Cream,5528,5528,2865,48.17,1.0
+dry goods pasta,Spaghetti  No 12,8153,8153,4229,48.13,1.0
+missing,Organic Riced Cauliflower,8366,8366,4342,48.1,1.0
+canned goods,Organic Low Sodium Chicken Broth,17716,17716,9239,47.85,1.0
+household,Natural Free & Clear Dish Liquid,9175,9175,4798,47.71,1.0
+pantry,Extra Virgin Olive Oil,50255,50255,26301,47.66,1.0
+produce,Blood Oranges,10421,10421,5454,47.66,1.0
+canned goods,Organic Vegetable Broth,11703,11703,6126,47.65,1.0
+pantry,Crunchy Peanut Butter,5139,5139,2691,47.64,1.0
+canned goods,Organic Diced Tomatoes,21997,21997,11529,47.59,1.0
+produce,Potato Yukon Gold Organic,12709,12709,6669,47.53,1.0
+frozen,Chocolate Chip Cookie Dough Ice Cream,8137,8137,4274,47.47,1.0
+dairy eggs,Organic Lite Coconut Milk,8019,8019,4213,47.46,1.0
+frozen,Organic Vanilla Bean Ice Cream,5892,5892,3097,47.44,1.0
+produce,Lime,10576,10576,5564,47.39,1.0
+canned goods,Crushed Tomatoes,11872,11872,6247,47.38,1.0
+frozen,Organic Edamame,7595,7595,3998,47.36,1.0
+frozen,Green Peas,11253,11253,5928,47.32,1.0
+frozen,Strawberry Ice Cream,6129,6129,3236,47.2,1.0
+produce,Heirloom Tomato,5158,5158,2730,47.07,1.0
+snacks,Pita Chips Simply Naked,11178,11178,5929,46.96,1.0
+produce,Organic Romaine Hearts,12495,12495,6628,46.95,1.0
+pantry,Hazelnut Spread With Skim Milk & Cocoa,6202,6202,3292,46.92,1.0
+canned goods,Organic Chicken Broth,11297,11297,6010,46.8,1.0
+produce,Organic Butternut Squash,19847,19847,10571,46.74,1.0
+produce,Grape Tomatoes,8698,8698,4647,46.57,1.0
+dry goods pasta,Penne Pasta,7558,7558,4040,46.55,1.0
+canned goods,Organic Free Range Chicken Broth,12849,12849,6873,46.51,1.0
+canned goods,Organic Chicken Stock,10521,10521,5629,46.5,1.0
+frozen,Sweet Potato Fries with Sea Salt,5712,5712,3057,46.48,1.0
+produce,Bunny-Luv Fresh Organic Carrots,10347,10347,5546,46.4,1.0
+meat seafood,Mild Italian Chicken Sausage,5813,5813,3120,46.33,1.0
+frozen,Birthday Cake Light Ice Cream,5129,5129,2753,46.32,1.0
+produce,Organic Spaghetti Squash,13637,13637,7327,46.27,1.0
+produce,Fancy Eggplant,7805,7805,4201,46.18,1.0
+breakfast,Gluten Free Old Fashioned Rolled Oats,5194,5194,2799,46.11,1.0
+frozen,Caramel Cookie Crunch Gelato,5517,5517,2974,46.09,1.0
+household,Select-A-Size White Paper Towels,6592,6592,3556,46.06,1.0
+canned goods,Organic Low Sodium Vegetable Broth,10375,10375,5604,45.99,1.0
+dairy eggs,Purity Farms Ghee Clarified Butter,7522,7522,4080,45.76,1.0
+canned goods,Fresh Cut Golden Sweet Whole Kernel Corn,6002,6002,3257,45.73,1.0
+produce,Pomegranate,6287,6287,3415,45.68,1.0
+produce,California Cauliflower,5065,5065,2767,45.37,1.0
+dry goods pasta,Spaghetti Pasta,7969,7969,4361,45.28,1.0
+produce,Organic Cherries,5629,5629,3080,45.28,1.0
+canned goods,Tomato Sauce,12906,12906,7071,45.21,1.0
+frozen,Chopped Spinach,8559,8559,4719,44.87,1.0
+bakery,Corn Tortillas,14905,14905,8224,44.82,1.0
+frozen,Half Baked® Ice Cream,5928,5928,3278,44.7,1.0
+deli,Roasted Garlic Hummus,5979,5979,3313,44.59,1.0
+produce,Poblano Pepper,6518,6518,3613,44.57,1.0
+produce,Serrano Chile Peppers,7912,7912,4391,44.5,1.0
+produce,Red Potatoes,10415,10415,5785,44.46,1.0
+canned goods,Organic Cannellini Beans,7890,7890,4382,44.46,1.0
+pantry,Classic Almond Butter,6470,6470,3611,44.19,1.0
+canned goods,Organic Low Sodium Chicken Cooking Stock,6475,6475,3616,44.15,1.0
+dairy eggs,Pure & Natural Sour Cream,10483,10483,5864,44.06,1.0
+dry goods pasta,Basil Pesto,15638,15638,8761,43.98,1.0
+canned goods,Organic Tomato Sauce,13597,13597,7623,43.94,1.0
+produce,"Parsley, Italian (Flat), New England Grown",8736,8736,4898,43.93,1.0
+produce,"Flat Parsley, Bunch",13378,13378,7513,43.84,1.0
+canned goods,Crushed Tomatoes With Basil,5395,5395,3036,43.73,1.0
+produce,Mint,10347,10347,5843,43.53,1.0
+canned goods,Chicken Broth,5468,5468,3091,43.47,1.0
+produce,Organic Hot House Tomato,7548,7548,4281,43.28,1.0
+dairy eggs,Cream Cheese,6975,6975,3957,43.27,1.0
+canned goods,Diced Tomatoes,13852,13852,7873,43.16,1.0
+produce,Celery,6722,6722,3840,42.87,1.0
+pantry,Peanut Butter Creamy With Salt,6247,6247,3572,42.82,1.0
+breakfast,Steel Cut Oats,5280,5280,3043,42.37,1.0
+produce,Bok Choy,6165,6165,3563,42.21,1.0
+dry goods pasta,Organic Short Grain Brown Rice,8138,8138,4709,42.14,1.0
+produce,Russet Potatoes,5853,5853,3387,42.13,1.0
+produce,Basil,7498,7498,4348,42.01,1.0
+dry goods pasta,Organic Red Lentils,7836,7836,4545,42.0,1.0
+canned goods,Organic Free Range Low Sodium Chicken Broth,7336,7336,4255,42.0,1.0
+pantry,Semi-Sweet Chocolate Premium Baking Chips,5171,5171,3007,41.85,1.0
+canned goods,Organic Tomato Paste,17629,17629,10259,41.81,1.0
+produce,Organic Red Potatoes,8550,8550,4980,41.75,1.0
+frozen,Sea Salt Caramel Gelato,6671,6671,3889,41.7,1.0
+dairy eggs,Grated Parmesan Cheese,7696,7696,4492,41.63,1.0
+pantry,100% Pure Pumpkin,8478,8478,4951,41.6,1.0
+dry goods pasta,Garlic Couscous,6204,6204,3623,41.6,1.0
+produce,Organic Thyme,19544,19544,11442,41.46,1.0
+produce,"Dressing, Jersey Sweet Onion, Calorie Free",8579,8579,5040,41.25,1.0
+pantry,Italian Extra Virgin Olive Oil,12318,12318,7246,41.18,1.0
+canned goods,Organic Chicken Noodle Soup,6499,6499,3829,41.08,1.0
+snacks,Saltine Crackers,6871,6871,4055,40.98,1.0
+produce,Butternut Squash,9458,9458,5585,40.95,1.0
+dry goods pasta,Angel Hair Pasta,6328,6328,3755,40.66,1.0
+canned goods,Organic Whole Peeled Tomatoes,5488,5488,3260,40.6,1.0
+dry goods pasta,Organic Green Lentils,7299,7299,4338,40.57,1.0
+dairy eggs,Blue Cheese Crumbles,6315,6315,3754,40.55,1.0
+dairy eggs,Philadelphia Original Cream Cheese,7167,7167,4277,40.32,1.0
+pantry,Real Mayonnaise,10630,10630,6347,40.29,1.0
+dry goods pasta,Organic Long Grain White Rice,8598,8598,5149,40.11,1.0
+snacks,Dried Sweetened Cranberries,6371,6371,3821,40.03,1.0
+canned goods,Organic Crushed Fire Roasted Tomatoes,6999,6999,4205,39.92,1.0
+produce,Ataulfo Mango,5569,5569,3350,39.85,1.0
+household,Lemon Verbena Dish Soap,6471,6471,3894,39.82,1.0
+frozen,Tahitian Vanilla Bean Gelato,5140,5140,3095,39.79,1.0
+pantry,Original Hot Sauce,12048,12048,7303,39.38,1.0
+pantry,Unrefined Virgin Coconut Oil,9490,9490,5759,39.32,1.0
+pantry,Organic Mayonnaise,8817,8817,5358,39.23,1.0
+pantry,Organic Mountain Forest Amber Honey,7358,7358,4484,39.06,1.0
+pantry,Organic Ketchup,15304,15304,9354,38.88,1.0
+produce,Cauliflower,6127,6127,3747,38.84,1.0
+dairy eggs,Whole Milk Ricotta Cheese,10434,10434,6410,38.57,1.0
+pantry,Organic Cane Sugar,6550,6550,4052,38.14,1.0
+dairy eggs,100% Grated Parmesan Cheese,5795,5795,3597,37.93,1.0
+produce,Organic Rosemary,10390,10390,6519,37.26,1.0
+dry goods pasta,Organic Orzo,5199,5199,3287,36.78,1.0
+snacks,Chopped Walnuts,10027,10027,6388,36.29,1.0
+pantry,Unbleached All-Purpose Flour,5177,5177,3312,36.02,1.0
+canned goods,Mild Diced Green Chiles,6183,6183,3965,35.87,1.0
+pantry,Canola Oil,9783,9783,6284,35.77,1.0
+pantry,Cane Sugar,8519,8519,5474,35.74,1.0
+pantry,Organic Unbleached All-Purpose Flour,9292,9292,6052,34.87,1.0
+pantry,Premium Pure Cane Granulated Sugar,7640,7640,4998,34.58,1.0
+pantry,Organic Distilled White Vinegar,9113,9113,6041,33.71,1.0
+pantry,Squeeze Tomato Ketchup,7988,7988,5321,33.39,1.0
+personal care,Lavender Hand Soap,5941,5941,3958,33.38,1.0
+produce,Thyme,5136,5136,3424,33.33,1.0
+dry goods pasta,Tomato Paste,11279,11279,7562,32.96,1.0
+household,Gallon Freezer Bags,5537,5537,3713,32.94,1.0
+pantry,Apple Cider Vinegar,9710,9710,6589,32.14,1.0
+pantry,Tomato Ketchup,13039,13039,8851,32.12,1.0
+canned goods,Organic Beef Broth,7306,7306,4984,31.78,1.0
+pantry,All Purpose Flour,5270,5270,3704,29.72,1.0
+pantry,Ranch Dressing,6719,6719,4807,28.46,1.0
+produce,Organic Sage,5262,5262,3811,27.58,1.0
+pantry,Light Brown Sugar,13354,13354,9674,27.56,1.0
+pantry,Panko Bread Crumbs,9008,9008,6553,27.25,1.0
+pantry,Dijon Mustard,5046,5046,3674,27.19,1.0
+pantry,Organic Tahini,6344,6344,4642,26.83,1.0
+pantry,Organic Raw Unfiltered Apple Cider Vinegar,8408,8408,6232,25.88,1.0
+pantry,Organic Dijon Mustard,11103,11103,8319,25.07,1.0
+pantry,Organic Vanilla Extract,9450,9450,7182,24.0,1.0
+pantry,Organic Yellow Mustard,6046,6046,4622,23.55,1.0
+pantry,Pure Baking Soda,7952,7952,6147,22.7,1.0
+household,Aluminum Foil,10774,10774,8433,21.73,1.0
+pantry,Classic Yellow Mustard,5158,5158,4050,21.48,1.0
+pantry,Oregano,5482,5482,4507,17.79,1.0
+pantry,Garlic Powder,6299,6299,5304,15.8,1.0

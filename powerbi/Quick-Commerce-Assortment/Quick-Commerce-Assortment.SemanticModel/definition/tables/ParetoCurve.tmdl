@@ -1,0 +1,34 @@
+table ParetoCurve
+	lineageTag: 137b823f-b81d-56b3-9fe3-e0bcfd868424
+
+	measure 'SKU Share' = SUM(ParetoCurve[PctProducts]) / 100
+		formatString: 0.0%
+		lineageTag: 6aa6694a-9ff1-591d-a4fa-f4f7ac02da00
+
+	measure 'Demand Share' = SUM(ParetoCurve[PctVolume]) / 100
+		formatString: 0.0%
+		lineageTag: 1674e530-5675-502b-b829-a605dabe50fc
+
+	column PctProducts
+		dataType: double
+		lineageTag: 279ba9bb-16df-51ff-af25-2a34964a0934
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: PctProducts
+
+	column PctVolume
+		dataType: double
+		lineageTag: 9de72c3d-508e-5518-9abd-44d2153fa2e9
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: PctVolume
+
+	partition ParetoCurve = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\ParetoCurve.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"PctProducts", type number}, {"PctVolume", type number}})
+				in
+				    Typed

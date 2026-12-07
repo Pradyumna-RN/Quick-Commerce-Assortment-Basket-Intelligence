@@ -1,0 +1,62 @@
+table Lifecycle
+	lineageTag: 86015717-e3b6-549a-9de9-1b3304ce7611
+
+	measure 'Avg Basket' = SUM(Lifecycle[AvgBasket])
+		formatString: 0.00
+		lineageTag: cd0e38bf-05a3-5893-aa53-d814ea3f11f3
+
+	measure 'Repeat Share' = SUM(Lifecycle[ReorderPct]) / 100
+		formatString: 0.0%
+		lineageTag: 42b9280a-4ea0-5d83-a2da-1fa017083131
+
+	column Tenure
+		dataType: string
+		lineageTag: 4badd47b-757f-5add-b69b-0d19d68010ca
+		summarizeBy: none
+		sortByColumn: SortKey
+		sourceColumn: Tenure
+
+	column SortKey
+		dataType: int64
+		lineageTag: 4d4f9121-2038-5a55-bbc6-64f14c240bf5
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: SortKey
+
+	column Orders
+		dataType: int64
+		lineageTag: 655c39fb-7f39-5258-a1ea-1aedce59e0b1
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Orders
+
+	column Customers
+		dataType: int64
+		lineageTag: a0fa64b6-3071-5bd1-8081-96ca05258643
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Customers
+
+	column AvgBasket
+		dataType: double
+		lineageTag: 36983566-2158-5055-a38b-d2e36a0f2e68
+		formatString: 0.00
+		summarizeBy: sum
+		sourceColumn: AvgBasket
+
+	column ReorderPct
+		dataType: double
+		lineageTag: 3c2c0b8b-0bd7-5035-a415-0c3c3111dd77
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: ReorderPct
+
+	partition Lifecycle = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Lifecycle.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Tenure", type text}, {"SortKey", Int64.Type}, {"Orders", Int64.Type}, {"Customers", Int64.Type}, {"AvgBasket", type number}, {"ReorderPct", type number}})
+				in
+				    Typed

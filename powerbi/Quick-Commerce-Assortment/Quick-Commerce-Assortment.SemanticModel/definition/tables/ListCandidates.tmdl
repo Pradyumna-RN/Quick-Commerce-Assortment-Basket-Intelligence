@@ -1,0 +1,38 @@
+table ListCandidates
+	lineageTag: bcb5ba6f-4031-544e-9243-2a62289070f2
+
+	column Department
+		dataType: string
+		lineageTag: 35019fd7-d928-516c-a0e8-5fd1d4d7a838
+		summarizeBy: none
+		sourceColumn: Department
+
+	column ProductName
+		dataType: string
+		lineageTag: 2c97876c-b34f-5d7d-90af-f4afca3d4b13
+		summarizeBy: none
+		sourceColumn: ProductName
+
+	column Lines
+		dataType: int64
+		lineageTag: b73de584-1f5f-5e09-8907-49bee916233e
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Lines
+
+	column ReorderPct
+		dataType: double
+		lineageTag: 1c69206d-d941-573a-9138-adbce77c0215
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: ReorderPct
+
+	partition ListCandidates = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\ListCandidates.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"ProductName", type text}, {"Lines", Int64.Type}, {"ReorderPct", type number}})
+				in
+				    Typed

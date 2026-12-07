@@ -1,0 +1,25 @@
+table Concentration
+	lineageTag: 096c05dc-e031-55ba-a91f-e045d2018165
+
+	column Segment
+		dataType: string
+		lineageTag: dc7356ff-b000-5f20-bb5f-cbe38b1b20a5
+		summarizeBy: none
+		sourceColumn: Segment
+
+	column Products
+		dataType: int64
+		lineageTag: a6ba7383-fadc-5321-ad6f-e4c91c323cba
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Products
+
+	partition Concentration = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Concentration.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Segment", type text}, {"Products", Int64.Type}})
+				in
+				    Typed

@@ -1,0 +1,72 @@
+table Departments
+	lineageTag: 320c39c0-1e96-57e6-b741-d42f4f65585e
+
+	measure 'Penetration' = SUM(Departments[PenetrationPct]) / 100
+		formatString: 0.0%
+		lineageTag: 601b737a-648b-54f2-ab25-c426ec01ade4
+
+	measure 'Repeat Rate' = SUM(Departments[ReorderPct]) / 100
+		formatString: 0.0%
+		lineageTag: 603c4573-f791-5a47-b68d-96f2ff73bc2e
+
+	measure 'Dept Orders' = SUM(Departments[Orders])
+		formatString: 0.00,,"M"
+		lineageTag: 39e95ddd-b2ac-5312-9a2f-7bf53191a9cf
+
+	column Department
+		dataType: string
+		lineageTag: 8074f62a-2a0b-5d35-890b-fba815d3f9a3
+		summarizeBy: none
+		sourceColumn: Department
+
+	column Lines
+		dataType: int64
+		lineageTag: 4e1b6b98-f283-5ba0-b54a-5b64efd4b59f
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Lines
+
+	column DistinctProducts
+		dataType: int64
+		lineageTag: 05918548-e26b-5e7e-a563-0e69de741a6a
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: DistinctProducts
+
+	column Orders
+		dataType: int64
+		lineageTag: 934929bc-3b0b-5568-94ff-c3896f673115
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Orders
+
+	column PenetrationPct
+		dataType: double
+		lineageTag: 47484952-16b6-567a-88b0-54d4c64cacc4
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: PenetrationPct
+
+	column ReorderPct
+		dataType: double
+		lineageTag: ed14beaa-4bfd-5621-84e4-59274186681f
+		formatString: 0.0
+		summarizeBy: sum
+		sourceColumn: ReorderPct
+
+	column ItemsPerBasket
+		dataType: double
+		lineageTag: 6dd27b1b-19f1-502a-b367-446e75c02c33
+		formatString: 0.00
+		summarizeBy: sum
+		sourceColumn: ItemsPerBasket
+
+	partition Departments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Departments.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"Lines", Int64.Type}, {"DistinctProducts", Int64.Type}, {"Orders", Int64.Type}, {"PenetrationPct", type number}, {"ReorderPct", type number}, {"ItemsPerBasket", type number}})
+				in
+				    Typed
