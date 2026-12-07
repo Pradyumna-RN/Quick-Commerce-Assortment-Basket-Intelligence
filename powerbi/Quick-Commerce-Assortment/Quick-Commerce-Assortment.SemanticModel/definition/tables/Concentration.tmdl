@@ -1,6 +1,10 @@
 table Concentration
 	lineageTag: 096c05dc-e031-55ba-a91f-e045d2018165
 
+	measure 'Product Count' = SUM(Concentration[Products])
+		formatString: #,0
+		lineageTag: d0584a6e-de84-5e3c-b6a8-4898b897fd3a
+
 	column Segment
 		dataType: string
 		lineageTag: dc7356ff-b000-5f20-bb5f-cbe38b1b20a5
