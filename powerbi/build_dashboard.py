@@ -739,7 +739,7 @@ def page_operations():
                                                   meas("Hours", "Orders Shade", native="Orders Shade")]},
                 },
                 objects=_heat_objects(),
-                title="Orders by day × hour — baskets per slot · peak Sun 10:00 (52,999)",
+                title="Orders by day × hour — baskets per slot · peak Sun 10:00 (52,999) — darker = more orders",
                 bg=WHITE))
     V.append(textbox("dnote", 16, 696, 1248, 28, [
         [run("Day names assume 0 = Saturday.", size="10pt", bold=True, color=EMERALD_DEEP)],

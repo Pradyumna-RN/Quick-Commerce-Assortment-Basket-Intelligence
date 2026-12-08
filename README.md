@@ -2,7 +2,7 @@
 
 ![Power BI page 1 — demand and loyalty](assets/dashboard-powerbi-1.png)
 
-![Power BI page 2 — bundles, listings and timing](assets/dashboard-powerbi-2.png)
+![Power BI page 2 — customer behaviour and bundles](assets/dashboard-powerbi-2.png)
 
 ![Power BI page 3 — operations](assets/dashboard-powerbi-3.png)
 
@@ -63,7 +63,7 @@ The raw CSVs (~700 MB) load into a persistent DuckDB warehouse. A **32.4M-row `o
 ```
 Quick-Commerce-Assortment-Basket-Intelligence/
 ├── dashboard/            # interactive report (open index.html)
-├── powerbi/              # Power BI mirror of the dashboard, 2 pages (see powerbi/README.md)
+├── powerbi/              # Power BI mirror of the dashboard, 3 pages (see powerbi/README.md)
 ├── data/
 │   ├── raw/              # downloaded CSVs (not committed)
 │   ├── instacart.duckdb  # local warehouse (not committed)
@@ -100,4 +100,4 @@ python powerbi/build_dashboard.py   # optional: rebuild the Power BI report defi
 
 ## Skills demonstrated
 
-DuckDB SQL · multi-table joins on 32M rows · window functions · market-basket affinity (support / lift) · Pareto/ABC analysis · lifecycle segmentation · operations scheduling · dashboard design · explicit trade-off framing and limitations
+DuckDB SQL · multi-table joins on 32M rows · window functions · market-basket affinity (support / lift) · Pareto/ABC analysis · lifecycle segmentation · dashboard design · explicit trade-off framing and limitations
