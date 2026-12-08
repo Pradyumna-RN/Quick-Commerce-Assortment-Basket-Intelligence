@@ -8,7 +8,7 @@
 
 **Business question:** a dark store has finite shelf space and finite picker capacity. Which products carry demand, which listings look popular but disappoint, what sells together, and when does demand land? In short — **what should a quick-commerce operator stock, delist and bundle?**
 
-[Open the dashboard](https://pradyumna-rn.github.io/Quick-Commerce-Assortment-Basket-Intelligence/dashboard/) · 3.21M orders · 206k customers · 32.4M order lines · 49,677 products
+Power BI report: `powerbi/Quick-Commerce-Assortment/Quick-Commerce-Assortment.pbip` · 3.21M orders · 206k customers · 32.4M order lines · 49,677 products
 
 ---
 
@@ -62,7 +62,6 @@ The raw CSVs (~700 MB) load into a persistent DuckDB warehouse. A **32.4M-row `o
 
 ```
 Quick-Commerce-Assortment-Basket-Intelligence/
-├── dashboard/            # interactive report (open index.html)
 ├── powerbi/              # Power BI mirror of the dashboard, 3 pages (see powerbi/README.md)
 ├── data/
 │   ├── raw/              # downloaded CSVs (not committed)
@@ -85,7 +84,7 @@ python src/download_data.py   # ~700 MB, once
 python src/build.py           # ~10 s
 python src/analyze.py   # also writes the CSV extracts under powerbi/Quick-Commerce-Assortment/data/
 python powerbi/build_dashboard.py   # optional: rebuild the Power BI report definition
-# open dashboard/index.html
+# open powerbi/Quick-Commerce-Assortment/Quick-Commerce-Assortment.pbip in Power BI Desktop (see powerbi/README.md)
 ```
 
 ## Caveats
