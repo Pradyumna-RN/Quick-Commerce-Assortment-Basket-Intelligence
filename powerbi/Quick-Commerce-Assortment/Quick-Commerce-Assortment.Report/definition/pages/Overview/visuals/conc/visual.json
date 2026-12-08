@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "conc",
   "position": {
-    "x": 648,
-    "y": 164,
+    "x": 740,
+    "y": 168,
     "z": 0,
-    "height": 250,
-    "width": 220,
+    "height": 220,
+    "width": 524,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "barChart",
     "query": {
       "queryState": {
         "Category": {
@@ -46,8 +46,7 @@
                 }
               },
               "queryRef": "Concentration.Product Count",
-              "nativeQueryRef": "Products",
-              "displayName": "Products"
+              "nativeQueryRef": "Products"
             }
           ]
         }
@@ -80,7 +79,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#b45309'"
+                      "Value": "'#0E9F6E'"
                     }
                   }
                 }
@@ -102,7 +101,18 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "10D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -118,6 +128,17 @@
                   "Value": "9D"
                 }
               }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -128,7 +149,18 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -150,14 +182,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'SKU concentration'"
+                  "Value": "'Assortment concentration — SKUs to reach 80% of demand'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -173,9 +205,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

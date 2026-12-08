@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "dept",
   "position": {
-    "x": 880,
-    "y": 164,
+    "x": 16,
+    "y": 442,
     "z": 0,
-    "height": 250,
-    "width": 384,
+    "height": 232,
+    "width": 876,
     "tabOrder": 0
   },
   "visual": {
@@ -46,8 +46,7 @@
                 }
               },
               "queryRef": "Departments.Penetration",
-              "nativeQueryRef": "Penetration",
-              "displayName": "Penetration"
+              "nativeQueryRef": "Penetration"
             }
           ]
         },
@@ -65,8 +64,7 @@
                 }
               },
               "queryRef": "Departments.Repeat Rate",
-              "nativeQueryRef": "Repeat Rate",
-              "displayName": "Repeat Rate"
+              "nativeQueryRef": "Repeat Rate"
             }
           ]
         },
@@ -84,25 +82,131 @@
                 }
               },
               "queryRef": "Departments.Dept Orders",
-              "nativeQueryRef": "Dept Orders",
-              "displayName": "Dept Orders"
+              "nativeQueryRef": "Dept Orders"
+            }
+          ]
+        },
+        "Legend": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Departments"
+                    }
+                  },
+                  "Property": "LoyaltyBand"
+                }
+              },
+              "queryRef": "Departments.LoyaltyBand",
+              "nativeQueryRef": "LoyaltyBand"
             }
           ]
         }
       }
     },
     "objects": {
-      "bubbles": [
+      "labels": [
         {
           "properties": {
-            "fill": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "color": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2563eb'"
+                      "Value": "'#5B6B62'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "labelFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "labelFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bottom'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
@@ -124,14 +228,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Departments: penetration vs. loyalty'"
+                  "Value": "'Penetration vs loyalty by department — bubble = orders in department'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -147,9 +251,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "list",
   "position": {
-    "x": 1010,
-    "y": 380,
+    "x": 646,
+    "y": 545,
     "z": 0,
-    "height": 320,
-    "width": 254,
+    "height": 165,
+    "width": 618,
     "tabOrder": 0
   },
   "visual": {
@@ -37,14 +37,60 @@
                       "Entity": "ListCandidates"
                     }
                   },
+                  "Property": "Department"
+                }
+              },
+              "queryRef": "ListCandidates.Department",
+              "nativeQueryRef": "Dept"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ListCandidates"
+                    }
+                  },
                   "Property": "ReorderPct"
                 }
               },
               "queryRef": "ListCandidates.ReorderPct",
               "nativeQueryRef": "Reorder %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ListCandidates"
+                    }
+                  },
+                  "Property": "Lines"
+                }
+              },
+              "queryRef": "ListCandidates.Lines",
+              "nativeQueryRef": "Lines"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ListCandidates"
+                  }
+                },
+                "Property": "ReorderPct"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
       }
     },
     "objects": {
@@ -55,6 +101,26 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
@@ -76,14 +142,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Review / delist'"
+                  "Value": "'Disappointing listings — review / delist'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -99,9 +165,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

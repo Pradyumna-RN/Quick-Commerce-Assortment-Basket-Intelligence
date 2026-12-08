@@ -1,10 +1,14 @@
 table Affinity
 	lineageTag: 8135574b-a4f5-5e7e-ba69-3a66b5228c6b
 
+	measure 'Lift Value' = MAX(Affinity[Lift])
+		formatString: 0.00
+		lineageTag: 4c89a6bc-2e8f-416f-ad8d-954fb4110120
+
 	column Rank
 		dataType: int64
-		lineageTag: 35d2d090-6f2c-59b0-b292-aeb095d7dda8
 		formatString: #,0
+		lineageTag: 35d2d090-6f2c-59b0-b292-aeb095d7dda8
 		summarizeBy: none
 		sourceColumn: Rank
 
@@ -22,10 +26,36 @@ table Affinity
 
 	column Lift
 		dataType: double
-		lineageTag: 89717fa2-c785-5216-b8e1-27434b930d7b
 		formatString: 0.00
+		lineageTag: 89717fa2-c785-5216-b8e1-27434b930d7b
 		summarizeBy: none
 		sourceColumn: Lift
+
+	column Department
+		dataType: string
+		lineageTag: c4ca3c61-3f72-41f5-99f1-03990bc16e5c
+		summarizeBy: none
+		sourceColumn: Department
+
+	column PairOrders
+		dataType: int64
+		formatString: #,0
+		lineageTag: f32e3c95-e7db-4b95-be6d-5417b753c42c
+		summarizeBy: none
+		sourceColumn: PairOrders
+
+	column SupportPct
+		dataType: double
+		formatString: 0.000
+		lineageTag: f56021cf-eb2b-4939-b77c-b964362e62b8
+		summarizeBy: none
+		sourceColumn: SupportPct
+
+	column PairShort
+		dataType: string
+		lineageTag: 2bcdcf7b-2af4-408d-a54e-89f92fcbc4b4
+		summarizeBy: none
+		sourceColumn: PairShort
 
 	partition Affinity = m
 		mode: import
@@ -33,6 +63,7 @@ table Affinity
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\Affinity.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"Rank", Int64.Type}, {"ProductA", type text}, {"ProductB", type text}, {"Lift", type number}})
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Rank", Int64.Type}, {"ProductA", type text}, {"ProductB", type text}, {"Lift", type number}, {"Department", type text}, {"PairOrders", Int64.Type}, {"SupportPct", type number}, {"PairShort", type text}})
 				in
 				    Typed
+

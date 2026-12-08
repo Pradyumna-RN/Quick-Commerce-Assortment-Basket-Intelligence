@@ -7,15 +7,15 @@ table HourTotals
 
 	column Hour
 		dataType: int64
-		lineageTag: b5145021-c08b-5a41-bf47-5bfe00d96b55
 		formatString: #,0
+		lineageTag: b5145021-c08b-5a41-bf47-5bfe00d96b55
 		summarizeBy: none
 		sourceColumn: Hour
 
 	column Orders
 		dataType: int64
-		lineageTag: 206f1566-5191-5a81-8bb0-c3e90d4ff347
 		formatString: #,0
+		lineageTag: 206f1566-5191-5a81-8bb0-c3e90d4ff347
 		summarizeBy: sum
 		sourceColumn: Orders
 
@@ -28,3 +28,4 @@ table HourTotals
 				    Typed = Table.TransformColumnTypes(Promoted, {{"Hour", Int64.Type}, {"Orders", Int64.Type}})
 				in
 				    Typed
+

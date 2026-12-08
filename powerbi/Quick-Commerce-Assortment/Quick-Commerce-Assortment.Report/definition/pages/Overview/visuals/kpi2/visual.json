@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "kpi2",
   "position": {
-    "x": 224,
-    "y": 66,
+    "x": 268,
+    "y": 72,
     "z": 0,
     "height": 86,
-    "width": 200,
+    "width": 240,
     "tabOrder": 0
   },
   "visual": {
@@ -23,12 +23,11 @@
                       "Entity": "KPIs"
                     }
                   },
-                  "Property": "Total Customers"
+                  "Property": "Total Order Lines"
                 }
               },
-              "queryRef": "KPIs.Total Customers",
-              "nativeQueryRef": "Total Customers",
-              "displayName": "Total Customers"
+              "queryRef": "KPIs.Total Order Lines",
+              "nativeQueryRef": "Total Order Lines"
             }
           ]
         }
@@ -46,7 +45,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#0E9F6E'"
                     }
                   }
                 }
@@ -90,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Customers'"
+                  "Value": "'ORDER LINES · ALL BASKETS'"
                 }
               }
             },
@@ -113,9 +112,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

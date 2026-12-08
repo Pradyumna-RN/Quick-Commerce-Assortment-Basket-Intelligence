@@ -15,15 +15,15 @@ table ListCandidates
 
 	column Lines
 		dataType: int64
-		lineageTag: b73de584-1f5f-5e09-8907-49bee916233e
 		formatString: #,0
+		lineageTag: b73de584-1f5f-5e09-8907-49bee916233e
 		summarizeBy: sum
 		sourceColumn: Lines
 
 	column ReorderPct
 		dataType: double
+		formatString: 0.00
 		lineageTag: 1c69206d-d941-573a-9138-adbce77c0215
-		formatString: 0.0
 		summarizeBy: sum
 		sourceColumn: ReorderPct
 
@@ -36,3 +36,4 @@ table ListCandidates
 				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"ProductName", type text}, {"Lines", Int64.Type}, {"ReorderPct", type number}})
 				in
 				    Typed
+

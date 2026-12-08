@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "bnote",
+  "position": {
+    "x": 16,
+    "y": 250,
+    "z": 0,
+    "height": 34,
+    "width": 1248,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Basket size is flat: 10.08 items on order 1 → 10.15 by order 21+. ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "fontWeight": "bold",
+                      "color": "#12211A"
+                    }
+                  },
+                  {
+                    "value": "Repeat share climbs 0% → 79.2% (already 34.7% at orders 2–3). Loyal customers buy the same items again — invest in habit (reorder shortcuts, reminders), not bigger baskets.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#24352C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

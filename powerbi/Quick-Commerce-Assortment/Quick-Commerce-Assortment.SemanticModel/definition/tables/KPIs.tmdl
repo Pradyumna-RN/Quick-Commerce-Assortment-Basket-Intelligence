@@ -1,13 +1,17 @@
 table KPIs
 	lineageTag: e0590a2e-a348-5af0-b6b9-ad2bc9a7c111
 
-	measure 'Total Orders' = MAX(KPIs[Orders])
-		formatString: #,0
+	measure 'Total Orders' = MAX(KPIs[Orders]) / 1000000
+		formatString: 0.0"M"
 		lineageTag: ece4db41-a87e-525d-a367-a398fd678eac
 
 	measure 'Total Customers' = MAX(KPIs[Customers])
 		formatString: #,0
 		lineageTag: 4947e376-9d1a-569d-8e70-003b5e3cfa09
+
+	measure 'Total Order Lines' = MAX(KPIs[OrderLines]) / 1000000
+		formatString: 0.0"M"
+		lineageTag: 5d039bd6-a916-4f0c-ab87-f33ef2115524
 
 	measure 'Avg Basket' = MAX(KPIs[AvgBasket])
 		formatString: 0.00
@@ -23,50 +27,50 @@ table KPIs
 
 	column Orders
 		dataType: int64
-		lineageTag: 1f9ba154-68e0-5aff-ae59-dd13221e9f6d
 		formatString: #,0
+		lineageTag: 1f9ba154-68e0-5aff-ae59-dd13221e9f6d
 		summarizeBy: sum
 		sourceColumn: Orders
 
 	column Customers
 		dataType: int64
-		lineageTag: ddcc48d6-a0b6-5733-abd4-8bf5bddb2400
 		formatString: #,0
+		lineageTag: ddcc48d6-a0b6-5733-abd4-8bf5bddb2400
 		summarizeBy: sum
 		sourceColumn: Customers
 
 	column OrderLines
 		dataType: int64
-		lineageTag: f398fe80-0c1e-53d5-9df2-e034e83d18ae
 		formatString: #,0
+		lineageTag: f398fe80-0c1e-53d5-9df2-e034e83d18ae
 		summarizeBy: sum
 		sourceColumn: OrderLines
 
 	column AvgBasket
 		dataType: double
-		lineageTag: 4ca6d974-6b0c-5993-ba39-11c1faa732b2
 		formatString: 0.00
+		lineageTag: 4ca6d974-6b0c-5993-ba39-11c1faa732b2
 		summarizeBy: sum
 		sourceColumn: AvgBasket
 
 	column ReorderPct
 		dataType: double
-		lineageTag: fe5c4904-3504-5b13-b277-c462fcd7a018
 		formatString: 0.0
+		lineageTag: fe5c4904-3504-5b13-b277-c462fcd7a018
 		summarizeBy: sum
 		sourceColumn: ReorderPct
 
 	column Products
 		dataType: int64
-		lineageTag: 586108df-9232-5344-8a4a-4280af55792a
 		formatString: #,0
+		lineageTag: 586108df-9232-5344-8a4a-4280af55792a
 		summarizeBy: sum
 		sourceColumn: Products
 
 	column ProductsFor80
 		dataType: int64
-		lineageTag: 432972bb-edd8-5359-b276-06bc3ca7b371
 		formatString: #,0
+		lineageTag: 432972bb-edd8-5359-b276-06bc3ca7b371
 		summarizeBy: sum
 		sourceColumn: ProductsFor80
 
@@ -79,3 +83,4 @@ table KPIs
 				    Typed = Table.TransformColumnTypes(Promoted, {{"Orders", Int64.Type}, {"Customers", Int64.Type}, {"OrderLines", Int64.Type}, {"AvgBasket", type number}, {"ReorderPct", type number}, {"Products", Int64.Type}, {"ProductsFor80", Int64.Type}})
 				in
 				    Typed
+

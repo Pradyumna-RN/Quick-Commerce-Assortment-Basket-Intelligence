@@ -13,8 +13,8 @@ table Concentration
 
 	column Products
 		dataType: int64
-		lineageTag: a6ba7383-fadc-5321-ad6f-e4c91c323cba
 		formatString: #,0
+		lineageTag: a6ba7383-fadc-5321-ad6f-e4c91c323cba
 		summarizeBy: sum
 		sourceColumn: Products
 
@@ -27,3 +27,4 @@ table Concentration
 				    Typed = Table.TransformColumnTypes(Promoted, {{"Segment", type text}, {"Products", Int64.Type}})
 				in
 				    Typed
+

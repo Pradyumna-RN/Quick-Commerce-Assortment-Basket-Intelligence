@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "kpi4",
   "position": {
-    "x": 640,
-    "y": 66,
+    "x": 772,
+    "y": 72,
     "z": 0,
     "height": 86,
-    "width": 200,
+    "width": 240,
     "tabOrder": 0
   },
   "visual": {
@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "KPIs.Reorder Share",
-              "nativeQueryRef": "Reorder Share",
-              "displayName": "Reorder Share"
+              "nativeQueryRef": "Reorder Share"
             }
           ]
         }
@@ -46,7 +45,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1c7c54'"
+                      "Value": "'#0FA3A3'"
                     }
                   }
                 }
@@ -90,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Repeat-share of lines'"
+                  "Value": "'REORDER SHARE · OF LINES'"
                 }
               }
             },
@@ -113,9 +112,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

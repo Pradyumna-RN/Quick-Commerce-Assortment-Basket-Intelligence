@@ -1,0 +1,182 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "basket.share_of_orders": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Basket",
+			          "ConceptualProperty": "Share of Orders"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "concentration.product_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Concentration",
+			          "ConceptualProperty": "Product Count"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "departments.penetration": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Departments",
+			          "ConceptualProperty": "Penetration"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "departments.repeat_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Departments",
+			          "ConceptualProperty": "Repeat Rate"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "departments.dept_orders": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Departments",
+			          "ConceptualProperty": "Dept Orders"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "hourtotals.order_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "HourTotals",
+			          "ConceptualProperty": "Order Count"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "kpis.total_orders": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "KPIs",
+			          "ConceptualProperty": "Total Orders"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "kpis.total_customers": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "KPIs",
+			          "ConceptualProperty": "Total Customers"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "kpis.avg_basket": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "KPIs",
+			          "ConceptualProperty": "Avg Basket"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "kpis.reorder_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "KPIs",
+			          "ConceptualProperty": "Reorder Share"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "kpis.products_for_80": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "KPIs",
+			          "ConceptualProperty": "Products for 80%"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "lifecycle.basket_by_tenure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Lifecycle",
+			          "ConceptualProperty": "Basket by Tenure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg basket (items)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "lifecycle.repeat_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Lifecycle",
+			          "ConceptualProperty": "Repeat Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Repeat share": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "paretocurve.demand_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ParetoCurve",
+			          "ConceptualProperty": "Demand Share"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "affinity.lift_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Affinity",
+			          "ConceptualProperty": "Lift Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lift": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,3 +1,5 @@
-expression DataFolder = "data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression DataFolder = "C:\Users\prady\.t3\scratch\2026-12-07-pradyumna-s-resume-pdf-t3-f0f72309\data-analyst-portfolio\projects\02-quick-commerce-assortment\powerbi\Quick-Commerce-Assortment\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: f6a68a9d-bf67-588e-9317-f2e34ffc9528
+
 	annotation PBI_ResultType = Text
+

@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "deptbar",
+  "name": "basket",
   "position": {
     "x": 16,
-    "y": 66,
+    "y": 72,
     "z": 0,
-    "height": 300,
+    "height": 170,
     "width": 620,
     "tabOrder": 0
   },
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Departments"
+                      "Entity": "Basket"
                     }
                   },
-                  "Property": "Department"
+                  "Property": "BasketSize"
                 }
               },
-              "queryRef": "Departments.Department",
-              "nativeQueryRef": "Department",
+              "queryRef": "Basket.BasketSize",
+              "nativeQueryRef": "BasketSize",
               "active": true
             }
           ]
@@ -39,15 +39,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Departments"
+                      "Entity": "Basket"
                     }
                   },
-                  "Property": "Penetration"
+                  "Property": "Share of Orders"
                 }
               },
-              "queryRef": "Departments.Penetration",
-              "nativeQueryRef": "Penetration",
-              "displayName": "Penetration"
+              "queryRef": "Basket.Share of Orders",
+              "nativeQueryRef": "% of orders"
             }
           ]
         }
@@ -56,16 +55,16 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Departments"
+                    "Entity": "Basket"
                   }
                 },
-                "Property": "Penetration"
+                "Property": "BasketSize"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": true
@@ -80,7 +79,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0f766e'"
+                      "Value": "'#0FA3A3'"
                     }
                   }
                 }
@@ -95,7 +94,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -103,6 +102,17 @@
               "expr": {
                 "Literal": {
                   "Value": "9D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -115,7 +125,18 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "8D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -129,6 +150,17 @@
               "expr": {
                 "Literal": {
                   "Value": "8D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -150,14 +182,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Department penetration (% of orders)'"
+                  "Value": "'Items per basket — % of orders (40+ grouped) · 31% of orders have ≤5 items'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -173,9 +205,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

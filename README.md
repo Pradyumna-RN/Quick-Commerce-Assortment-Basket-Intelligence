@@ -59,6 +59,7 @@ The raw CSVs (~700 MB) load into a persistent DuckDB warehouse. A **32.4M-row `o
 ```
 02-quick-commerce-assortment/
 ├── dashboard/            # interactive report (open index.html)
+├── powerbi/              # Power BI mirror of the dashboard, 2 pages (see powerbi/README.md)
 ├── data/
 │   ├── raw/              # downloaded CSVs (not committed)
 │   ├── instacart.duckdb  # local warehouse (not committed)

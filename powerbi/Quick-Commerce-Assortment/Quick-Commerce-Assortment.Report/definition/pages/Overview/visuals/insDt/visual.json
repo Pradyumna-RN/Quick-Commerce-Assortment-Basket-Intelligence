@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "title2",
+  "name": "insDt",
   "position": {
     "x": 16,
-    "y": 8,
+    "y": 682,
     "z": 0,
-    "height": 50,
+    "height": 38,
     "width": 1248,
     "tabOrder": 0
   },
@@ -19,20 +19,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "Quick-Commerce Assortment \u2014 bundles and SKU actions",
+                    "value": "Anchors carry the store; traffic departments ride along. ",
                     "textStyle": {
-                      "fontSize": "20pt",
-                      "fontWeight": "bold"
+                      "fontSize": "10pt",
+                      "fontWeight": "bold",
+                      "color": "#12211A"
                     }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
+                  },
                   {
-                    "value": "Affinity pairs use lift on co-purchase. Keep/delist uses reorder rate (high-volume SKUs).",
+                    "value": "Departments in the top-right are worth protecting from stockouts. High-penetration, low-reorder departments earn their keep through the rest of the basket — not their own repeat rate.",
                     "textStyle": {
-                      "fontSize": "11pt"
+                      "fontSize": "10pt",
+                      "color": "#24352C"
                     }
                   }
                 ]

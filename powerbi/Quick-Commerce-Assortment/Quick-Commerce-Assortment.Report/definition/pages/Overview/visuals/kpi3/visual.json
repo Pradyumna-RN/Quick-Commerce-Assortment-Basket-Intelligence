@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "kpi3",
   "position": {
-    "x": 432,
-    "y": 66,
+    "x": 520,
+    "y": 72,
     "z": 0,
     "height": 86,
-    "width": 200,
+    "width": 240,
     "tabOrder": 0
   },
   "visual": {
@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "KPIs.Avg Basket",
-              "nativeQueryRef": "Avg Basket",
-              "displayName": "Avg Basket"
+              "nativeQueryRef": "Avg Basket"
             }
           ]
         }
@@ -46,7 +45,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1c7c54'"
+                      "Value": "'#0B7A55'"
                     }
                   }
                 }
@@ -90,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Avg basket (items)'"
+                  "Value": "'AVG BASKET · ITEMS / ORDER'"
                 }
               }
             },
@@ -113,9 +112,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

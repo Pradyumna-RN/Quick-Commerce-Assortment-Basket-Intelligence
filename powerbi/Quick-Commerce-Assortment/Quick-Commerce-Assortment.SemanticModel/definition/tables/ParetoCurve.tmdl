@@ -11,15 +11,15 @@ table ParetoCurve
 
 	column PctProducts
 		dataType: double
-		lineageTag: 279ba9bb-16df-51ff-af25-2a34964a0934
 		formatString: 0.0
+		lineageTag: 279ba9bb-16df-51ff-af25-2a34964a0934
 		summarizeBy: sum
 		sourceColumn: PctProducts
 
 	column PctVolume
 		dataType: double
-		lineageTag: 9de72c3d-508e-5518-9abd-44d2153fa2e9
 		formatString: 0.0
+		lineageTag: 9de72c3d-508e-5518-9abd-44d2153fa2e9
 		summarizeBy: sum
 		sourceColumn: PctVolume
 
@@ -32,3 +32,4 @@ table ParetoCurve
 				    Typed = Table.TransformColumnTypes(Promoted, {{"PctProducts", type number}, {"PctVolume", type number}})
 				in
 				    Typed
+

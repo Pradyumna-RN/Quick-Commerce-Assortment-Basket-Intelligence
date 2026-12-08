@@ -3,10 +3,10 @@
   "name": "kpi1",
   "position": {
     "x": 16,
-    "y": 66,
+    "y": 72,
     "z": 0,
     "height": 86,
-    "width": 200,
+    "width": 240,
     "tabOrder": 0
   },
   "visual": {
@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "KPIs.Total Orders",
-              "nativeQueryRef": "Total Orders",
-              "displayName": "Total Orders"
+              "nativeQueryRef": "Total Orders"
             }
           ]
         }
@@ -46,7 +45,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
                 }
@@ -90,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Orders'"
+                  "Value": "'ORDERS · 206K CUSTOMERS'"
                 }
               }
             },
@@ -113,9 +112,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

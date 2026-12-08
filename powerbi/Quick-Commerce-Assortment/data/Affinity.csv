@@ -1,11 +1,11 @@
-Rank,ProductA,ProductB,Lift
-1,Frozen Organic Wild Blueberries,Organic Whole Strawberries,23.12
-2,Sparkling Lemon Water,Lime Sparkling Water,18.0
-3,Pure Sparkling Water,Sparkling Lemon Water,13.32
-4,Lime Sparkling Water,Sparkling Water Grapefruit,12.09
-5,Sparkling Lemon Water,Sparkling Water Grapefruit,11.92
-6,Pure Sparkling Water,Lime Sparkling Water,9.57
-7,Jalapeno Peppers,Bunched Cilantro,9.55
-8,Soda,Clementines,9.54
-9,Organic Black Beans,Organic Garbanzo Beans,9.49
-10,Pure Sparkling Water,Sparkling Water Grapefruit,9.2
+Rank,ProductA,ProductB,Department,PairOrders,SupportPct,Lift,PairShort
+1,Frozen Organic Wild Blueberries,Organic Whole Strawberries,frozen,6763,0.21,23.12,Frozen Organic + Organic Whole
+2,Sparkling Lemon Water,Lime Sparkling Water,beverages,8546,0.266,18.0,Sparkling Lemon + Lime Sparkling
+3,Pure Sparkling Water,Sparkling Lemon Water,beverages,3925,0.122,13.32,Pure Sparkling + Sparkling Lemon
+4,Lime Sparkling Water,Sparkling Water Grapefruit,beverages,13284,0.413,12.09,Lime Sparkling + Sparkling Water
+5,Sparkling Lemon Water,Sparkling Water Grapefruit,beverages,9224,0.287,11.92,Sparkling Lemon + Sparkling Water
+6,Pure Sparkling Water,Lime Sparkling Water,beverages,4004,0.125,9.57,Pure Sparkling + Lime Sparkling
+7,Jalapeno Peppers,Bunched Cilantro,produce,5758,0.179,9.55,Jalapeno Peppers + Bunched Cilantro
+8,Soda,Clementines,beverages,3275,0.102,9.54,Soda + Clementines
+9,Organic Black Beans,Organic Garbanzo Beans,canned goods,3373,0.105,9.49,Organic Black + Organic Garbanzo
+10,Pure Sparkling Water,Sparkling Water Grapefruit,beverages,6273,0.195,9.2,Pure Sparkling + Sparkling Water

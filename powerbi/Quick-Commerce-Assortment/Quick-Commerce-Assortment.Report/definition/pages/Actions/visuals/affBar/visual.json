@@ -1,16 +1,16 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "deptbar2",
+  "name": "affBar",
   "position": {
-    "x": 648,
-    "y": 66,
+    "x": 16,
+    "y": 292,
     "z": 0,
-    "height": 300,
-    "width": 616,
+    "height": 205,
+    "width": 612,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "barChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Departments"
+                      "Entity": "Affinity"
                     }
                   },
-                  "Property": "Department"
+                  "Property": "PairShort"
                 }
               },
-              "queryRef": "Departments.Department",
-              "nativeQueryRef": "Department",
+              "queryRef": "Affinity.PairShort",
+              "nativeQueryRef": "PairShort",
               "active": true
             }
           ]
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Departments"
+                      "Entity": "Affinity"
                     }
                   },
-                  "Property": "Repeat Rate"
+                  "Property": "Lift Value"
                 }
               },
-              "queryRef": "Departments.Repeat Rate",
-              "nativeQueryRef": "Repeat rate",
-              "displayName": "Repeat rate"
+              "queryRef": "Affinity.Lift Value",
+              "nativeQueryRef": "Lift",
+              "displayName": "Lift"
             }
           ]
         }
@@ -59,10 +59,10 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Departments"
+                    "Entity": "Affinity"
                   }
                 },
-                "Property": "Repeat Rate"
+                "Property": "Lift Value"
               }
             },
             "direction": "Descending"
@@ -80,7 +80,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1c7c54'"
+                      "Value": "'#0E9F6E'"
                     }
                   }
                 }
@@ -105,6 +105,17 @@
                   "Value": "9D"
                 }
               }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -115,7 +126,18 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "8D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -129,6 +151,17 @@
               "expr": {
                 "Literal": {
                   "Value": "8D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -150,14 +183,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Department repeat rate'"
+                  "Value": "'Strongest bundle candidates — lift vs chance (top 10)'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -173,9 +206,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

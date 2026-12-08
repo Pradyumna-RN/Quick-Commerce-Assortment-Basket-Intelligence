@@ -13,41 +13,41 @@ table Lifecycle
 		dataType: string
 		lineageTag: 4badd47b-757f-5add-b69b-0d19d68010ca
 		summarizeBy: none
-		sortByColumn: SortKey
 		sourceColumn: Tenure
+		sortByColumn: SortKey
 
 	column SortKey
 		dataType: int64
-		lineageTag: 4d4f9121-2038-5a55-bbc6-64f14c240bf5
 		formatString: #,0
+		lineageTag: 4d4f9121-2038-5a55-bbc6-64f14c240bf5
 		summarizeBy: none
 		sourceColumn: SortKey
 
 	column Orders
 		dataType: int64
-		lineageTag: 655c39fb-7f39-5258-a1ea-1aedce59e0b1
 		formatString: #,0
+		lineageTag: 655c39fb-7f39-5258-a1ea-1aedce59e0b1
 		summarizeBy: sum
 		sourceColumn: Orders
 
 	column Customers
 		dataType: int64
-		lineageTag: a0fa64b6-3071-5bd1-8081-96ca05258643
 		formatString: #,0
+		lineageTag: a0fa64b6-3071-5bd1-8081-96ca05258643
 		summarizeBy: sum
 		sourceColumn: Customers
 
 	column AvgBasket
 		dataType: double
-		lineageTag: 36983566-2158-5055-a38b-d2e36a0f2e68
 		formatString: 0.00
+		lineageTag: 36983566-2158-5055-a38b-d2e36a0f2e68
 		summarizeBy: sum
 		sourceColumn: AvgBasket
 
 	column ReorderPct
 		dataType: double
-		lineageTag: 3c2c0b8b-0bd7-5035-a415-0c3c3111dd77
 		formatString: 0.0
+		lineageTag: 3c2c0b8b-0bd7-5035-a415-0c3c3111dd77
 		summarizeBy: sum
 		sourceColumn: ReorderPct
 
@@ -60,3 +60,4 @@ table Lifecycle
 				    Typed = Table.TransformColumnTypes(Promoted, {{"Tenure", type text}, {"SortKey", Int64.Type}, {"Orders", Int64.Type}, {"Customers", Int64.Type}, {"AvgBasket", type number}, {"ReorderPct", type number}})
 				in
 				    Typed
+

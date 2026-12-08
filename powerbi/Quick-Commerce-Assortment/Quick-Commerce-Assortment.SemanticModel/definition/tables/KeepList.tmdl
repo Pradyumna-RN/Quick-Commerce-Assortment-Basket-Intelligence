@@ -15,15 +15,15 @@ table KeepList
 
 	column Lines
 		dataType: int64
-		lineageTag: b4a4e4e1-92b2-5099-9a5f-e0a49a60412b
 		formatString: #,0
+		lineageTag: b4a4e4e1-92b2-5099-9a5f-e0a49a60412b
 		summarizeBy: sum
 		sourceColumn: Lines
 
 	column ReorderPct
 		dataType: double
+		formatString: 0.00
 		lineageTag: 4aae211d-ea15-5266-aa7f-c4307cf935a5
-		formatString: 0.0
 		summarizeBy: sum
 		sourceColumn: ReorderPct
 
@@ -36,3 +36,4 @@ table KeepList
 				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"ProductName", type text}, {"Lines", Int64.Type}, {"ReorderPct", type number}})
 				in
 				    Typed
+

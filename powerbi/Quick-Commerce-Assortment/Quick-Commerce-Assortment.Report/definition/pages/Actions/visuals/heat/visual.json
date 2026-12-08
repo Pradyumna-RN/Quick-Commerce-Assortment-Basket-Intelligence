@@ -1,75 +1,70 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "aff",
+  "name": "heat",
   "position": {
     "x": 16,
-    "y": 380,
+    "y": 758,
     "z": 0,
-    "height": 320,
-    "width": 720,
+    "height": 140,
+    "width": 1248,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Values": {
+        "Rows": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Affinity"
+                      "Entity": "Hours"
                     }
                   },
-                  "Property": "Rank"
+                  "Property": "Day"
                 }
               },
-              "queryRef": "Affinity.Rank",
-              "nativeQueryRef": "#"
-            },
+              "queryRef": "Hours.Day",
+              "nativeQueryRef": "Day",
+              "active": true
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Affinity"
+                      "Entity": "Hours"
                     }
                   },
-                  "Property": "ProductA"
+                  "Property": "Hour"
                 }
               },
-              "queryRef": "Affinity.ProductA",
-              "nativeQueryRef": "Product A"
-            },
+              "queryRef": "Hours.Hour",
+              "nativeQueryRef": "Hour"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Affinity"
+                      "Entity": "Hours"
                     }
                   },
-                  "Property": "ProductB"
+                  "Property": "Orders Sum"
                 }
               },
-              "queryRef": "Affinity.ProductB",
-              "nativeQueryRef": "Product B"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Affinity"
-                    }
-                  },
-                  "Property": "Lift"
-                }
-              },
-              "queryRef": "Affinity.Lift",
-              "nativeQueryRef": "Lift"
+              "queryRef": "Hours.Orders Sum",
+              "nativeQueryRef": "Orders"
             }
           ]
         }
@@ -80,6 +75,13 @@
         {
           "properties": {
             "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "gridHorizontal": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -104,14 +106,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Strongest bundle candidates (lift)'"
+                  "Value": "'Orders by day × hour — baskets per slot · peak Sun 10:00 (52,999)'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -127,9 +129,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

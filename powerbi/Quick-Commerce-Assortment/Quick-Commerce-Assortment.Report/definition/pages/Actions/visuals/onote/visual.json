@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "onote",
+  "position": {
+    "x": 16,
+    "y": 906,
+    "z": 0,
+    "height": 32,
+    "width": 1248,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Staff to the weekend curve: ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "fontWeight": "bold",
+                      "color": "#12211A"
+                    }
+                  },
+                  {
+                    "value": "Sunday 10:00 peaks at 52,999 orders and 10:00 is the busiest hour overall (271,885/week). Sat–Sun carry ~557K orders each — shift picker capacity to 08:00–16:00 weekends, not flat rosters.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#24352C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,22 +1,22 @@
-Department,Lines,DistinctProducts,Orders,PenetrationPct,ReorderPct,ItemsPerBasket
-produce,9479291,1684,2409320,74.94,64.99,3.93
-dairy eggs,5414016,3448,2177338,67.73,67.0,2.49
-snacks,2887550,6263,1391447,43.28,57.42,2.08
-beverages,2690129,4363,1457351,45.33,65.35,1.85
-frozen,2236432,4007,1181018,36.74,54.19,1.89
-pantry,1875577,5370,1117892,34.77,34.67,1.68
-bakery,1176787,1516,881556,27.42,62.81,1.33
-canned goods,1068058,2092,681305,21.19,45.74,1.57
-deli,1051249,1322,770300,23.96,60.77,1.36
-dry goods pasta,866627,1858,597862,18.6,46.11,1.45
-household,738666,3083,470780,14.64,40.22,1.57
-breakfast,709569,1114,525188,16.34,56.09,1.35
-meat seafood,708931,907,574731,17.88,56.77,1.23
-personal care,447123,6563,318555,9.91,32.11,1.4
-babies,423802,1081,177712,5.53,57.9,2.38
-international,269253,1139,221537,6.89,36.92,1.22
-alcohol,153696,1054,84689,2.63,56.99,1.81
-pets,97724,972,59282,1.84,60.13,1.65
-missing,69145,1255,59477,1.85,39.58,1.16
-other,36291,548,35056,1.09,40.8,1.04
-bulk,34573,38,33802,1.05,57.7,1.02
+Department,Lines,DistinctProducts,Orders,PenetrationPct,ReorderPct,ItemsPerBasket,LoyaltyBand
+produce,9479291,1684,2409320,74.94,64.99,3.93,Anchor · reorder ≥ 50%
+dairy eggs,5414016,3448,2177338,67.73,67.0,2.49,Anchor · reorder ≥ 50%
+snacks,2887550,6263,1391447,43.28,57.42,2.08,Anchor · reorder ≥ 50%
+beverages,2690129,4363,1457351,45.33,65.35,1.85,Anchor · reorder ≥ 50%
+frozen,2236432,4007,1181018,36.74,54.19,1.89,Anchor · reorder ≥ 50%
+pantry,1875577,5370,1117892,34.77,34.67,1.68,Traffic · reorder < 50%
+bakery,1176787,1516,881556,27.42,62.81,1.33,Anchor · reorder ≥ 50%
+canned goods,1068058,2092,681305,21.19,45.74,1.57,Traffic · reorder < 50%
+deli,1051249,1322,770300,23.96,60.77,1.36,Anchor · reorder ≥ 50%
+dry goods pasta,866627,1858,597862,18.6,46.11,1.45,Traffic · reorder < 50%
+household,738666,3083,470780,14.64,40.22,1.57,Traffic · reorder < 50%
+breakfast,709569,1114,525188,16.34,56.09,1.35,Anchor · reorder ≥ 50%
+meat seafood,708931,907,574731,17.88,56.77,1.23,Anchor · reorder ≥ 50%
+personal care,447123,6563,318555,9.91,32.11,1.4,Traffic · reorder < 50%
+babies,423802,1081,177712,5.53,57.9,2.38,Anchor · reorder ≥ 50%
+international,269253,1139,221537,6.89,36.92,1.22,Traffic · reorder < 50%
+alcohol,153696,1054,84689,2.63,56.99,1.81,Anchor · reorder ≥ 50%
+pets,97724,972,59282,1.84,60.13,1.65,Anchor · reorder ≥ 50%
+missing,69145,1255,59477,1.85,39.58,1.16,Traffic · reorder < 50%
+other,36291,548,35056,1.09,40.8,1.04,Traffic · reorder < 50%
+bulk,34573,38,33802,1.05,57.7,1.02,Anchor · reorder ≥ 50%

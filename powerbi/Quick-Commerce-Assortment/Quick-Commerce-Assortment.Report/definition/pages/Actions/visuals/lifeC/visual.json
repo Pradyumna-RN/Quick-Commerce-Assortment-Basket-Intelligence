@@ -1,16 +1,16 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "life2",
+  "name": "lifeC",
   "position": {
-    "x": 640,
-    "y": 426,
+    "x": 648,
+    "y": 72,
     "z": 0,
-    "height": 240,
-    "width": 300,
+    "height": 170,
+    "width": 616,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "lineChart",
+    "visualType": "lineClusteredColumnComboChart",
     "query": {
       "queryState": {
         "Category": {
@@ -42,12 +42,31 @@
                       "Entity": "Lifecycle"
                     }
                   },
+                  "Property": "Basket by Tenure"
+                }
+              },
+              "queryRef": "Lifecycle.Basket by Tenure",
+              "nativeQueryRef": "Avg basket",
+              "displayName": "Avg basket (items)"
+            }
+          ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Lifecycle"
+                    }
+                  },
                   "Property": "Repeat Share"
                 }
               },
               "queryRef": "Lifecycle.Repeat Share",
-              "nativeQueryRef": "Repeat Share",
-              "displayName": "Repeat Share"
+              "nativeQueryRef": "Repeat share",
+              "displayName": "Repeat share"
             }
           ]
         }
@@ -80,7 +99,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#b45309'"
+                      "Value": "'#0E9F6E'"
                     }
                   }
                 }
@@ -98,6 +117,24 @@
                   "Value": "false"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -108,7 +145,18 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -121,7 +169,45 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bottom'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }
@@ -143,14 +229,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Repeat share by tenure'"
+                  "Value": "'By tenure: basket flat vs repeat share steep — bars items/order · line % reordered'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -166,9 +252,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

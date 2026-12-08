@@ -7,22 +7,22 @@ table Basket
 
 	column BasketSize
 		dataType: int64
-		lineageTag: c9d88ca1-ead7-5ca8-a5f0-1c16267d0aa9
 		formatString: #,0
+		lineageTag: c9d88ca1-ead7-5ca8-a5f0-1c16267d0aa9
 		summarizeBy: sum
 		sourceColumn: BasketSize
 
 	column Orders
 		dataType: int64
-		lineageTag: a996310a-bfc5-5619-8b0c-573fb7c498d9
 		formatString: #,0
+		lineageTag: a996310a-bfc5-5619-8b0c-573fb7c498d9
 		summarizeBy: sum
 		sourceColumn: Orders
 
 	column PctOrders
 		dataType: double
-		lineageTag: 3a23dfc0-a1e5-5d19-aabe-be627d91235a
 		formatString: 0.0
+		lineageTag: 3a23dfc0-a1e5-5d19-aabe-be627d91235a
 		summarizeBy: sum
 		sourceColumn: PctOrders
 
@@ -35,3 +35,4 @@ table Basket
 				    Typed = Table.TransformColumnTypes(Promoted, {{"BasketSize", Int64.Type}, {"Orders", Int64.Type}, {"PctOrders", type number}})
 				in
 				    Typed
+

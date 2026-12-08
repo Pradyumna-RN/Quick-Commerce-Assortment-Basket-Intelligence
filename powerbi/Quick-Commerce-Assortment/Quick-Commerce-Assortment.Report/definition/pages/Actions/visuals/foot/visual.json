@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "note",
+  "name": "foot",
   "position": {
     "x": 16,
-    "y": 680,
+    "y": 944,
     "z": 0,
-    "height": 44,
+    "height": 24,
     "width": 1248,
     "tabOrder": 0
   },
@@ -19,9 +19,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "Read: Basket size stays flat (10.08\u219210.15) while repeat share rises sharply (34.7%\u219279.2%) as customers mature \u2014 growth comes from repeat habit, not bigger baskets. 9.14% of SKUs drive 80% of demand.",
+                    "value": "Method & caveats:  ",
                     "textStyle": {
-                      "fontSize": "10pt"
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#12211A"
+                    }
+                  },
+                  {
+                    "value": "DuckDB · 32.4M-row order_lines · penetration = % baskets containing dept · reorder = % lines re-bought · affinity = top-120 products in 1,000+ baskets. US Instacart data, no prices/margins — weight by margin before delisting.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#5B6B62"
                     }
                   }
                 ]

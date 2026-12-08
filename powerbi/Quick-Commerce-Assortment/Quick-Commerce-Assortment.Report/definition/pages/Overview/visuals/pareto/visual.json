@@ -3,10 +3,10 @@
   "name": "pareto",
   "position": {
     "x": 16,
-    "y": 164,
+    "y": 168,
     "z": 0,
-    "height": 250,
-    "width": 620,
+    "height": 220,
+    "width": 712,
     "tabOrder": 0
   },
   "visual": {
@@ -46,8 +46,7 @@
                 }
               },
               "queryRef": "ParetoCurve.Demand Share",
-              "nativeQueryRef": "Demand Share",
-              "displayName": "Demand Share"
+              "nativeQueryRef": "Demand Share"
             }
           ]
         }
@@ -80,7 +79,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1c7c54'"
+                      "Value": "'#0E9F6E'"
                     }
                   }
                 }
@@ -98,6 +97,24 @@
                   "Value": "false"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -108,7 +125,18 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -121,7 +149,18 @@
             "labelFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "9D"
+                }
+              }
+            },
+            "labelFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5B6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -143,14 +182,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Demand concentration \u2014 cumulative share of order lines'"
+                  "Value": "'The Pareto curve — share of products (best first) → share of demand'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -166,9 +205,33 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1f2937'"
+                      "Value": "'#12211A'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }
