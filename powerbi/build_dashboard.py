@@ -545,7 +545,7 @@ def page_actions():
     V.append(insight("bnote", 16, 250, 1248, 34,
                      "Basket size is flat: 10.08 items on order 1 → 10.15 by order 21+. ",
                      "Repeat share climbs 0% → 79.2% (already 34.7% at orders 2–3). Loyal customers buy the "
-                     "same items again — invest in habit (reorder shortcuts, reminders), not bigger baskets."))
+                     "same items again — habit plays (reorder shortcuts, reminders) are a hypothesis to test (part of the repeat-share rise is mechanical), not bigger baskets."))
 
     # Affinity: lift bar chart + pair table (JS pair cards)
     catp = col("Affinity", "PairShort", active=True)
@@ -571,7 +571,7 @@ def page_actions():
     V.append(insight("anote", 16, 505, 1248, 32,
                      "Berries at 23.1× lift; sparkling water clusters at 18.0×, 13.3×, 12.1×. ",
                      "These are complete use-cases, not random pairs — bundle them to grow baskets without "
-                     "discounting, then measure incremental baskets (lift is correlation, not causation)."))
+                     "discounting is untested (lift is correlation among the top 120 products only, not causation) — measure incremental baskets."))
 
     # Keep vs delist tables (JS: product, department, reorder %, lines)
     def product_table(name, x, entity, title, direction):
@@ -594,7 +594,7 @@ def page_actions():
                            "Disappointing listings — review / delist", "Ascending"))
     V.append(insight("lnote", 16, 718, 1248, 32,
                      "Audit before delisting: ",
-                     "aluminum foil was bought 10,774 times yet reorders only 21.7% (light brown sugar 27.6%, "
+                     "aluminum foil was bought 10,774 times yet reorders only 21.7% — long purchase cycle, pack size or quality, this data cannot separate them — (light brown sugar 27.6%, "
                      "tomato ketchup 32.1%) — a pack-size / quality problem first, a delist second. "
                      "At the top end, banana (84.4% · 472K lines) and organic milks (85–86%) must never stock out.",
                      tint=ORANGE_TINT))
@@ -621,7 +621,7 @@ def page_actions():
                 bg=WHITE))
     V.append(insight("onote", 16, 906, 1248, 32,
                      "Staff to the weekend curve: ",
-                     "Sunday 10:00 peaks at 52,999 orders and 10:00 is the busiest hour overall (271,885/week). "
+                     "Sunday 10:00 peaks at 52,999 orders (assuming dow 0 = Saturday; verify before rostering to it) and 10:00 is the busiest hour overall (271,885/week). "
                      "Sat–Sun carry ~557K orders each — shift picker capacity to 08:00–16:00 weekends, not flat rosters."))
     V.append(textbox("foot", 16, 944, 1248, 24, [
         [run("Method & caveats:  ", size="9pt", bold=True, color=INK),

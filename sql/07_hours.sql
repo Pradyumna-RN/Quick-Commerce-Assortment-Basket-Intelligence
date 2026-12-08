@@ -1,6 +1,8 @@
 -- ============================================================
 -- 07_hours.sql — demand by day of week and hour
--- order_dow follows Instacart's encoding: 0 = Saturday.
+-- Day labels assume order_dow 0 = Saturday. ASSUMPTION: the encoding is
+-- not documented in the files used; if 0 = Sunday, labels shift by one
+-- day. See README Caveats before relying on the weekend peak.
 -- ============================================================
 SELECT
     order_dow,

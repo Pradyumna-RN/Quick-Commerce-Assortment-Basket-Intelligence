@@ -27,7 +27,7 @@
                     }
                   },
                   {
-                    "value": "Sunday 10:00 peaks at 52,999 orders and 10:00 is the busiest hour overall (271,885/week). Sat–Sun carry ~557K orders each — shift picker capacity to 08:00–16:00 weekends, not flat rosters.",
+                    "value": "Sunday 10:00 peaks at 52,999 orders (assuming dow 0 = Saturday; verify before rostering to it) and 10:00 is the busiest hour overall (271,885/week). Sat–Sun carry ~557K orders each — shift picker capacity to 08:00–16:00 weekends, not flat rosters.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#24352C"

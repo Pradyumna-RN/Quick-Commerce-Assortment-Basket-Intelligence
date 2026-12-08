@@ -459,25 +459,25 @@ document.getElementById("insightBasket").innerHTML =
   `Basket size is <strong>flat: ${lifeStart.avg_basket_size} items on the first order and ${lifeEnd.avg_basket_size} by order ${lifeEnd.tenure.replace("+","")}+</strong>. ` +
   `What changes is composition — the repeat share climbs from <strong>${lifeStart.reorder_pct}% to ${lifeEnd.reorder_pct}%</strong>. ` +
   `Loyal customers do not buy more per trip; they buy the <em>same</em> items again. That flips the usual playbook: the lever is habit and replenishment (reminders, subscribe-and-save, reorder shortcuts), not bigger-basket promotions. ` +
-  `The first three orders are still the habit-forming window, because the repeat share is only 34.7% at order 2–3.`;
+  `The first three orders are still the habit-forming window, because the repeat share is only 34.7% at order 2–3. Part of the rise is mechanical — with more history, more lines can be repeats — so treat habit investment as a hypothesis to test, not a proven lever.`;
 
 document.getElementById("insightAffinity").innerHTML =
   `The strongest pair is <strong>${pairs[0].product_a} + ${pairs[0].product_b}</strong> at ${pairs[0].lift.toFixed(2)}× lift ` +
   `(${fmt(pairs[0].pair_orders)} baskets together). ` +
-  `Bundling these does two things: it raises basket size without discounting, and it makes the second purchase more likely because the customer leaves with a complete use-case rather than one item. ` +
-  `Lift is correlation, not causation — pair baskets, then measure the increment.`;
+  `Bundling these may raise basket size without discounting and make a complete use-case easier to buy — but that is untested: affinity here covers only the top 120 products, and lift is correlation, not incrementality. ` +
+  `Pair baskets, then measure the increment.`;
 
 const worst = D.bottom_reorder[0];
 document.getElementById("insightListings").innerHTML =
   `The sticky list is mostly <strong>${D.top_reorder[0].department}</strong> staples — expected, and worth protecting from stockouts. ` +
   `The more useful signal is the other side: <strong>${worst.product_name}</strong> was bought ${fmt(worst.lines)} times and reordered only ${worst.reorder_pct}% of the time. ` +
-  `Products like this are either true one-offs (fine) or a quality/expectation problem (not fine). ` +
+  `Products like this may be true one-offs, long-cycle replenishments (a foil roll lasts months), or a quality/expectation problem — this data cannot separate them. ` +
   `The next step is to split the two using review or return data before delisting.`;
 
 document.getElementById("insightOps").innerHTML =
   `Demand peaks on <strong>${peak.day} around ${peak.hour}:00</strong> (${fmt(peak.orders)} orders), and the busiest hours overall cluster around ` +
   `<strong>${peakHour[0]}:00</strong>. Staffing and replenishment should follow this curve; a flat schedule over-serves quiet mornings and under-serves the evening peak. ` +
-  `Note Instacart encodes day 0 as Saturday — the labels here are already remapped.`;
+  `Day labels assume Instacart dow 0 = Saturday (undocumented in the files used) — if the encoding is 0 = Sunday, the peak shifts a day; verify before rostering to it.`;
 </script>
 </body>
 </html>
