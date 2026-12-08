@@ -30,7 +30,7 @@ Recommendations for each, with their trade-offs, are [below](#recommendations-an
 |---|---|
 | ![Power BI page 2](assets/dashboard-powerbi-2.png) | ![Power BI page 3](assets/dashboard-powerbi-3.png) |
 
-The report is available as a [Power BI project](powerbi/README.md) — see that README for how to open it (notebook analysis included).
+The report is available as a [Power BI project](powerbi/README.md) — see that README for how to open it.
 
 ---
 
@@ -66,8 +66,8 @@ Banana is the highest-volume product, with an **84.4% reorder rate** (472k lines
 | Repeat share of lines | 58.97% |
 | Avg days between orders | 11.1 |
 | Products for 80% of demand | 4,538 (9.14%) |
-| Peak demand days | Two days (coded 0 and 1) carry ~17.3% of weekly orders each; labelled Saturday and Sunday under the dashboard's assumption (see Caveats) |
-| Busiest single slot | Day 1 at 10:00, 52,999 orders (labelled Sunday 10:00 under the same assumption) |
+| Peak demand days | Coded days 0 and 1 carry ~17.3% of weekly orders each (weekday names not asserted; see Caveats) |
+| Busiest single slot | Day 1 at 10:00, 52,999 orders |
 
 ## Recommendations (and the trade-off in each)
 
@@ -78,7 +78,7 @@ Banana is the highest-volume product, with an **84.4% reorder rate** (472k lines
 | 3 | **Test habit plays, not bigger baskets.** Reorder shortcuts, replenishment reminders, subscribe-and-save. | Basket flat 10.08 → 10.15; repeat share 34.7% → 79.2% | A hypothesis, not a conclusion: test against a control (e.g. roll out reorder shortcuts to new cohorts), since the tenure curve rises mechanically and compares different customer groups. |
 | 4 | **Launch use-case bundles from the affinity list.** Sparkling-water multipacks, salad/recipe kits, berry packs. | 23.1×, 18.0×, 13.3× lift pairs (top-120 products only) | Affinity is correlation. Run a bundled-price test and measure incremental baskets, not attachment. |
 | 5 | **Audit low-reorder listings before delisting.** Check replenishment cycle, pack size, price and quality signals. | Foil 21.7%, ketchup 32.1%, brown sugar 27.6% | Foil's 21.7% may reflect a long purchase cycle, a pack-size/price issue, or quality; this data cannot separate them. |
-| 6 | **Staff and replenish to the weekend curve.** Demand peaks on two adjacent days at ~17% of weekly orders each, with a 10:00 peak slot. | 52,999 orders in the single peak slot | A flat schedule under-serves the peak; shift picker capacity, not total headcount. Verify the day encoding before staffing to specific weekdays. |
+| 6 | **Staff and replenish to the day 0/1 curve.** Demand peaks on coded days 0 and 1 at ~17% of weekly orders each, with a 10:00 peak slot. | 52,999 orders in the single peak slot | A flat schedule under-serves the peak; shift picker capacity, not total headcount. Verify the day encoding before staffing to specific weekdays. |
 
 ---
 
@@ -90,10 +90,10 @@ The raw CSVs (~700 MB) load into a persistent DuckDB warehouse. A **32.4M-row `o
 |---|---|
 | Penetration | Share of baskets containing at least one line from the department |
 | Reorder rate | Share of lines that are repeat purchases of a product the customer bought before |
-| Pareto / ABC | Window-function running total of lines, ranked by product volume |
+| Pareto | Window-function running total of lines, ranked by product volume |
 | Affinity | Co-occurrence support and lift among the top 120 products, for pairs seen in 1,000+ baskets |
 | Lifecycle | Buckets on each customer's `order_number` (1st, 2–3, 4–9, 10–20, 21+) |
-| Demand timing | Orders (baskets) by day and hour; day labels assume Instacart `order_dow` 0 = Saturday (see Caveats) |
+| Demand timing | Orders (baskets) by coded day (0–6) and hour; weekday names are not asserted (see Caveats) |
 
 ## Repository structure
 
@@ -101,7 +101,6 @@ The raw CSVs (~700 MB) load into a persistent DuckDB warehouse. A **32.4M-row `o
 Quick-Commerce-Assortment-Basket-Intelligence/
 ├── powerbi/              # Power BI report, 3 pages (see powerbi/README.md)
 ├── assets/               # dashboard screenshots
-├── notebooks/            # ABC-XYZ + cohort retention analysis (pandas)
 ├── data/
 │   ├── raw/              # downloaded CSVs (not committed)
 │   ├── instacart.duckdb  # local warehouse (not committed)
@@ -123,7 +122,6 @@ python src/download_data.py          # ~700 MB, once
 python src/build.py                  # ~10 s
 python src/analyze.py                # also writes the CSV extracts under powerbi/Quick-Commerce-Assortment/data/
 python powerbi/build_dashboard.py    # optional: rebuild the Power BI report definition
-# optional: open notebooks/01_abc_xyz_cohort.ipynb (ABC-XYZ + cohort retention)
 # open powerbi/Quick-Commerce-Assortment/Quick-Commerce-Assortment.pbip in Power BI Desktop (see powerbi/README.md)
 ```
 
@@ -137,7 +135,7 @@ python powerbi/build_dashboard.py    # optional: rebuild the Power BI report def
 - **Reorder rate is line-level** and mechanically starts at 0% on a first order, which is why the tenure curve rises even if individual behaviour is stable.
 - **Tenure groups are different customers.** Later tenure buckets contain fewer, likely heavier users, so the flat basket-size line is not a same-customer comparison. A cohort view would be the stronger test.
 - **Affinity is correlation**, computed only among the top 120 products by volume. Lift does not prove a bundle will cause incremental spend.
-- **Day-of-week labels are an assumption.** Day names assume `order_dow` 0 = Saturday. The files used do not document the encoding. If 0 = Sunday instead, every label shifts by one (the two peak days become Sunday and Monday). The peak *shape* (two adjacent high days, a late-morning peak hour) holds either way; verify before staffing to specific weekdays.
+- **Day-of-week mapping is not asserted.** The report uses coded days 0–6. The files used do not document what `order_dow` 0 means (some public analyses treat 0 as Sunday). The peak *shape* (two adjacent high coded days, a late-morning peak hour) holds either way; verify the encoding before staffing to specific weekdays.
 - **Department reorder rates mix products** (e.g. pantry contains both staples and occasional ingredients), so use the product-level reorder table for decisions.
 
 ## Possible extensions
@@ -149,4 +147,4 @@ python powerbi/build_dashboard.py    # optional: rebuild the Power BI report def
 
 ## Skills demonstrated
 
-DuckDB SQL · multi-table joins on 32M rows · window functions · market-basket affinity (support / lift) · Pareto/ABC analysis · lifecycle segmentation · Power BI dashboard design · explicit trade-off framing and limitations
+DuckDB SQL · multi-table joins on 32M rows · window functions · market-basket affinity (support / lift) · Pareto analysis · lifecycle segmentation · Power BI dashboard design · explicit trade-off framing and limitations

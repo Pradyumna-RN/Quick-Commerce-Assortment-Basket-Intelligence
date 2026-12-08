@@ -1,11 +1,12 @@
 """
-Rebuild the Quick-Commerce-Assortment PBIP report so it mirrors dashboard/index.html
-(and dashboard/data.js), in a modern 'popping' design, across two pages.
+Rebuild the Quick-Commerce-Assortment PBIP report (three pages).
 
-Page 1 (Overview): KPIs, Pareto + concentration, department penetration-vs-loyalty
-scatter, with the JS insights.  Page 2 (Actions): basket distribution + lifecycle
-combo, affinity lift chart + pair table, keep/delist tables, day x hour heatmap
-matrix, and the method/caveat footer.
+Page 1 (Overview) "What drives demand?": KPI cards, Pareto curve, department
+penetration-vs-loyalty scatter.
+Page 2 (Actions) "How do customers buy?": basket-size column chart, tenure
+combo (bars: items per order, line: repeat share), strongest bundle pairs table.
+Page 3 (Operations) "What should operations do?": keep/protect and
+review-before-delisting tables, orders-by-day x hour colour matrix.
 
 Run:  python powerbi/build_dashboard.py
 Then open Quick-Commerce-Assortment.pbip in Power BI Desktop and Refresh once
@@ -27,7 +28,7 @@ PAGES = REPORT / "definition" / "pages"
 
 VC_SCHEMA = "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json"
 
-# --- design tokens (lifted from dashboard/index.html, popped) ---
+# --- design tokens ---
 INK = "#12211A"
 MUTED = "#5B6B62"
 EMERALD = "#0E9F6E"
@@ -218,10 +219,10 @@ def card(name, x, measure, title, color, fmt_size=18):
 
 
 # --------------------------------------------------------------------------
-# 1) Enrich powerbi data CSVs from the processed exports (JS parity)
+# 1) Enrich powerbi data CSVs from the processed exports
 # --------------------------------------------------------------------------
 def enrich_csvs():
-    # Affinity: top 10 pairs with department / baskets / support (JS pair cards)
+    # Affinity: top 8 pairs (Product A/B, baskets together, lift)
     src = ROOT / "data" / "processed" / "affinity.csv"
     rows = list(csv.DictReader(src.open(newline="", encoding="utf-8")))[:8]
     out = DATA / "Affinity.csv"
@@ -231,7 +232,7 @@ def enrich_csvs():
         for r in rows:
             w.writerow([r["product_a"], r["product_b"], r["pair_orders"], r["lift"]])
 
-    # Departments: add LoyaltyBand at the JS colour threshold (reorder >= 50%)
+    # Departments: add LoyaltyBand at the 50% reorder threshold
     dep = DATA / "Departments.csv"
     rows = list(csv.DictReader(dep.open(newline="", encoding="utf-8")))
     fields = list(rows[0].keys())
@@ -264,6 +265,8 @@ def enrich_csvs():
             r["DayOrder"] = int(r["DayNum"]) + 1
             r["Slot"] = f"Day{int(r['DayNum'])} {int(r['Hour']):02d}:00"
             r["SlotOrder"] = (int(r["DayOrder"]) - 1) * 24 + int(r["Hour"])
+        rows.sort(key=lambda r: int(r["SlotOrder"]))
+        for r in rows:
             w.writerow(r)
 
 
@@ -541,7 +544,7 @@ def page_overview():
     V.append(header_band(
         "DEMAND",
         "What drives demand?"))
-    # KPI cards (JS order: Orders, Order lines, Avg basket, Reorder share, SKUs for 80%)
+    # KPI cards: Orders, Order lines, Avg basket, Reorder share, SKUs for 80%
     V.append(card("kpi1", 16, "Total Orders", "ORDERS · 206K CUSTOMERS", INK))
     V.append(card("kpi2", 268, "Total Order Lines", "ORDER LINES · ALL BASKETS", EMERALD))
     V.append(card("kpi3", 520, "Avg Basket", "AVG BASKET · ITEMS / ORDER", "#0B7A55"))
@@ -556,7 +559,7 @@ def page_overview():
                 sort=sort_def(field_of(cat), "Ascending"),
                 objects=chart_objects(fill=EMERALD, labels=False),
                 title="The Pareto curve — share of products (best first) → share of demand", bg=WHITE))
-    # Department penetration vs loyalty scatter (JS colours: anchor vs traffic)
+    # Department penetration vs loyalty scatter (labels via callouts)
     V.append(vc("dept", 644, 170, 620, 340, "scatterChart",
                 query_state={
                     "Category": {"projections": [col("Departments", "Department", active=True)]},
@@ -731,7 +734,7 @@ def page_operations():
                 title="Orders by day × hour — baskets per slot · peak day 1, 10:00 (52,999) — darker = more orders",
                 bg=WHITE))
     V.append(textbox("dnote", 16, 696, 1248, 28, [
-        [run("Days 0–1 are the peaks (17.3% each); names assume 0 = Saturday.", size="10pt", bold=True, color=EMERALD_DEEP)],
+        [run("Days 0 and 1 are the peaks (17.3% each). Days are shown as coded (Day 0–6); weekday names are not asserted.", size="10pt", bold=True, color=EMERALD_DEEP)],
     ]))
     return V
 

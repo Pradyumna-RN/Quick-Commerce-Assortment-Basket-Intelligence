@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Days 0–1 are the peaks (17.3% each); names assume 0 = Saturday.",
+                    "value": "Days 0 and 1 are the peaks (17.3% each). Days are shown as coded (Day 0–6); weekday names are not asserted.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontWeight": "bold",
