@@ -1256,7 +1256,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Orders by day × hour — baskets per slot · peak Sun 10:00 (52,999) — darker = more orders'"
+                  "Value": "'Orders by day × hour — baskets per slot · peak day 1, 10:00 (52,999) — darker = more orders'"
                 }
               }
             },

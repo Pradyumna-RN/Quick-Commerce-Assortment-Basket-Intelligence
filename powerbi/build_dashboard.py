@@ -249,9 +249,8 @@ def enrich_csvs():
                                 else "Traffic · reorder < 50%")
             w.writerow(r)
 
-    # Hours: add Mon=1..Sun=7 order so the matrix reads Monday-first (JS order)
-    day_order = {d: i + 1 for i, d in enumerate(
-        ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"])}
+    # Hours: numeric day labels (Day 0..6) - weekday names would assert the
+    # undocumented dow encoding. DayOrder = DayNum + 1 (matrix row order).
     hrs = DATA / "Hours.csv"
     rows = list(csv.DictReader(hrs.open(newline="", encoding="utf-8")))
     fields = list(rows[0].keys())
@@ -265,8 +264,9 @@ def enrich_csvs():
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
         for r in rows:
-            r["DayOrder"] = day_order[r["Day"]]
-            r["Slot"] = f"{r['Day'][:3]} {int(r['Hour']):02d}:00"
+            r["Day"] = f"Day {int(r['DayNum'])}"
+            r["DayOrder"] = int(r["DayNum"]) + 1
+            r["Slot"] = f"Day{int(r['DayNum'])} {int(r['Hour']):02d}:00"
             r["SlotOrder"] = (int(r["DayOrder"]) - 1) * 24 + int(r["Hour"])
             w.writerow(r)
 
@@ -739,10 +739,10 @@ def page_operations():
                                                   meas("Hours", "Orders Shade", native="Orders Shade")]},
                 },
                 objects=_heat_objects(),
-                title="Orders by day × hour — baskets per slot · peak Sun 10:00 (52,999) — darker = more orders",
+                title="Orders by day × hour — baskets per slot · peak day 1, 10:00 (52,999) — darker = more orders",
                 bg=WHITE))
     V.append(textbox("dnote", 16, 696, 1248, 28, [
-        [run("Day names assume 0 = Saturday.", size="10pt", bold=True, color=EMERALD_DEEP)],
+        [run("Days 0–1 are the peaks (17.3% each); names assume 0 = Saturday.", size="10pt", bold=True, color=EMERALD_DEEP)],
     ]))
     return V
 

@@ -1,16 +1,15 @@
 """
-analyze.py — run every analysis query, export CSVs and dashboard data.
+analyze.py — run every analysis query and export CSVs.
 
 Run:  python src/build.py   (once)
       python src/analyze.py
 
-Writes data/processed/*.csv, dashboard/data.js, and the Power BI extracts
-under powerbi/Quick-Commerce-Assortment/data/ (see export_powerbi below;
+Writes data/processed/*.csv and the Power BI extracts under
+powerbi/Quick-Commerce-Assortment/data/ (see export_powerbi below;
 powerbi/build_dashboard.py then rebuilds the report definition from them).
 """
 from __future__ import annotations
 
-import json
 import pathlib
 
 import duckdb
@@ -20,7 +19,6 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 SQL = ROOT / "sql"
 DB = ROOT / "data" / "instacart.duckdb"
 OUT = ROOT / "data" / "processed"
-DASH = ROOT / "dashboard" / "data.js"
 PBI_DATA = ROOT / "powerbi" / "Quick-Commerce-Assortment" / "data"
 
 QUERIES = {
@@ -34,22 +32,6 @@ QUERIES = {
     "hours": "07_hours.sql",
     "reorder": "08_reorder_leaders.sql",
 }
-
-# ASSUMPTION: order_dow 0 = Saturday (Mon..Sun labels remapped from this).
-# The encoding is not documented in the files used - see README Caveats.
-DAYS = ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
-DAY_ORDER_MON_FIRST = {d: i + 1 for i, d in enumerate(
-    ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"])}
-
-
-def to_records(df: pd.DataFrame) -> list[dict]:
-    out = df.copy()
-    for c in out.columns:
-        if pd.api.types.is_datetime64_any_dtype(out[c]):
-            out[c] = out[c].dt.strftime("%Y-%m-%d")
-    out = out.astype(object).where(pd.notna(out), None)
-    return json.loads(out.to_json(orient="records", date_format="iso"))
-
 
 def export_powerbi(results: dict[str, pd.DataFrame],
                    top_reorder: pd.DataFrame,
@@ -141,11 +123,13 @@ def export_powerbi(results: dict[str, pd.DataFrame],
         .to_csv(out_dir / "Lifecycle.csv", index=False)
 
     hours = results["hours"].copy()
-    hours["Day"] = hours["order_dow"].map({i: DAYS[i] for i in range(7)})
-    hours["DayOrder"] = hours["Day"].map(DAY_ORDER_MON_FIRST)
+    # Labels stay numeric (Day 0..6): the weekday encoding is not documented
+    # in the files used, so no weekday names are asserted here.
+    hours["Day"] = "Day " + hours["order_dow"].astype(int).astype(str)
+    hours["DayOrder"] = hours["order_dow"].astype(int) + 1
     hours["Slot"] = [
-        f"{d[:3]} {int(h):02d}:00"
-        for d, h in zip(hours["Day"], hours["order_hour_of_day"])
+        f"Day{int(d)} {int(h):02d}:00"
+        for d, h in zip(hours["order_dow"], hours["order_hour_of_day"])
     ]
     hours["SlotOrder"] = (hours["DayOrder"] - 1) * 24 + hours["order_hour_of_day"]
     hours = hours.sort_values("SlotOrder")
@@ -170,7 +154,7 @@ def export_powerbi(results: dict[str, pd.DataFrame],
             .rename(columns={"department": "Department", "lines": "Order lines"})
 
     product_table(top_reorder.head(6)).to_csv(out_dir / "KeepList.csv", index=False)
-    # Power BI list is worst-first (dashboard payload keeps descending order).
+    # Power BI list is worst-first.
     bottom_asc = bottom_reorder.sort_values("reorder_pct", ascending=True)
     product_table(bottom_asc.head(6)).to_csv(out_dir / "ListCandidates.csv", index=False)
 
@@ -187,51 +171,12 @@ def main() -> None:
 
     kpis = results["kpis"].iloc[0].to_dict()
     pareto = results["pareto_summary"].iloc[0].to_dict()
-    departments = results["departments"]
-    lifecycle = results["lifecycle"]
     reorder = results["reorder"]
-    hours = results["hours"]
-    affinity = results["affinity"]
-
-    # day x hour heatmap matrix
-    day_labels = {i: DAYS[i] for i in range(7)}
-    hours["day"] = hours["order_dow"].map(day_labels)
-    heat = (
-        hours.pivot_table(index="day", columns="order_hour_of_day",
-                          values="orders", aggfunc="sum")
-        .reindex(DAYS)
-        .fillna(0)
-        .astype(int)
-    )
-    heat_cells = [
-        {"day": d, "hour": int(h), "orders": int(heat.loc[d, h])}
-        for d in DAYS for h in heat.columns
-    ]
 
     # reorder leaders / laggards (top and bottom 10)
     reorder_sorted = reorder.sort_values("reorder_pct", ascending=False)
     top_reorder = reorder_sorted.head(10)
     bottom_reorder = reorder_sorted[reorder_sorted["lines"] >= 10000].tail(10)
-
-    payload = {
-        "generated_at": pd.Timestamp.now().strftime("%Y-%m-%d"),
-        "source": "Instacart Online Grocery Basket Analysis (public mirror)",
-        "kpis": {k: (None if pd.isna(v) else (v.item() if hasattr(v, "item") else v))
-                 for k, v in kpis.items()},
-        "pareto": {k: (None if pd.isna(v) else (v.item() if hasattr(v, "item") else v))
-                   for k, v in pareto.items()},
-        "basket": to_records(results["basket"]),
-        "departments": to_records(departments),
-        "pareto_curve": to_records(results["pareto_curve"]),
-        "affinity": to_records(affinity),
-        "lifecycle": to_records(lifecycle),
-        "heat": heat_cells,
-        "hours": [DAYS[i] for i in range(7)],
-        "top_reorder": to_records(top_reorder),
-        "bottom_reorder": to_records(bottom_reorder),
-    }
-    DASH.parent.mkdir(parents=True, exist_ok=True)
-    DASH.write_text("window.DATA = " + json.dumps(payload, indent=2) + ";\n", encoding="utf-8")
 
     export_powerbi(results, top_reorder, bottom_reorder)
 
@@ -243,7 +188,6 @@ def main() -> None:
     print(f"reorder line %    {kpis['reorder_line_pct']}")
     print(f"products for 80%  {pareto['products_for_80pct']:,} "
           f"({pareto['pct_products_for_80pct']}% of assortment)")
-    print(f"\ndashboard data -> {DASH}")
     print(f"power bi extracts -> {PBI_DATA}")
 
 

@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Day names assume 0 = Saturday.",
+                    "value": "Days 0–1 are the peaks (17.3% each); names assume 0 = Saturday.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontWeight": "bold",
