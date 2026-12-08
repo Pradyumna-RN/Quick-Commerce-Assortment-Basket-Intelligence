@@ -1,6 +1,8 @@
 # Quick-Commerce Assortment & Basket Analytics
 
-![Dashboard preview](assets/dashboard.png)
+![Power BI page 1 — demand and loyalty](assets/dashboard-powerbi-1.png)
+
+![Power BI page 2 — bundles, listings and timing](assets/dashboard-powerbi-2.png)
 
 **Business question:** a dark store has finite shelf space and finite picker capacity. Which products carry demand, which listings look popular but disappoint, what sells together, and when does demand land? In short — **what should a quick-commerce operator stock, delist and bundle?**
 
