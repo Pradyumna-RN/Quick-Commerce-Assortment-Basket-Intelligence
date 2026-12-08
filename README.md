@@ -4,6 +4,8 @@
 
 ![Power BI page 2 — bundles, listings and timing](assets/dashboard-powerbi-2.png)
 
+![Power BI page 3 — operations](assets/dashboard-powerbi-3.png)
+
 **Business question:** a dark store has finite shelf space and finite picker capacity. Which products carry demand, which listings look popular but disappoint, what sells together, and when does demand land? In short — **what should a quick-commerce operator stock, delist and bundle?**
 
 [Open the dashboard](https://pradyumna-rn.github.io/Quick-Commerce-Assortment-Basket-Intelligence/dashboard/) · 3.21M orders · 206k customers · 32.4M order lines · 49,677 products
