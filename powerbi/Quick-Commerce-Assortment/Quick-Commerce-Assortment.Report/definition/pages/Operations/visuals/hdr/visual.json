@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "onote",
+  "name": "hdr",
   "position": {
     "x": 16,
-    "y": 906,
+    "y": 10,
     "z": 0,
-    "height": 32,
+    "height": 54,
     "width": 1248,
     "tabOrder": 0
   },
@@ -19,18 +19,30 @@
               {
                 "textRuns": [
                   {
-                    "value": "Staff to the weekend curve: ",
+                    "value": "QUICK-COMMERCE ASSORTMENT   ",
                     "textStyle": {
-                      "fontSize": "10pt",
+                      "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#12211A"
+                      "color": "#0B7A55"
                     }
                   },
                   {
-                    "value": "Sunday 10:00 peaks at 52,999 orders (assuming dow 0 = Saturday; verify before rostering to it) and 10:00 is the busiest hour overall (271,885/week). Sat–Sun carry ~557K orders each — shift picker capacity to 08:00–16:00 weekends, not flat rosters.",
+                    "value": "OPERATIONS",
                     "textStyle": {
-                      "fontSize": "10pt",
-                      "color": "#24352C"
+                      "fontSize": "9pt",
+                      "color": "#5B6B62"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "What should operations do?",
+                    "textStyle": {
+                      "fontSize": "17pt",
+                      "fontWeight": "bold",
+                      "color": "#12211A"
                     }
                   }
                 ]

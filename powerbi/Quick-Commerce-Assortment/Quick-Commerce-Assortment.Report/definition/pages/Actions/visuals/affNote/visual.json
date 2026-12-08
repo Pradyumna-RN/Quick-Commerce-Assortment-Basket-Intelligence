@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "lnote",
+  "name": "affNote",
   "position": {
     "x": 16,
-    "y": 718,
+    "y": 590,
     "z": 0,
-    "height": 32,
+    "height": 28,
     "width": 1248,
     "tabOrder": 0
   },
@@ -19,18 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Audit before delisting: ",
+                    "value": "Affinity covers the top 120 products only",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontWeight": "bold",
-                      "color": "#12211A"
-                    }
-                  },
-                  {
-                    "value": "aluminum foil was bought 10,774 times yet reorders only 21.7% — long purchase cycle, pack size or quality, this data cannot separate them — (light brown sugar 27.6%, tomato ketchup 32.1%) — audit first, delist second. At the top end, banana (84.4% · 472K lines) and organic milks (85–86%) must never stock out.",
-                    "textStyle": {
-                      "fontSize": "10pt",
-                      "color": "#24352C"
+                      "color": "#0B3D2E"
                     }
                   }
                 ]

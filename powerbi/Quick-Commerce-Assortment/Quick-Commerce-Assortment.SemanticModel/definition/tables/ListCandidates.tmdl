@@ -7,25 +7,32 @@ table ListCandidates
 		summarizeBy: none
 		sourceColumn: Department
 
-	column ProductName
+	column Product
 		dataType: string
-		lineageTag: 2c97876c-b34f-5d7d-90af-f4afca3d4b13
+		lineageTag: cff90d7e-7fb9-4c78-a076-affc0b3736d3
 		summarizeBy: none
-		sourceColumn: ProductName
+		sourceColumn: Product
 
-	column Lines
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order lines'
 		dataType: int64
-		formatString: #,0
-		lineageTag: b73de584-1f5f-5e09-8907-49bee916233e
+		formatString: 0
+		lineageTag: 1e445b4a-7f10-4a7f-8d14-28b54ea201ff
 		summarizeBy: sum
-		sourceColumn: Lines
+		sourceColumn: Order lines
 
-	column ReorderPct
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reorder %'
 		dataType: double
-		formatString: 0.00
-		lineageTag: 1c69206d-d941-573a-9138-adbce77c0215
+		lineageTag: b98fca00-dd8e-44b9-ae6c-c21655c2d4a1
 		summarizeBy: sum
-		sourceColumn: ReorderPct
+		sourceColumn: Reorder %
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	partition ListCandidates = m
 		mode: import
@@ -33,7 +40,7 @@ table ListCandidates
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\ListCandidates.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"ProductName", type text}, {"Lines", Int64.Type}, {"ReorderPct", type number}})
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Department", type text}, {"Product", type text}, {"Order lines", Int64.Type}, {"Reorder %", type number}})
 				in
 				    Typed
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "Actions",
-  "displayName": "2 \u00b7 Bundles, listings & timing",
+  "displayName": "How do customers buy?",
   "displayOption": "FitToPage",
-  "height": 970,
+  "height": 640,
   "width": 1280
 }

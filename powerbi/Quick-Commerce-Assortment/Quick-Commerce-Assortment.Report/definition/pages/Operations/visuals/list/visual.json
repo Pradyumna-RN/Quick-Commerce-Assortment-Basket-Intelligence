@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "list",
   "position": {
-    "x": 646,
-    "y": 545,
+    "x": 644,
+    "y": 72,
     "z": 0,
-    "height": 165,
-    "width": 618,
+    "height": 240,
+    "width": 616,
     "tabOrder": 0
   },
   "visual": {
@@ -23,10 +23,10 @@
                       "Entity": "ListCandidates"
                     }
                   },
-                  "Property": "ProductName"
+                  "Property": "Product"
                 }
               },
-              "queryRef": "ListCandidates.ProductName",
+              "queryRef": "ListCandidates.Product",
               "nativeQueryRef": "Product"
             },
             {
@@ -51,10 +51,10 @@
                       "Entity": "ListCandidates"
                     }
                   },
-                  "Property": "ReorderPct"
+                  "Property": "Reorder %"
                 }
               },
-              "queryRef": "ListCandidates.ReorderPct",
+              "queryRef": "ListCandidates.Reorder %",
               "nativeQueryRef": "Reorder %"
             },
             {
@@ -65,11 +65,11 @@
                       "Entity": "ListCandidates"
                     }
                   },
-                  "Property": "Lines"
+                  "Property": "Order lines"
                 }
               },
-              "queryRef": "ListCandidates.Lines",
-              "nativeQueryRef": "Lines"
+              "queryRef": "ListCandidates.Order lines",
+              "nativeQueryRef": "Order lines"
             }
           ]
         }
@@ -84,7 +84,7 @@
                     "Entity": "ListCandidates"
                   }
                 },
-                "Property": "ReorderPct"
+                "Property": "Reorder %"
               }
             },
             "direction": "Ascending"
@@ -120,7 +120,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "10D"
                 }
               }
             }
@@ -142,7 +142,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Disappointing listings — review / delist'"
+                  "Value": "'Review before delisting'"
                 }
               }
             },

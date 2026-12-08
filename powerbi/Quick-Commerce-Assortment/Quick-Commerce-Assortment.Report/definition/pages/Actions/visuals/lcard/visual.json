@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "lcard",
+  "position": {
+    "x": 728,
+    "y": 344,
+    "z": 0,
+    "height": 238,
+    "width": 536,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How to read lift",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "fontWeight": "bold",
+                      "color": "#12211A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "1.0× = bought together as often as chance would predict",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#12211A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Above 1.0× = bought together more often than chance",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#12211A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Example: frozen blueberries and strawberries, 23.1×",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#12211A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Next step: test the bundle and measure whether sales increase",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "fontWeight": "bold",
+                      "color": "#0B3D2E"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

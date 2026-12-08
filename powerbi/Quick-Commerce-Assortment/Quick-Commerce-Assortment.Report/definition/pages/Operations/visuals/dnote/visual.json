@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "insDt",
+  "name": "dnote",
   "position": {
     "x": 16,
-    "y": 682,
+    "y": 696,
     "z": 0,
-    "height": 38,
+    "height": 28,
     "width": 1248,
     "tabOrder": 0
   },
@@ -19,18 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Anchors carry the store; traffic departments ride along. ",
+                    "value": "Day names assume 0 = Saturday.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "fontWeight": "bold",
-                      "color": "#12211A"
-                    }
-                  },
-                  {
-                    "value": "Departments in the top-right are worth protecting from stockouts. High-penetration, low-reorder departments earn their keep through the rest of the basket — not their own repeat rate.",
-                    "textStyle": {
-                      "fontSize": "10pt",
-                      "color": "#24352C"
+                      "color": "#0B3D2E"
                     }
                   }
                 ]

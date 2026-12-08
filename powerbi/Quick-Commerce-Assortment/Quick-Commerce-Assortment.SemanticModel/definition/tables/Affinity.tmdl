@@ -2,7 +2,7 @@ table Affinity
 	lineageTag: 8135574b-a4f5-5e7e-ba69-3a66b5228c6b
 
 	measure 'Lift Value' = MAX(Affinity[Lift])
-		formatString: 0.00
+		formatString: 0.0
 		lineageTag: 4c89a6bc-2e8f-416f-ad8d-954fb4110120
 
 	column Rank
@@ -11,18 +11,6 @@ table Affinity
 		lineageTag: 35d2d090-6f2c-59b0-b292-aeb095d7dda8
 		summarizeBy: none
 		sourceColumn: Rank
-
-	column ProductA
-		dataType: string
-		lineageTag: 277b6812-4846-5867-8fab-5279fbcbbc7f
-		summarizeBy: none
-		sourceColumn: ProductA
-
-	column ProductB
-		dataType: string
-		lineageTag: 5eade04a-6261-5604-bda6-ff17b4639481
-		summarizeBy: none
-		sourceColumn: ProductB
 
 	column Lift
 		dataType: double
@@ -37,13 +25,6 @@ table Affinity
 		summarizeBy: none
 		sourceColumn: Department
 
-	column PairOrders
-		dataType: int64
-		formatString: #,0
-		lineageTag: f32e3c95-e7db-4b95-be6d-5417b753c42c
-		summarizeBy: none
-		sourceColumn: PairOrders
-
 	column SupportPct
 		dataType: double
 		formatString: 0.000
@@ -57,13 +38,45 @@ table Affinity
 		summarizeBy: none
 		sourceColumn: PairShort
 
+	column 'Product A'
+		dataType: string
+		lineageTag: ffe70092-caa8-4836-86eb-4d261df02d9a
+		summarizeBy: none
+		sourceColumn: Product A
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product B'
+		dataType: string
+		lineageTag: 9f4cb465-df6c-4397-b124-5ef41596e959
+		summarizeBy: none
+		sourceColumn: Product B
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Baskets together'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7e005ac2-cc9c-44f3-a45c-baacac3b7f5b
+		summarizeBy: sum
+		sourceColumn: Baskets together
+
+		annotation SummarizationSetBy = Automatic
+
+	column PairName
+		dataType: string
+		lineageTag: c7d7d1f5-19f2-493b-84f8-4886faebe084
+		summarizeBy: none
+		sourceColumn: PairName
+
+
 	partition Affinity = m
 		mode: import
 		source =
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\Affinity.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"Rank", Int64.Type}, {"ProductA", type text}, {"ProductB", type text}, {"Lift", type number}, {"Department", type text}, {"PairOrders", Int64.Type}, {"SupportPct", type number}, {"PairShort", type text}})
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Rank", Int64.Type}, {"Product A", type text}, {"Product B", type text}, {"Lift", type number}, {"Department", type text}, {"Baskets together", Int64.Type}, {"SupportPct", type number}, {"PairShort", type text}, {"PairName", type text}})
 				in
 				    Typed
 

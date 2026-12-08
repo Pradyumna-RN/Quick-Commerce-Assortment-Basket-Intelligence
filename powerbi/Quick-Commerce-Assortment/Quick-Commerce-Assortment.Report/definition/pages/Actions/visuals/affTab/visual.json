@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "affTab",
   "position": {
-    "x": 640,
-    "y": 292,
+    "x": 16,
+    "y": 344,
     "z": 0,
-    "height": 205,
-    "width": 624,
+    "height": 238,
+    "width": 700,
     "tabOrder": 0
   },
   "visual": {
@@ -23,10 +23,10 @@
                       "Entity": "Affinity"
                     }
                   },
-                  "Property": "ProductA"
+                  "Property": "Product A"
                 }
               },
-              "queryRef": "Affinity.ProductA",
+              "queryRef": "Affinity.Product A",
               "nativeQueryRef": "Product A"
             },
             {
@@ -37,10 +37,10 @@
                       "Entity": "Affinity"
                     }
                   },
-                  "Property": "ProductB"
+                  "Property": "Product B"
                 }
               },
-              "queryRef": "Affinity.ProductB",
+              "queryRef": "Affinity.Product B",
               "nativeQueryRef": "Product B"
             },
             {
@@ -51,24 +51,10 @@
                       "Entity": "Affinity"
                     }
                   },
-                  "Property": "Department"
+                  "Property": "Baskets together"
                 }
               },
-              "queryRef": "Affinity.Department",
-              "nativeQueryRef": "Dept"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Affinity"
-                    }
-                  },
-                  "Property": "PairOrders"
-                }
-              },
-              "queryRef": "Affinity.PairOrders",
+              "queryRef": "Affinity.Baskets together",
               "nativeQueryRef": "Baskets together"
             },
             {
@@ -92,13 +78,13 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
                     "Entity": "Affinity"
                   }
                 },
-                "Property": "Lift Value"
+                "Property": "Lift"
               }
             },
             "direction": "Descending"
@@ -134,7 +120,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "10D"
                 }
               }
             }
@@ -156,7 +142,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bundle pairs — lift = together vs chance (1.0× = independent)'"
+                  "Value": "'Strongest bundle pairs'"
                 }
               }
             },

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "dept",
   "position": {
-    "x": 16,
-    "y": 442,
+    "x": 644,
+    "y": 170,
     "z": 0,
-    "height": 232,
-    "width": 876,
+    "height": 340,
+    "width": 620,
     "tabOrder": 0
   },
   "visual": {
@@ -85,24 +85,6 @@
               "nativeQueryRef": "Dept Orders"
             }
           ]
-        },
-        "Legend": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Departments"
-                    }
-                  },
-                  "Property": "LoyaltyBand"
-                }
-              },
-              "queryRef": "Departments.LoyaltyBand",
-              "nativeQueryRef": "LoyaltyBand"
-            }
-          ]
         }
       }
     },
@@ -134,6 +116,13 @@
                   }
                 }
               }
+            },
+            "labelType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Category'"
+                }
+              }
             }
           }
         }
@@ -158,6 +147,20 @@
                   }
                 }
               }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "axisTitleText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Penetration'"
+                }
+              }
             }
           }
         }
@@ -180,33 +183,6 @@
                       "Value": "'#5B6B62'"
                     }
                   }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Bottom'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
                 }
               }
             }

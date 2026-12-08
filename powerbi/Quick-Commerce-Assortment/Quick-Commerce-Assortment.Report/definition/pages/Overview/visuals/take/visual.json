@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "insD",
+  "name": "take",
   "position": {
     "x": 16,
-    "y": 396,
+    "y": 522,
     "z": 0,
-    "height": 38,
+    "height": 36,
     "width": 1248,
     "tabOrder": 0
   },
@@ -19,18 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "4,538 of 49,677 products (9.1%) generate 80% of demand. ",
+                    "value": "9.1% of products account for 80% of order lines.",
                     "textStyle": {
-                      "fontSize": "10pt",
+                      "fontSize": "13pt",
                       "fontWeight": "bold",
-                      "color": "#12211A"
-                    }
-                  },
-                  {
-                    "value": "The other 45,139 SKUs share the last fifth — that is where range rationalisation pays, but delist in waves: some tail SKUs are a niche customer’s only option.",
-                    "textStyle": {
-                      "fontSize": "10pt",
-                      "color": "#24352C"
+                      "color": "#0B3D2E"
                     }
                   }
                 ]

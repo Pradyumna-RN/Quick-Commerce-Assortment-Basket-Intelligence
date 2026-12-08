@@ -5,6 +5,10 @@ table Hours
 		formatString: #,0
 		lineageTag: 254ff532-b2da-443e-b308-563a017bce94
 
+	measure 'Orders Shade' = POWER(SUM(Hours[Orders]) / 52999, 0.55) * 100
+		formatString: 0.0
+		lineageTag: 2b12f936-233a-4621-ac88-11736d214b13
+
 	column Day
 		dataType: string
 		lineageTag: b53d07d0-bd8e-570b-8efb-318a8e47f476

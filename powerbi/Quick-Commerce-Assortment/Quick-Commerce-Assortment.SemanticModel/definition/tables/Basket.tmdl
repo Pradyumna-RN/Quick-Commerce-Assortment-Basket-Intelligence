@@ -5,13 +5,6 @@ table Basket
 		formatString: 0.0%
 		lineageTag: 3de09db0-a072-52be-a00b-eaeb94cf9a17
 
-	column BasketSize
-		dataType: int64
-		formatString: #,0
-		lineageTag: c9d88ca1-ead7-5ca8-a5f0-1c16267d0aa9
-		summarizeBy: sum
-		sourceColumn: BasketSize
-
 	column Orders
 		dataType: int64
 		formatString: #,0
@@ -26,13 +19,22 @@ table Basket
 		summarizeBy: sum
 		sourceColumn: PctOrders
 
+	column 'Items in basket'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5722ae3a-9ac6-4b8e-9549-3104e81fc340
+		summarizeBy: sum
+		sourceColumn: Items in basket
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Basket = m
 		mode: import
 		source =
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\Basket.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"BasketSize", Int64.Type}, {"Orders", Int64.Type}, {"PctOrders", type number}})
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Items in basket", Int64.Type}, {"Orders", Int64.Type}, {"PctOrders", type number}})
 				in
 				    Typed
 

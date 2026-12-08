@@ -1,11 +1,7 @@
-Department,ProductName,Lines,ReorderPct
+Department,Product,Order lines,Reorder %
 household,Aluminum Foil,10774,21.73
 pantry,Organic Dijon Mustard,11103,25.07
 pantry,Light Brown Sugar,13354,27.56
 pantry,Tomato Ketchup,13039,32.12
 dry goods pasta,Tomato Paste,11279,32.96
 snacks,Chopped Walnuts,10027,36.29
-produce,Organic Rosemary,10390,37.26
-dairy eggs,Whole Milk Ricotta Cheese,10434,38.57
-pantry,Organic Ketchup,15304,38.88
-pantry,Original Hot Sauce,12048,39.38

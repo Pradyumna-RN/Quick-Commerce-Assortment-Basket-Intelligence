@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "anote",
+  "name": "co1",
   "position": {
-    "x": 16,
-    "y": 505,
+    "x": 1040,
+    "y": 258,
     "z": 0,
-    "height": 32,
-    "width": 1248,
+    "height": 18,
+    "width": 175,
     "tabOrder": 0
   },
   "visual": {
@@ -19,18 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Berries at 23.1× lift; sparkling water clusters at 18.0×, 13.3×, 12.1×. ",
+                    "value": "produce · 74.9% / 65.0%",
                     "textStyle": {
-                      "fontSize": "10pt",
+                      "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#12211A"
-                    }
-                  },
-                  {
-                    "value": "These are complete use-cases, not random pairs — whether bundling them grows baskets without discounting is untested (lift is correlation among the top 120 products only, not causation) — measure incremental baskets.",
-                    "textStyle": {
-                      "fontSize": "10pt",
-                      "color": "#24352C"
+                      "color": "#0B3D2E"
                     }
                   }
                 ]

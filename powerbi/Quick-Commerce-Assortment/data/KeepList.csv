@@ -1,11 +1,7 @@
-Department,ProductName,Lines,ReorderPct
+Department,Product,Order lines,Reorder %
 dairy eggs,Whole Organic Omega 3 Milk,9108,86.02
 dairy eggs,Organic Lactose Free Whole Milk,8477,85.9
 dairy eggs,"Milk, Organic, Vitamin D",20198,85.43
 dairy eggs,Organic Reduced Fat Milk,35663,85.07
 dairy eggs,Goat Milk,5185,85.0
 produce,Banana,472565,84.35
-dairy eggs,Organic  Whole Milk,9842,84.12
-dairy eggs,Organic Lowfat 1% Milk,14869,83.99
-dairy eggs,Organic Reduced Fat Omega-3 Milk,5159,83.83
-dairy eggs,"Organic Milk Reduced Fat, 2% Milkfat",12737,83.75

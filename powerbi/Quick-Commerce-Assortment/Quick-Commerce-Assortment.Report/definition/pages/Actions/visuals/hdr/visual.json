@@ -27,7 +27,7 @@
                     }
                   },
                   {
-                    "value": "BASKETS · BUNDLES · LISTINGS · TIMING",
+                    "value": "CUSTOMER BEHAVIOUR",
                     "textStyle": {
                       "fontSize": "9pt",
                       "color": "#5B6B62"
@@ -38,7 +38,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Baskets, bundles, listings & timing — what to do Monday morning",
+                    "value": "How do customers buy?",
                     "textStyle": {
                       "fontSize": "17pt",
                       "fontWeight": "bold",

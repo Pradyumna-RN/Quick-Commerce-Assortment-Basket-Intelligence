@@ -5,12 +5,12 @@
     "x": 16,
     "y": 72,
     "z": 0,
-    "height": 170,
-    "width": 620,
+    "height": 260,
+    "width": 616,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -23,11 +23,11 @@
                       "Entity": "Basket"
                     }
                   },
-                  "Property": "BasketSize"
+                  "Property": "Items in basket"
                 }
               },
-              "queryRef": "Basket.BasketSize",
-              "nativeQueryRef": "BasketSize",
+              "queryRef": "Basket.Items in basket",
+              "nativeQueryRef": "Items in basket",
               "active": true
             }
           ]
@@ -61,7 +61,7 @@
                     "Entity": "Basket"
                   }
                 },
-                "Property": "BasketSize"
+                "Property": "Items in basket"
               }
             },
             "direction": "Ascending"
@@ -182,7 +182,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Items per basket — % of orders (40+ grouped) · 31% of orders have ≤5 items'"
+                  "Value": "'Items per basket — % of orders (40+ grouped)'"
                 }
               }
             },

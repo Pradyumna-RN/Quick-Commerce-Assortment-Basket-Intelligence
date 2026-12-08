@@ -1,27 +1,29 @@
 table ParetoCurve
 	lineageTag: 137b823f-b81d-56b3-9fe3-e0bcfd868424
 
-	measure 'SKU Share' = SUM(ParetoCurve[PctProducts]) / 100
-		formatString: 0.0%
-		lineageTag: 6aa6694a-9ff1-591d-a4fa-f4f7ac02da00
-
-	measure 'Demand Share' = SUM(ParetoCurve[PctVolume]) / 100
+	measure '% of order lines' = MAX(ParetoCurve[Cumulative demand %]) / 100
 		formatString: 0.0%
 		lineageTag: 1674e530-5675-502b-b829-a605dabe50fc
 
-	column PctProducts
+	column '% of products'
 		dataType: double
-		formatString: 0.0
-		lineageTag: 279ba9bb-16df-51ff-af25-2a34964a0934
+		lineageTag: 96afe3e2-f7ec-499a-898f-eb3c09fe5cf6
 		summarizeBy: sum
-		sourceColumn: PctProducts
+		sourceColumn: % of products
 
-	column PctVolume
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cumulative demand %'
 		dataType: double
-		formatString: 0.0
-		lineageTag: 9de72c3d-508e-5518-9abd-44d2153fa2e9
+		lineageTag: e9a7f84a-38b2-441a-851f-778f66d5a1c8
 		summarizeBy: sum
-		sourceColumn: PctVolume
+		sourceColumn: Cumulative demand %
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	partition ParetoCurve = m
 		mode: import
@@ -29,7 +31,7 @@ table ParetoCurve
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\ParetoCurve.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"PctProducts", type number}, {"PctVolume", type number}})
+				    Typed = Table.TransformColumnTypes(Promoted, {{"% of products", type number}, {"Cumulative demand %", type number}})
 				in
 				    Typed
 

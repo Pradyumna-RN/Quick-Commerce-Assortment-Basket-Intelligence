@@ -27,7 +27,7 @@
                     }
                   },
                   {
-                    "value": "INSTACART · PRIOR SPLIT · 49,677 PRODUCTS",
+                    "value": "DEMAND",
                     "textStyle": {
                       "fontSize": "9pt",
                       "color": "#5B6B62"
@@ -38,7 +38,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "What to stock, what to delist — and what to bundle",
+                    "value": "What drives demand?",
                     "textStyle": {
                       "fontSize": "17pt",
                       "fontWeight": "bold",

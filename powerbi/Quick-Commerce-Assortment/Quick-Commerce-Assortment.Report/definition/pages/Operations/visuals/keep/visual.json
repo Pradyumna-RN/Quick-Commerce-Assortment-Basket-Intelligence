@@ -1,53 +1,75 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "affBar",
+  "name": "keep",
   "position": {
     "x": 16,
-    "y": 292,
+    "y": 72,
     "z": 0,
-    "height": 205,
-    "width": 612,
+    "height": 240,
+    "width": 616,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "barChart",
+    "visualType": "tableEx",
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Affinity"
+                      "Entity": "KeepList"
                     }
                   },
-                  "Property": "PairShort"
+                  "Property": "Product"
                 }
               },
-              "queryRef": "Affinity.PairShort",
-              "nativeQueryRef": "PairShort",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
+              "queryRef": "KeepList.Product",
+              "nativeQueryRef": "Product"
+            },
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Affinity"
+                      "Entity": "KeepList"
                     }
                   },
-                  "Property": "Lift Value"
+                  "Property": "Department"
                 }
               },
-              "queryRef": "Affinity.Lift Value",
-              "nativeQueryRef": "Lift",
-              "displayName": "Lift"
+              "queryRef": "KeepList.Department",
+              "nativeQueryRef": "Dept"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KeepList"
+                    }
+                  },
+                  "Property": "Reorder %"
+                }
+              },
+              "queryRef": "KeepList.Reorder %",
+              "nativeQueryRef": "Reorder %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KeepList"
+                    }
+                  },
+                  "Property": "Order lines"
+                }
+              },
+              "queryRef": "KeepList.Order lines",
+              "nativeQueryRef": "Order lines"
             }
           ]
         }
@@ -56,13 +78,13 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Affinity"
+                    "Entity": "KeepList"
                   }
                 },
-                "Property": "Lift Value"
+                "Property": "Reorder %"
               }
             },
             "direction": "Descending"
@@ -72,96 +94,33 @@
       }
     },
     "objects": {
-      "dataPoint": [
+      "grid": [
         {
           "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#0E9F6E'"
-                    }
-                  }
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
                 }
               }
             }
           }
         }
       ],
-      "labels": [
+      "values": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "8D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "8D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
+                  "Value": "10D"
                 }
               }
             }
@@ -183,7 +142,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Strongest bundle candidates — lift vs chance (top 10)'"
+                  "Value": "'Sticky products — keep / protect'"
                 }
               }
             },

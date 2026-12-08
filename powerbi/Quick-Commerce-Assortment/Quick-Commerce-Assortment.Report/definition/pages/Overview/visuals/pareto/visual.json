@@ -3,10 +3,10 @@
   "name": "pareto",
   "position": {
     "x": 16,
-    "y": 168,
+    "y": 170,
     "z": 0,
-    "height": 220,
-    "width": 712,
+    "height": 340,
+    "width": 616,
     "tabOrder": 0
   },
   "visual": {
@@ -23,11 +23,11 @@
                       "Entity": "ParetoCurve"
                     }
                   },
-                  "Property": "PctProducts"
+                  "Property": "% of products"
                 }
               },
-              "queryRef": "ParetoCurve.PctProducts",
-              "nativeQueryRef": "PctProducts",
+              "queryRef": "ParetoCurve.% of products",
+              "nativeQueryRef": "% of products",
               "active": true
             }
           ]
@@ -42,11 +42,11 @@
                       "Entity": "ParetoCurve"
                     }
                   },
-                  "Property": "Demand Share"
+                  "Property": "% of order lines"
                 }
               },
-              "queryRef": "ParetoCurve.Demand Share",
-              "nativeQueryRef": "Demand Share"
+              "queryRef": "ParetoCurve.% of order lines",
+              "nativeQueryRef": "% of order lines"
             }
           ]
         }
@@ -61,7 +61,7 @@
                     "Entity": "ParetoCurve"
                   }
                 },
-                "Property": "PctProducts"
+                "Property": "% of products"
               }
             },
             "direction": "Ascending"

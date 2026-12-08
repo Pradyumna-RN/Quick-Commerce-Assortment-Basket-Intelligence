@@ -85,7 +85,7 @@
         ],
         "categoryAxis": [
           {
-            "showAxisTitle": false,
+            "showAxisTitle": true,
             "maxMarginFactor": 50,
             "gridlineStyle": "solid",
             "gridlineColor": {
@@ -105,7 +105,7 @@
         ],
         "valueAxis": [
           {
-            "showAxisTitle": false,
+            "showAxisTitle": true,
             "maxMarginFactor": 50,
             "gridlineStyle": "solid",
             "gridlineColor": {
@@ -136,7 +136,7 @@
         ],
         "subTitle": [
           {
-            "show": true,
+            "show": false,
             "fontSize": 12
           }
         ],

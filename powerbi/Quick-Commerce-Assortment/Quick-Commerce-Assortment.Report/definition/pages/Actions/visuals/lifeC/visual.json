@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "lifeC",
   "position": {
-    "x": 648,
+    "x": 644,
     "y": 72,
     "z": 0,
-    "height": 170,
-    "width": 616,
+    "height": 260,
+    "width": 620,
     "tabOrder": 0
   },
   "visual": {
@@ -213,6 +213,26 @@
             }
           }
         }
+      ],
+      "lineStyles": [
+        {
+          "properties": {
+            "smoothing": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "strokeWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -229,7 +249,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'By tenure: basket flat vs repeat share steep — bars items/order · line % reordered'"
+                  "Value": "'By tenure — bars: items per order · line: repeat share'"
                 }
               }
             },

@@ -115,15 +115,26 @@ def axis_props(size=9):
     return {"labelFontSize": lit_d(size), "labelFontColor": solid(MUTED)}
 
 
-def chart_objects(fill=None, labels=None, label_size=9, axis_size=9, legend=False, extra=None):
+def chart_objects(fill=None, labels=None, label_size=9, axis_size=9, legend=False, extra=None,
+                  cat_title=None, val_title=None, label_type=None):
     objs = {}
     if fill:
         objs["dataPoint"] = [{"properties": {"fill": solid(fill)}}]
     if labels is not None:
-        objs["labels"] = [{"properties": {
-            "show": lit_bool(labels), "fontSize": lit_d(label_size), "color": solid(MUTED)}}]
-    objs["categoryAxis"] = [{"properties": axis_props(axis_size)}]
-    objs["valueAxis"] = [{"properties": axis_props(axis_size)}]
+        lab = {"show": lit_bool(labels), "fontSize": lit_d(label_size), "color": solid(MUTED)}
+        if label_type:
+            lab["labelType"] = lit_str(label_type)
+        objs["labels"] = [{"properties": lab}]
+    cat_axis = axis_props(axis_size)
+    val_axis = axis_props(axis_size)
+    if cat_title:
+        cat_axis["showAxisTitle"] = lit_bool(True)
+        cat_axis["axisTitleText"] = lit_str(cat_title)
+    if val_title:
+        val_axis["showAxisTitle"] = lit_bool(True)
+        val_axis["axisTitleText"] = lit_str(val_title)
+    objs["categoryAxis"] = [{"properties": cat_axis}]
+    objs["valueAxis"] = [{"properties": val_axis}]
     if legend:
         objs["legend"] = [{"properties": {
             "show": lit_bool(True), "position": lit_str("Bottom"), "fontSize": lit_d(9)}}]
@@ -147,6 +158,8 @@ def vc(name, x, y, w, h, vtype, query_state=None, sort=None, objects=None,
         vco["background"] = [{"properties": bg_props(bg)}]
     if extra_vco:
         vco.update(extra_vco)
+    # Subtitles are turned off at theme level (visualStyles subTitle show
+    # false) - a per-visual vco.subtitle key is rejected in this schema.
     visual["visualContainerObjects"] = vco
     visual["drillFilterOtherVisuals"] = True
     return {
@@ -210,16 +223,17 @@ def card(name, x, measure, title, color, fmt_size=18):
 def enrich_csvs():
     # Affinity: top 10 pairs with department / baskets / support (JS pair cards)
     src = ROOT / "data" / "processed" / "affinity.csv"
-    rows = list(csv.DictReader(src.open(newline="", encoding="utf-8")))[:10]
+    rows = list(csv.DictReader(src.open(newline="", encoding="utf-8")))[:8]
     out = DATA / "Affinity.csv"
     with out.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["Rank", "ProductA", "ProductB", "Department", "PairOrders",
-                    "SupportPct", "Lift", "PairShort"])
+        w.writerow(["Rank", "Product A", "Product B", "Department", "Baskets together",
+                    "SupportPct", "Lift", "PairShort", "PairName"])
         for i, r in enumerate(rows, 1):
             a, b = r["product_a"], r["product_b"]
             short = " ".join(a.split()[:2]) + " + " + " ".join(b.split()[:2])
-            w.writerow([i, a, b, r["department"], r["pair_orders"], r["support_pct"], r["lift"], short])
+            w.writerow([i, a, b, r["department"], r["pair_orders"], r["support_pct"], r["lift"], short,
+                        a + " + " + b])
 
     # Departments: add LoyaltyBand at the JS colour threshold (reorder >= 50%)
     dep = DATA / "Departments.csv"
@@ -317,10 +331,21 @@ def patch_tmdls():
                      f"\t\tformatString: 0.00\n"
                      f"\t\tlineageTag: {uuid.uuid4()}\n\n")
             txt = txt.replace(anchor, block + anchor, 1)
+        # PairName is a sourced column (CSV), not a DAX calculated column:
+        # Desktop rejects the TMDL 'expression' property in this build.
+        txt = add_column(txt, "Affinity", "PairName",
+                         col_block("PairName", "string"))
+        if '"PairName", type text' not in txt:
+            txt = txt.replace('{"PairShort", type text}}',
+                              '{"PairShort", type text}, {"PairName", type text}}', 1)
+        txt = txt.replace("measure 'Lift Value' = MAX(Affinity[Lift])\n\t\tformatString: 0.00",
+                          "measure 'Lift Value' = MAX(Affinity[Lift])\n\t\tformatString: 0.0")
         txt = add_column(txt, "Affinity", "Department",
                          col_block("Department", "string"))
-        txt = add_column(txt, "Affinity", "PairOrders",
-                         col_block("PairOrders", "int64", fmt="#,0"))
+        # Renamed to 'Baskets together' by affinity_rename; don't re-add it.
+        if "Baskets together" not in txt:
+            txt = add_column(txt, "Affinity", "PairOrders",
+                             col_block("PairOrders", "int64", fmt="#,0"))
         txt = add_column(txt, "Affinity", "SupportPct",
                          col_block("SupportPct", "double", fmt="0.000"))
         txt = add_column(txt, "Affinity", "PairShort",
@@ -375,9 +400,74 @@ def patch_tmdls():
         return re.sub(r"(column ReorderPct\n(?:\t\t.*\n)*?\t\tformatString: )0\.0\n",
                       r"\g<1>0.00\n", txt, count=1)
 
+    def pareto_fix(txt):
+        # SUM over cumulative rows spikes >100% where rounded x values repeat.
+        txt = txt.replace("measure 'SKU Share' = SUM(ParetoCurve[PctProducts]) / 100",
+                          "measure 'SKU Share' = MAX(ParetoCurve[PctProducts]) / 100")
+        txt = txt.replace("measure 'Demand Share' = SUM(ParetoCurve[PctVolume]) / 100",
+                          "measure 'Demand Share' = MAX(ParetoCurve[PctVolume]) / 100")
+        return txt
+
+    def rename_cols(txt, mapping):
+        for old, new in mapping:
+            txt = txt.replace(f"column {old}\n", f"column '{new}'\n")
+            txt = txt.replace(f"sourceColumn: {old}", f"sourceColumn: '{new}'")
+            txt = txt.replace(f'{{"{old}",', f'{{"{new}",')
+        return txt
+
+    def affinity_rename(txt):
+        return rename_cols(txt, [("ProductA", "Product A"), ("ProductB", "Product B"),
+                                 ("PairOrders", "Baskets together")])
+
+    def products_rename(txt):
+        return rename_cols(txt, [("ProductName", "Product"), ("ReorderPct", "Reorder %"),
+                                 ("Lines", "Order lines")])
+
+    patch_tmdl("Affinity.tmdl", affinity_rename)
+    patch_tmdl("KeepList.tmdl", products_rename)
+    patch_tmdl("ListCandidates.tmdl", products_rename)
+    patch_tmdl("ParetoCurve.tmdl", pareto_fix)
+
+    def field_renames(txt):
+        # Axis titles in Desktop come from field names (axisTitleText is
+        # ignored), so name fields as their axis titles. A measure and a
+        # column in the same table cannot share a name, so the cumulative
+        # volume column is 'Cumulative demand %' (not displayed) and the
+        # unused SKU Share measure is dropped.
+        for old, new in [("PctProducts", "% of products"),
+                         ("PctVolume", "Cumulative demand %"),
+                         ("BasketSize", "Items in basket")]:
+            txt = txt.replace(f"column {old}\n", f"column '{new}'\n")
+            txt = txt.replace(f"sourceColumn: {old}", f"sourceColumn: '{new}'")
+            txt = txt.replace(f'sourceColumn: \'{old}\'', f"sourceColumn: '{new}'")
+            txt = txt.replace(f'{{"{old}",', f'{{"{new}",')
+        # Column may already carry the intermediate name from an earlier run.
+        txt = txt.replace("column '% of order lines'\n", "column 'Cumulative demand %'\n")
+        txt = txt.replace("sourceColumn: '% of order lines'", "sourceColumn: 'Cumulative demand %'")
+        txt = txt.replace('{"% of order lines",', '{"Cumulative demand %",')
+        txt = txt.replace("ParetoCurve[PctVolume]", "ParetoCurve[Cumulative demand %]")
+        txt = txt.replace("ParetoCurve['Cumulative demand %']", "ParetoCurve[Cumulative demand %]")
+        txt = txt.replace("measure 'Demand Share' =", "measure '% of order lines' =")
+        txt = re.sub(r"\tmeasure '(?:SKU Share|% of products)' = MAX\(ParetoCurve\[PctProducts\]\) / 100\n(?:\t\t[^\n]*\n){2}\n?",
+                     "", txt)
+        return txt
+
+    patch_tmdl("ParetoCurve.tmdl", field_renames)
+    patch_tmdl("Basket.tmdl", field_renames)
     patch_tmdl("KPIs.tmdl", kpis)
     patch_tmdl("Affinity.tmdl", affinity)
     patch_tmdl("Departments.tmdl", departments)
+    def hours_shade(txt):
+        if "Orders Shade" not in txt:
+            anchor = "\tcolumn Day"
+            block = (f"\tmeasure 'Orders Shade' = POWER(SUM(Hours[Orders]) / 52999, 0.55) * 100\n"
+                     f"\t\tformatString: 0.0\n"
+                     f"\t\tlineageTag: {uuid.uuid4()}\n\n")
+            assert anchor in txt
+            txt = txt.replace(anchor, block + anchor, 1)
+        return txt
+
+    patch_tmdl("Hours.tmdl", hours_shade)
     patch_tmdl("Hours.tmdl", hours)
     patch_tmdl("KeepList.tmdl", reorder_fmt)
     patch_tmdl("ListCandidates.tmdl", reorder_fmt)
@@ -426,10 +516,15 @@ def build_theme():
     for entry in star.get("dropShadow", []):
         entry.update({"show": True, "angle": 90, "shadowDistance": 2,
                       "shadowBlur": 8, "shadowSpread": 0, "transparency": 88})
+    for entry in star.get("subTitle", []):
+        entry["show"] = False
     for axis in ("categoryAxis", "valueAxis"):
         for entry in star.get(axis, []):
             entry["gridlineColor"] = {"solid": {"color": "#E3EDE6"}}
             entry["labelColor"] = {"solid": {"color": MUTED}}
+            # Axis titles come from field names (e.g. "% of products");
+            # the Fluent default hides them.
+            entry["showAxisTitle"] = True
 
     dst = (REPORT / "StaticResources" / "SharedResources" / "BaseThemes"
            / "QCpop.json")
@@ -455,8 +550,8 @@ def build_theme():
 def page_overview():
     V = []
     V.append(header_band(
-        "INSTACART · PRIOR SPLIT · 49,677 PRODUCTS",
-        "What to stock, what to delist — and what to bundle"))
+        "DEMAND",
+        "What drives demand?"))
     # KPI cards (JS order: Orders, Order lines, Avg basket, Reorder share, SKUs for 80%)
     V.append(card("kpi1", 16, "Total Orders", "ORDERS · 206K CUSTOMERS", INK))
     V.append(card("kpi2", 268, "Total Order Lines", "ORDER LINES · ALL BASKETS", EMERALD))
@@ -465,54 +560,37 @@ def page_overview():
     V.append(card("kpi5", 1024, "Products for 80%", "SKUS FOR 80% · 9.1%", ORANGE_DEEP))
 
     # Pareto curve
-    cat = col("ParetoCurve", "PctProducts", active=True)
-    V.append(vc("pareto", 16, 168, 712, 220, "lineChart",
+    cat = col("ParetoCurve", "% of products", active=True)
+    V.append(vc("pareto", 16, 170, 616, 340, "lineChart",
                 query_state={"Category": {"projections": [cat]},
-                             "Y": {"projections": [meas("ParetoCurve", "Demand Share")]}},
+                             "Y": {"projections": [meas("ParetoCurve", "% of order lines")]}},
                 sort=sort_def(field_of(cat), "Ascending"),
                 objects=chart_objects(fill=EMERALD, labels=False),
                 title="The Pareto curve — share of products (best first) → share of demand", bg=WHITE))
-    # Concentration (horizontal bar, as in JS)
-    cat2 = col("Concentration", "Segment", active=True)
-    y2 = meas("Concentration", "Product Count", native="Products")
-    V.append(vc("conc", 740, 168, 524, 220, "barChart",
-                query_state={"Category": {"projections": [cat2]}, "Y": {"projections": [y2]}},
-                sort=sort_def(field_of(y2), "Descending"),
-                objects=chart_objects(fill=EMERALD, labels=True, label_size=10),
-                title="Assortment concentration — SKUs to reach 80% of demand", bg=WHITE))
-    V.append(insight("insD", 16, 396, 1248, 38,
-                     "4,538 of 49,677 products (9.1%) generate 80% of demand. ",
-                     "The other 45,139 SKUs share the last fifth — that is where range rationalisation "
-                     "pays, but delist in waves: some tail SKUs are a niche customer’s only option."))
     # Department penetration vs loyalty scatter (JS colours: anchor vs traffic)
-    V.append(vc("dept", 16, 442, 876, 232, "scatterChart",
+    V.append(vc("dept", 644, 170, 620, 340, "scatterChart",
                 query_state={
                     "Category": {"projections": [col("Departments", "Department", active=True)]},
                     "X": {"projections": [meas("Departments", "Penetration")]},
                     "Y": {"projections": [meas("Departments", "Repeat Rate", native="Repeat Rate")]},
                     "Size": {"projections": [meas("Departments", "Dept Orders")]},
-                    "Legend": {"projections": [col("Departments", "LoyaltyBand")]},
                 },
-                objects=chart_objects(labels=True, label_size=9, legend=True),
+                objects=chart_objects(labels=True, label_size=9, cat_title="Penetration", label_type="Category"),
                 title="Penetration vs loyalty by department — bubble = orders in department", bg=WHITE))
-    V.append(textbox("dside", 904, 442, 360, 232, [
-        [run("HOW TO READ IT", size="10pt", bold=True, color=EMERALD)],
-        [run("Top-right = anchor — protect availability at all costs.", size="10pt", color=INK)],
-        [run("Produce", size="10pt", bold=True, color=INK),
-         run("  74.9% of baskets · 65.0% reorder", size="10pt", color=INK)],
-        [run("Dairy eggs", size="10pt", bold=True, color=INK),
-         run("  67.7% · 67.0% — highest loyalty", size="10pt", color=INK)],
-        [run("Traffic, little loyalty: ", size="10pt", bold=True, color=ORANGE_DEEP),
-         run("pantry hits 34.8% of baskets but reorders at only 34.7% — judge it on basket attachment.", size="10pt", color=INK)],
-        [run("Bubble size = orders touching the department. Hover for exact values.", size="9pt", color=MUTED)],
-    ]))
-    V.append(insight("insDt", 16, 682, 1248, 38,
-                     "Anchors carry the store; traffic departments ride along. ",
-                     "Departments in the top-right are worth protecting from stockouts. High-penetration, "
-                     "low-reorder departments earn their keep through the rest of the basket — not their own repeat rate."))
-    V.append(textbox("nav", 16, 728, 1248, 28, [
-        [run("Page 2 →  baskets & lifecycle · bundle pairs · keep vs delist · when demand lands",
-             size="10pt", bold=True, color=EMERALD_DEEP)],
+    # Callouts label the three anchor/traffic departments (scatter data
+    # labels don't render in this Desktop build). Positions are mapped from
+    # the plot area: x 0-80% penetration, y 30-70% reorder.
+    for nm, cx, cy, txt in [
+        ("co1", 1040, 258, "produce · 74.9% / 65.0%"),
+        ("co2", 1000, 224, "dairy eggs · 67.7% / 67.0%"),
+        ("co3", 952, 408, "pantry · 34.8% / 34.7%"),
+    ]:
+        V.append(textbox(nm, cx, cy, 175, 18, [
+            [run(txt, size="9pt", bold=True, color=EMERALD_DEEP)],
+        ]))
+    V.append(textbox("take", 16, 522, 1248, 36, [
+        [run("9.1% of products account for 80% of order lines.",
+             size="13pt", bold=True, color=EMERALD_DEEP)],
     ]))
     return V
 
@@ -520,114 +598,151 @@ def page_overview():
 def page_actions():
     V = []
     V.append(header_band(
-        "BASKETS · BUNDLES · LISTINGS · TIMING",
-        "Baskets, bundles, listings & timing — what to do Monday morning"))
+        "CUSTOMER BEHAVIOUR",
+        "How do customers buy?"))
 
-    # Basket distribution
-    cat = col("Basket", "BasketSize", active=True)
-    V.append(vc("basket", 16, 72, 620, 170, "clusteredBarChart",
+    # Basket distribution (column chart)
+    cat = col("Basket", "Items in basket", active=True)
+    V.append(vc("basket", 16, 72, 616, 260, "clusteredColumnChart",
                 query_state={"Category": {"projections": [cat]},
                              "Y": {"projections": [meas("Basket", "Share of Orders", native="% of orders")]}},
                 sort=sort_def(field_of(cat), "Ascending"),
                 objects=chart_objects(fill=TEAL, labels=False, axis_size=8),
-                title="Items per basket — % of orders (40+ grouped) · 31% of orders have ≤5 items", bg=WHITE))
-    # Lifecycle combo: bars = avg basket, line = repeat share (JS chartLife)
+                title="Items per basket — % of orders (40+ grouped)", bg=WHITE))
+    # Lifecycle combo: bars = avg basket, line = repeat share (dual axis)
     catl = col("Lifecycle", "Tenure", active=True)
-    V.append(vc("lifeC", 648, 72, 616, 170, "lineClusteredColumnComboChart",
+    V.append(vc("lifeC", 644, 72, 620, 260, "lineClusteredColumnComboChart",
                 query_state={
                     "Category": {"projections": [catl]},
                     "Y": {"projections": [meas("Lifecycle", "Basket by Tenure", native="Avg basket", display="Avg basket (items)")]},
                     "Y2": {"projections": [meas("Lifecycle", "Repeat Share", native="Repeat share", display="Repeat share")]},
                 },
                 sort=sort_def(field_of(catl), "Ascending"),
-                objects=chart_objects(fill=EMERALD, labels=False, legend=True),
-                title="By tenure: basket flat vs repeat share steep — bars items/order · line % reordered", bg=WHITE))
-    V.append(insight("bnote", 16, 250, 1248, 34,
-                     "Basket size is flat: 10.08 items on order 1 → 10.15 by order 21+. ",
-                     "Repeat share climbs 0% → 79.2% (already 34.7% at orders 2–3). Loyal customers buy the "
-                     "same items again — habit plays (reorder shortcuts, reminders) are a hypothesis to test (part of the repeat-share rise is mechanical), not bigger baskets."))
-
-    # Affinity: lift bar chart + pair table (JS pair cards)
-    catp = col("Affinity", "PairShort", active=True)
+                objects=chart_objects(fill=EMERALD, labels=False, legend=True, extra={"lineStyles": [{"properties": {"smoothing": lit_bool(False), "strokeWidth": lit_d(3)}}]}),
+                title="By tenure — bars: items per order · line: repeat share", bg=WHITE))
+    # Bundle table (top 8 pairs from the top-120 affinity analysis)
     lift_meas = meas("Affinity", "Lift Value", native="Lift", display="Lift")
-    V.append(vc("affBar", 16, 292, 612, 205, "barChart",
-                query_state={"Category": {"projections": [catp]},
-                             "Y": {"projections": [lift_meas]}},
-                sort=sort_def(field_of(lift_meas), "Descending"),
-                objects=chart_objects(fill=EMERALD, labels=True, label_size=9, axis_size=8),
-                title="Strongest bundle candidates — lift vs chance (top 10)", bg=WHITE))
-    V.append(vc("affTab", 640, 292, 624, 205, "tableEx",
+    V.append(vc("affTab", 16, 344, 700, 238, "tableEx",
                 query_state={"Values": {"projections": [
-                    col("Affinity", "ProductA", native="Product A"),
-                    col("Affinity", "ProductB", native="Product B"),
-                    col("Affinity", "Department", native="Dept"),
-                    col("Affinity", "PairOrders", native="Baskets together"),
+                    col("Affinity", "Product A", native="Product A"),
+                    col("Affinity", "Product B", native="Product B"),
+                    col("Affinity", "Baskets together", native="Baskets together"),
                     col("Affinity", "Lift", native="Lift ×"),
                 ]}},
-                sort=sort_def(field_of(lift_meas), "Descending"),
+                sort=sort_def(field_of(col("Affinity", "Lift")), "Descending"),
                 objects={"grid": [{"properties": {"gridVertical": lit_bool(False), "rowPadding": lit_d(2)}}],
-                         "values": [{"properties": {"fontSize": lit_d(9)}}]},
-                title="Bundle pairs — lift = together vs chance (1.0× = independent)", bg=WHITE))
-    V.append(insight("anote", 16, 505, 1248, 32,
-                     "Berries at 23.1× lift; sparkling water clusters at 18.0×, 13.3×, 12.1×. ",
-                     "These are complete use-cases, not random pairs — whether bundling them grows baskets without "
-                     "discounting is untested (lift is correlation among the top 120 products only, not causation) — measure incremental baskets."))
+                         "values": [{"properties": {"fontSize": lit_d(10)}}]},
+                title="Strongest bundle pairs", bg=WHITE))
+    V.append(textbox("lcard", 728, 344, 536, 238, [
+        [run("How to read lift", size="12pt", bold=True, color=INK)],
+        [run("1.0× = bought together as often as chance would predict", size="10.5pt", color=INK)],
+        [run("Above 1.0× = bought together more often than chance", size="10.5pt", color=INK)],
+        [run("Example: frozen blueberries and strawberries, 23.1×", size="10.5pt", color=INK)],
+        [run("Next step: test the bundle and measure whether sales increase", size="10.5pt", bold=True, color=EMERALD_DEEP)],
+    ]))
+    V.append(textbox("affNote", 16, 590, 1248, 28, [
+        [run("Affinity covers the top 120 products only",
+             size="10pt", bold=True, color=EMERALD_DEEP)],
+    ]))
+    return V
 
-    # Keep vs delist tables (JS: product, department, reorder %, lines)
+
+def _heat_objects():
+    """Matrix formatting exactly as Desktop writes it (extracted from a
+    Desktop-saved file): FillRule gradient on values backColor + fontColor
+    (font mirrors cell colour so numbers blend in; values remain available
+    via the native hover tooltip), fit-to-content columns with per-hour
+    widths, and subtotals off."""
+    def _fill():
+        # Input is the gamma-scaled 'Orders Shade' measure (see Hours.tmdl):
+        # linear scaling crushes night-time differences (03:00 ~600 vs
+        # 00:00 ~2,500 both land within 4% of the gradient's low end).
+        return {"solid": {"color": {"expr": {"FillRule": {
+            "Input": {"SelectRef": {"ExpressionName": "Hours.Orders Shade"}},
+            "FillRule": {"linearGradient2": {
+                "min": {"color": {"Literal": {"Value": "'#9ED3B8'"}}},
+                "max": {"color": {"Literal": {"Value": "'#064E3B'"}}},
+                "nullColoringStrategy": {"strategy": {"Literal": {"Value": "'asZero'"}}},
+            }},
+        }}}}}
+    _sel = {"data": [{"dataViewWildcard": {"matchingOption": 1}}],
+            "metadata": "Hours.Orders Sum"}
+    _widths = [40, 40, 34, 34, 34, 34, 40, 40] + [49] * 12 + [40, 40, 40, 40]
+    _col_widths = [
+        {"properties": {"value": lit_d(w)},
+         "selector": {"data": [{"scopeId": {"Comparison": {
+             "ComparisonKind": 0,
+             "Left": {"Column": {"Expression": {"SourceRef": {"Entity": "Hours"}},
+                                 "Property": "Hour"}},
+             "Right": {"Literal": {"Value": f"{h}L"}}}}}]}}
+        for h, w in enumerate(_widths)
+    ]
+    _col_widths.append({"properties": {"value": lit_d(60)}, "selector": {"data": [
+        {"total": [{"Column": {"Expression": {"SourceRef": {"Entity": "Hours"}},
+                               "Property": "Hour"}}]}]}})
+    _col_widths.append({"properties": {"value": lit_d(83)},
+                        "selector": {"metadata": "Hours.Day"}})
+    return {
+        "grid": [{"properties": {"gridVertical": lit_bool(False),
+                                 "gridHorizontal": lit_bool(False)}}],
+        "values": [
+            {"properties": {"fontSize": lit_d(8)}},
+            {"properties": {"backColor": _fill()}, "selector": _sel},
+            {"properties": {"fontColor": _fill()}, "selector": _sel},
+        ],
+        "columnHeaders": [{"properties": {
+            "fontSize": lit_d(8), "autoExpand": lit_bool(False),
+            "columnAdjustment": lit_str("fitToContent"),
+            "defaultColumnWidth": lit_d(90)}}],
+        "columnTotal": [{"properties": {}}],
+        "rowTotal": [{"properties": {}}],
+        "subTotals": [{"properties": {"columnSubtotals": lit_bool(False),
+                                     "rowSubtotals": lit_bool(False)}}],
+        "columnWidth": _col_widths,
+    }
+
+
+def page_operations():
+    V = []
+    V.append(header_band(
+        "OPERATIONS",
+        "What should operations do?"))
+
     def product_table(name, x, entity, title, direction):
-        reorder = col(entity, "ReorderPct", native="Reorder %")
-        return vc(name, x, 545, 618, 165, "tableEx",
+        reorder = col(entity, "Reorder %", native="Reorder %")
+        return vc(name, x, 72, 616, 240, "tableEx",
                   query_state={"Values": {"projections": [
-                      col(entity, "ProductName", native="Product"),
+                      col(entity, "Product", native="Product"),
                       col(entity, "Department", native="Dept"),
                       reorder,
-                      col(entity, "Lines", native="Lines"),
+                      col(entity, "Order lines", native="Order lines"),
                   ]}},
                   sort=sort_def(field_of(reorder), direction),
                   objects={"grid": [{"properties": {"gridVertical": lit_bool(False), "rowPadding": lit_d(2)}}],
-                           "values": [{"properties": {"fontSize": lit_d(9)}}]},
+                           "values": [{"properties": {"fontSize": lit_d(10)}}]},
                   title=title, bg=WHITE)
 
     V.append(product_table("keep", 16, "KeepList",
                            "Sticky products — keep / protect", "Descending"))
-    V.append(product_table("list", 646, "ListCandidates",
-                           "Disappointing listings — review / delist", "Ascending"))
-    V.append(insight("lnote", 16, 718, 1248, 32,
-                     "Audit before delisting: ",
-                     "aluminum foil was bought 10,774 times yet reorders only 21.7% — long purchase cycle, pack size or quality, this data cannot separate them — (light brown sugar 27.6%, "
-                     "tomato ketchup 32.1%) — audit first, delist second. "
-                     "At the top end, banana (84.4% · 472K lines) and organic milks (85–86%) must never stock out.",
-                     tint=ORANGE_TINT))
-
-    # Day x hour grid (JS heatmap): pivotTable with a MEASURE in Values.
-    # Column-in-Values flattened this matrix in Desktop (verified live);
-    # the same column-vs-measure issue emptied the lift chart before its fix.
-    # No visual sortDefinition: row order comes from the model's
-    # Day sortByColumn: DayOrder (Mon first). Fallback if this still
-    # flattens: ranked bars over Slot (verified rendering, peak first).
-    V.append(vc("heat", 16, 758, 1248, 140, "pivotTable",
+    V.append(product_table("list", 644, "ListCandidates",
+                           "Review before delisting", "Ascending"))
+    # Day x hour grid: pivotTable with a MEASURE in Values (column-in-Values
+    # flattened it live in Desktop). No visual sort (model Day sortByColumn).
+    # Column and row totals off. Cell colours are added in Desktop; its
+    # saved conditional-formatting schema is baked back in here once applied.
+    V.append(vc("heat", 16, 324, 1248, 360, "pivotTable",
                 query_state={
                     "Rows": {"projections": [col("Hours", "Day", active=True)]},
                     "Columns": {"projections": [col("Hours", "Hour", native="Hour")]},
                     "Values": {"projections": [meas("Hours", "Orders Sum", native="Orders")]},
+                    "Tooltips": {"projections": [meas("Hours", "Orders Sum", native="Orders"),
+                                                  meas("Hours", "Orders Shade", native="Orders Shade")]},
                 },
-                # NOTE: cell conditional formatting still TODO - Desktop rejects
-                # it in visualContainerObjects and silently ignores it under
-                # objects (both verified live). Apply via GUI once, save, then
-                # copy Desktop's exact schema back in here.
-                objects={"grid": [{"properties": {"gridVertical": lit_bool(False),
-                                                   "gridHorizontal": lit_bool(False)}}]},
+                objects=_heat_objects(),
                 title="Orders by day × hour — baskets per slot · peak Sun 10:00 (52,999)",
                 bg=WHITE))
-    V.append(insight("onote", 16, 906, 1248, 32,
-                     "Staff to the weekend curve: ",
-                     "Sunday 10:00 peaks at 52,999 orders (assuming dow 0 = Saturday; verify before rostering to it) and 10:00 is the busiest hour overall (271,885/week). "
-                     "Sat–Sun carry ~557K orders each — shift picker capacity to 08:00–16:00 weekends, not flat rosters."))
-    V.append(textbox("foot", 16, 944, 1248, 24, [
-        [run("Method & caveats:  ", size="9pt", bold=True, color=INK),
-         run("DuckDB · 32.4M-row order_lines · penetration = % baskets containing dept · reorder = % lines re-bought · "
-             "affinity = top-120 products in 1,000+ baskets. US Instacart data, no prices/margins — weight by margin before delisting.",
-             size="9pt", color=MUTED)],
+    V.append(textbox("dnote", 16, 696, 1248, 28, [
+        [run("Day names assume 0 = Saturday.", size="10pt", bold=True, color=EMERALD_DEEP)],
     ]))
     return V
 
@@ -664,10 +779,12 @@ def main():
           "Departments (+LoyaltyBand), Hours (+DayOrder)")
     patch_tmdls()
     build_theme()
-    write_page("Overview", "1 · Demand & loyalty", 1280, 768, page_overview())
-    write_page("Actions", "2 · Bundles, listings & timing", 1280, 970, page_actions())
+    write_page("Overview", "What drives demand?", 1280, 640, page_overview())
+    write_page("Actions", "How do customers buy?", 1280, 640, page_actions())
+    write_page("Operations", "What should operations do?", 1280, 768, page_operations())
     pages_json = PAGES / "pages.json"
     pj = json.loads(pages_json.read_text(encoding="utf-8"))
+    pj["pageOrder"] = ["Overview", "Actions", "Operations"]
     pj["activePageName"] = "Overview"
     pages_json.write_text(json.dumps(pj, indent=2), encoding="utf-8")
     print("done — open the .pbip in Power BI Desktop and press Refresh once.")

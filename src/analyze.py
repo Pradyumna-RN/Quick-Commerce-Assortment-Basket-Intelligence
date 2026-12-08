@@ -78,8 +78,9 @@ def export_powerbi(results: dict[str, pd.DataFrame],
     }]).to_csv(out_dir / "KPIs.csv", index=False)
 
     basket = results["basket"].rename(columns={
-        "basket_size": "BasketSize", "pct_orders": "PctOrders"})
-    basket[["BasketSize", "orders", "PctOrders"]] \
+        "pct_orders": "PctOrders"})
+    basket[["basket_size", "orders", "PctOrders"]] \
+        .rename(columns={"basket_size": "Items in basket"}) \
         .rename(columns={"orders": "Orders"}) \
         .to_csv(out_dir / "Basket.csv", index=False)
 
@@ -102,8 +103,8 @@ def export_powerbi(results: dict[str, pd.DataFrame],
         .to_csv(out_dir / "Departments.csv", index=False)
 
     results["pareto_curve"][["pct_products", "pct_volume"]] \
-        .rename(columns={"pct_products": "PctProducts",
-                         "pct_volume": "PctVolume"}) \
+        .rename(columns={"pct_products": "% of products",
+                         "pct_volume": "Cumulative demand %"}) \
         .to_csv(out_dir / "ParetoCurve.csv", index=False)
 
     pd.DataFrame([
@@ -112,18 +113,22 @@ def export_powerbi(results: dict[str, pd.DataFrame],
         {"Segment": "Long tail", "Products": int(pareto["long_tail_products"])},
     ]).to_csv(out_dir / "Concentration.csv", index=False)
 
-    affinity = results["affinity"].head(10).copy()
+    affinity = results["affinity"].head(8).copy()
     affinity["Rank"] = range(1, len(affinity) + 1)
+    affinity["PairName"] = [
+        a + " + " + b
+        for a, b in zip(affinity["product_a"], affinity["product_b"])
+    ]
     affinity["PairShort"] = [
         " ".join(a.split()[:2]) + " + " + " ".join(b.split()[:2])
         for a, b in zip(affinity["product_a"], affinity["product_b"])
     ]
     affinity.rename(columns={
-        "product_a": "ProductA", "product_b": "ProductB",
-        "department": "Department", "pair_orders": "PairOrders",
+        "product_a": "Product A", "product_b": "Product B",
+        "department": "Department", "pair_orders": "Baskets together",
         "support_pct": "SupportPct", "lift": "Lift",
-    })[["Rank", "ProductA", "ProductB", "Department", "PairOrders",
-        "SupportPct", "Lift", "PairShort"]] \
+    })[["Rank", "Product A", "Product B", "Department", "Baskets together",
+        "SupportPct", "Lift", "PairShort", "PairName"]] \
         .to_csv(out_dir / "Affinity.csv", index=False)
 
     lifecycle = results["lifecycle"].rename(columns={
@@ -160,14 +165,14 @@ def export_powerbi(results: dict[str, pd.DataFrame],
 
     def product_table(df: pd.DataFrame) -> pd.DataFrame:
         return df.rename(columns={
-            "product_name": "ProductName", "reorder_pct": "ReorderPct"})[
-            ["department", "ProductName", "lines", "ReorderPct"]] \
-            .rename(columns={"department": "Department", "lines": "Lines"})
+            "product_name": "Product", "reorder_pct": "Reorder %"})[
+            ["department", "Product", "lines", "Reorder %"]] \
+            .rename(columns={"department": "Department", "lines": "Order lines"})
 
-    product_table(top_reorder).to_csv(out_dir / "KeepList.csv", index=False)
+    product_table(top_reorder.head(6)).to_csv(out_dir / "KeepList.csv", index=False)
     # Power BI list is worst-first (dashboard payload keeps descending order).
     bottom_asc = bottom_reorder.sort_values("reorder_pct", ascending=True)
-    product_table(bottom_asc).to_csv(out_dir / "ListCandidates.csv", index=False)
+    product_table(bottom_asc.head(6)).to_csv(out_dir / "ListCandidates.csv", index=False)
 
 
 def main() -> None:
