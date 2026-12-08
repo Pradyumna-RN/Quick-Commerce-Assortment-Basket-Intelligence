@@ -27,7 +27,7 @@
                     }
                   },
                   {
-                    "value": "These are complete use-cases, not random pairs — bundle them to grow baskets without discounting is untested (lift is correlation among the top 120 products only, not causation) — measure incremental baskets.",
+                    "value": "These are complete use-cases, not random pairs — whether bundling them grows baskets without discounting is untested (lift is correlation among the top 120 products only, not causation) — measure incremental baskets.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#24352C"

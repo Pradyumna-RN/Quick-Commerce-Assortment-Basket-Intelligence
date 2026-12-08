@@ -570,7 +570,7 @@ def page_actions():
                 title="Bundle pairs — lift = together vs chance (1.0× = independent)", bg=WHITE))
     V.append(insight("anote", 16, 505, 1248, 32,
                      "Berries at 23.1× lift; sparkling water clusters at 18.0×, 13.3×, 12.1×. ",
-                     "These are complete use-cases, not random pairs — bundle them to grow baskets without "
+                     "These are complete use-cases, not random pairs — whether bundling them grows baskets without "
                      "discounting is untested (lift is correlation among the top 120 products only, not causation) — measure incremental baskets."))
 
     # Keep vs delist tables (JS: product, department, reorder %, lines)
@@ -595,7 +595,7 @@ def page_actions():
     V.append(insight("lnote", 16, 718, 1248, 32,
                      "Audit before delisting: ",
                      "aluminum foil was bought 10,774 times yet reorders only 21.7% — long purchase cycle, pack size or quality, this data cannot separate them — (light brown sugar 27.6%, "
-                     "tomato ketchup 32.1%) — a pack-size / quality problem first, a delist second. "
+                     "tomato ketchup 32.1%) — audit first, delist second. "
                      "At the top end, banana (84.4% · 472K lines) and organic milks (85–86%) must never stock out.",
                      tint=ORANGE_TINT))
 
