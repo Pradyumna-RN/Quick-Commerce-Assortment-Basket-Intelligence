@@ -6,21 +6,19 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation PBI_QueryOrder = ["KPIs","Concentration","ParetoCurve","Basket","Departments","Affinity","Lifecycle","Hours","HourTotals","KeepList","ListCandidates","DataFolder"]
+annotation PBI_QueryOrder = ["KPIs","ParetoCurve","Basket","Departments","Affinity","Lifecycle","Hours","KeepList","ListCandidates","DataFolder"]
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode"]
 
 ref table KPIs
-ref table Concentration
 ref table ParetoCurve
 ref table Basket
 ref table Departments
 ref table Affinity
 ref table Lifecycle
 ref table Hours
-ref table HourTotals
 ref table KeepList
 ref table ListCandidates
 

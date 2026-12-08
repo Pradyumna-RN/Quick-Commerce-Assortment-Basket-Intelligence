@@ -89,28 +89,12 @@ def export_powerbi(results: dict[str, pd.DataFrame],
                          "pct_volume": "Cumulative demand %"}) \
         .to_csv(out_dir / "ParetoCurve.csv", index=False)
 
-    pd.DataFrame([
-        {"Segment": "Core SKUs (80% of demand)",
-         "Products": int(pareto["products_for_80pct"])},
-        {"Segment": "Long tail", "Products": int(pareto["long_tail_products"])},
-    ]).to_csv(out_dir / "Concentration.csv", index=False)
-
     affinity = results["affinity"].head(8).copy()
-    affinity["Rank"] = range(1, len(affinity) + 1)
-    affinity["PairName"] = [
-        a + " + " + b
-        for a, b in zip(affinity["product_a"], affinity["product_b"])
-    ]
-    affinity["PairShort"] = [
-        " ".join(a.split()[:2]) + " + " + " ".join(b.split()[:2])
-        for a, b in zip(affinity["product_a"], affinity["product_b"])
-    ]
     affinity.rename(columns={
         "product_a": "Product A", "product_b": "Product B",
         "department": "Department", "pair_orders": "Baskets together",
         "support_pct": "SupportPct", "lift": "Lift",
-    })[["Rank", "Product A", "Product B", "Department", "Baskets together",
-        "SupportPct", "Lift", "PairShort", "PairName"]] \
+    })[["Product A", "Product B", "Baskets together", "Lift"]] \
         .to_csv(out_dir / "Affinity.csv", index=False)
 
     lifecycle = results["lifecycle"].rename(columns={

@@ -227,13 +227,9 @@ def enrich_csvs():
     out = DATA / "Affinity.csv"
     with out.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["Rank", "Product A", "Product B", "Department", "Baskets together",
-                    "SupportPct", "Lift", "PairShort", "PairName"])
-        for i, r in enumerate(rows, 1):
-            a, b = r["product_a"], r["product_b"]
-            short = " ".join(a.split()[:2]) + " + " + " ".join(b.split()[:2])
-            w.writerow([i, a, b, r["department"], r["pair_orders"], r["support_pct"], r["lift"], short,
-                        a + " + " + b])
+        w.writerow(["Product A", "Product B", "Baskets together", "Lift"])
+        for r in rows:
+            w.writerow([r["product_a"], r["product_b"], r["pair_orders"], r["lift"]])
 
     # Departments: add LoyaltyBand at the JS colour threshold (reorder >= 50%)
     dep = DATA / "Departments.csv"
@@ -324,37 +320,30 @@ def patch_tmdls():
         return txt
 
     def affinity(txt):
+        # Trim to the columns the report uses (Product A/B, Baskets together,
+        # Lift + Lift Value measure); drop Rank/Department/SupportPct/
+        # PairShort/PairName from older extracts.
+        txt = re.sub(r"\tcolumn (?:Rank|Department|SupportPct|PairShort|PairName)\n(?:\t\t[^\n]*\n)+(?:\n?)",
+                     "", txt)
         if "Lift Value" not in txt:
-            anchor = "\tcolumn Rank"
+            anchor = "\tpartition Affinity = m"
             assert anchor in txt
             block = (f"\tmeasure 'Lift Value' = MAX(Affinity[Lift])\n"
-                     f"\t\tformatString: 0.00\n"
+                     f"\t\tformatString: 0.0\n"
                      f"\t\tlineageTag: {uuid.uuid4()}\n\n")
             txt = txt.replace(anchor, block + anchor, 1)
-        # PairName is a sourced column (CSV), not a DAX calculated column:
-        # Desktop rejects the TMDL 'expression' property in this build.
-        txt = add_column(txt, "Affinity", "PairName",
-                         col_block("PairName", "string"))
-        if '"PairName", type text' not in txt:
-            txt = txt.replace('{"PairShort", type text}}',
-                              '{"PairShort", type text}, {"PairName", type text}}', 1)
         txt = txt.replace("measure 'Lift Value' = MAX(Affinity[Lift])\n\t\tformatString: 0.00",
                           "measure 'Lift Value' = MAX(Affinity[Lift])\n\t\tformatString: 0.0")
-        txt = add_column(txt, "Affinity", "Department",
-                         col_block("Department", "string"))
-        # Renamed to 'Baskets together' by affinity_rename; don't re-add it.
-        if "Baskets together" not in txt:
+        # Ensure the four used columns exist (fresh files from the original
+        # extract already have Product A/B + Lift; Baskets together comes via
+        # PairOrders -> affinity_rename on the next pass if needed).
+        if "Baskets together" not in txt and "PairOrders" not in txt:
             txt = add_column(txt, "Affinity", "PairOrders",
                              col_block("PairOrders", "int64", fmt="#,0"))
-        txt = add_column(txt, "Affinity", "SupportPct",
-                         col_block("SupportPct", "double", fmt="0.000"))
-        txt = add_column(txt, "Affinity", "PairShort",
-                         col_block("PairShort", "string"))
-        if '"Department", type text' not in txt:
-            txt = txt.replace('{"Lift", type number}}',
-                              '{"Lift", type number}, {"Department", type text}, '
-                              '{"PairOrders", Int64.Type}, {"SupportPct", type number}, '
-                              '{"PairShort", type text}}', 1)
+        # Typed list is exactly the trimmed CSV header set.
+        txt = re.sub(r"Typed = Table\.TransformColumnTypes\(Promoted, \{.*?\}\}\)",
+                     'Typed = Table.TransformColumnTypes(Promoted, {{"Product A", type text}, {"Product B", type text}, {"Lift", type number}, {"Baskets together", Int64.Type}})',
+                     txt, count=1, flags=re.S)
         return txt
 
     def departments(txt):
