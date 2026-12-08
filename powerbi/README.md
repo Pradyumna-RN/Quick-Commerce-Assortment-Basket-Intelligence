@@ -5,6 +5,12 @@ A two-page Power BI (`.pbip`) mirror of the JavaScript dashboard in
 "popping" theme. Same story, same numbers, same insights — native Power BI
 visuals instead of Chart.js.
 
+## Preview
+
+![Power BI page 1 — demand and loyalty](../assets/dashboard-powerbi-1.png)
+
+![Power BI page 2 — bundles, listings and timing](../assets/dashboard-powerbi-2.png)
+
 ## Open it
 
 1. Open `Quick-Commerce-Assortment/Quick-Commerce-Assortment.pbip` in Power BI Desktop.
