@@ -5,8 +5,7 @@ Run:  python src/build.py   (once)
       python src/analyze.py
 
 Writes data/processed/*.csv and the Power BI extracts under
-powerbi/Quick-Commerce-Assortment/data/ (see export_powerbi below;
-powerbi/build_dashboard.py then rebuilds the report definition from them).
+powerbi/Quick-Commerce-Assortment/data/ (see export_powerbi below).
 """
 from __future__ import annotations
 
@@ -42,8 +41,7 @@ def export_powerbi(results: dict[str, pd.DataFrame],
     Column names/order match powerbi/Quick-Commerce-Assortment/data/*.csv
     (the semantic model's partitions read them by header). Derived columns
     (LoyaltyBand, PairShort, DayOrder, Slot, SlotOrder) are computed here so
-    the extracts are complete without powerbi/build_dashboard.py, which
-    recomputes the same values idempotently when rebuilding the report.
+    the extracts are complete on their own.
     """
     out_dir.mkdir(parents=True, exist_ok=True)
     k = results["kpis"].iloc[0]

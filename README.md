@@ -121,7 +121,6 @@ pip install -r requirements.txt
 python src/download_data.py          # ~700 MB, once
 python src/build.py                  # ~10 s
 python src/analyze.py                # also writes the CSV extracts under powerbi/Quick-Commerce-Assortment/data/
-python powerbi/build_dashboard.py    # optional: rebuild the Power BI report definition
 # open powerbi/Quick-Commerce-Assortment/Quick-Commerce-Assortment.pbip in Power BI Desktop (see powerbi/README.md)
 ```
 
