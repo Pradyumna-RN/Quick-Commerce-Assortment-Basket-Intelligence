@@ -4,5 +4,23 @@
   "displayName": "What should operations do?",
   "displayOption": "FitToPage",
   "height": 768,
-  "width": 1280
+  "width": 1280,
+  "objects": {
+    "filterCard": [
+      {
+        "properties": {
+          "textSize": {
+            "expr": {
+              "Literal": {
+                "Value": "10L"
+              }
+            }
+          }
+        },
+        "selector": {
+          "id": "Available"
+        }
+      }
+    ]
+  }
 }

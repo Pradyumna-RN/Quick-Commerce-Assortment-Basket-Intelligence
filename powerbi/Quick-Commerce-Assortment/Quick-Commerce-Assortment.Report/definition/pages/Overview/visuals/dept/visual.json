@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "dept",
   "position": {
-    "x": 644,
-    "y": 170,
+    "x": 644.18787526081951,
+    "y": 169.76792380519794,
     "z": 0,
-    "height": 340,
-    "width": 620,
+    "height": 394.18716554768559,
+    "width": 619.769201288839,
     "tabOrder": 0
   },
   "visual": {
@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Departments"
+                    }
+                  },
+                  "Property": "Dept Orders"
+                }
+              },
+              "queryRef": "Departments.Dept Orders",
+              "nativeQueryRef": "Dept Orders"
+            }
+          ]
+        },
         "X": {
           "projections": [
             {
@@ -46,7 +64,8 @@
                 }
               },
               "queryRef": "Departments.Penetration",
-              "nativeQueryRef": "Penetration"
+              "nativeQueryRef": "Penetration",
+              "active": true
             }
           ]
         },
@@ -67,98 +86,17 @@
               "nativeQueryRef": "Repeat Rate"
             }
           ]
-        },
-        "Size": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Departments"
-                    }
-                  },
-                  "Property": "Dept Orders"
-                }
-              },
-              "queryRef": "Departments.Dept Orders",
-              "nativeQueryRef": "Dept Orders"
-            }
-          ]
         }
       }
     },
     "objects": {
-      "labels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            },
-            "labelType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Category'"
-                }
-              }
-            }
-          }
-        }
-      ],
       "categoryAxis": [
         {
           "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
                   "Value": "true"
-                }
-              }
-            },
-            "axisTitleText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Penetration'"
                 }
               }
             }
@@ -167,22 +105,16 @@
       ],
       "valueAxis": [
         {
+          "properties": {}
+        }
+      ],
+      "categoryLabels": [
+        {
           "properties": {
-            "labelFontSize": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
+                  "Value": "true"
                 }
               }
             }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "hdr",
   "position": {
-    "x": 16,
-    "y": 10,
-    "z": 0,
-    "height": 54,
-    "width": 1248,
-    "tabOrder": 0
+    "x": 16.279115981320349,
+    "y": 10.465145987991653,
+    "z": 3000,
+    "height": 53.488523938624006,
+    "width": 616.28081929284178,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "textbox",
@@ -21,16 +21,16 @@
                   {
                     "value": "QUICK-COMMERCE ASSORTMENT   ",
                     "textStyle": {
-                      "fontSize": "9pt",
                       "fontWeight": "bold",
-                      "color": "#0B7A55"
+                      "fontSize": "9pt",
+                      "color": "#0b7a55"
                     }
                   },
                   {
                     "value": "CUSTOMER BEHAVIOUR",
                     "textStyle": {
                       "fontSize": "9pt",
-                      "color": "#5B6B62"
+                      "color": "#5b6b62"
                     }
                   }
                 ]
@@ -40,9 +40,9 @@
                   {
                     "value": "How do customers buy?",
                     "textStyle": {
-                      "fontSize": "17pt",
                       "fontWeight": "bold",
-                      "color": "#12211A"
+                      "fontSize": "17pt",
+                      "color": "#12211a"
                     }
                   }
                 ]

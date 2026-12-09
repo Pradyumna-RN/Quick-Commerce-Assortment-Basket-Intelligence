@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "take",
   "position": {
-    "x": 16,
-    "y": 522,
-    "z": 0,
+    "x": 8.1395579906601743,
+    "y": 581.39699933286965,
+    "z": 8000,
     "height": 36,
     "width": 1248,
-    "tabOrder": 0
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,11 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "9.1% of products account for 80% of order lines.",
+                    "value": "  9.1% of products account for 80% of order lines.",
                     "textStyle": {
-                      "fontSize": "13pt",
                       "fontWeight": "bold",
-                      "color": "#0B3D2E"
+                      "fontSize": "13pt",
+                      "color": "#0b3d2e"
                     }
                   }
                 ]

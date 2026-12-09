@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "pareto",
   "position": {
-    "x": 16,
-    "y": 170,
-    "z": 0,
-    "height": 340,
-    "width": 616,
-    "tabOrder": 0
+    "x": 16.279115981320349,
+    "y": 169.76792380519794,
+    "z": 7000,
+    "height": 394.18716554768559,
+    "width": 616.28081929284178,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "lineChart",
@@ -121,50 +121,12 @@
       ],
       "categoryAxis": [
         {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
+          "properties": {}
         }
       ],
       "valueAxis": [
         {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
+          "properties": {}
         }
       ]
     },

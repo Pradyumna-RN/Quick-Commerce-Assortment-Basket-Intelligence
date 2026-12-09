@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "list",
   "position": {
     "x": 644,
     "y": 72,
-    "z": 0,
+    "z": 4000,
     "height": 240,
     "width": 616,
-    "tabOrder": 0
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "tableEx",
@@ -69,7 +69,8 @@
                 }
               },
               "queryRef": "ListCandidates.Order lines",
-              "nativeQueryRef": "Order lines"
+              "nativeQueryRef": "Order lines",
+              "format": "#,0"
             }
           ]
         }
@@ -84,13 +85,12 @@
                     "Entity": "ListCandidates"
                   }
                 },
-                "Property": "Reorder %"
+                "Property": "Product"
               }
             },
             "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -121,6 +121,19 @@
               "expr": {
                 "Literal": {
                   "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
                 }
               }
             }
@@ -200,5 +213,65 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "04f6be4a7246f6953dfa",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ListCandidates"
+              }
+            },
+            "Property": "Product"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "da3d1d5bbbb7c82cae90",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ListCandidates"
+              }
+            },
+            "Property": "Department"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "bedde7b9f30c52316f5a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ListCandidates"
+              }
+            },
+            "Property": "Reorder %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "85c6f25fa25b0224a997",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ListCandidates"
+              }
+            },
+            "Property": "Order lines"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

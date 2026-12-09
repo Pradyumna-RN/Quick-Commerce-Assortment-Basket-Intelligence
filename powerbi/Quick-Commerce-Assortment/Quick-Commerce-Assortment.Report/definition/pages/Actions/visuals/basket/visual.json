@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "basket",
   "position": {
     "x": 16,
     "y": 72,
-    "z": 0,
+    "z": 2000,
     "height": 260,
     "width": 616,
-    "tabOrder": 0
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -29,6 +29,24 @@
               "queryRef": "Basket.Items in basket",
               "nativeQueryRef": "Items in basket",
               "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Basket"
+                    }
+                  },
+                  "Property": "Share of Orders"
+                }
+              },
+              "queryRef": "Basket.Share of Orders",
+              "nativeQueryRef": "% of orders"
             }
           ]
         },
@@ -55,16 +73,16 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Measure": {
                 "Expression": {
                   "SourceRef": {
                     "Entity": "Basket"
                   }
                 },
-                "Property": "Items in basket"
+                "Property": "Share of Orders"
               }
             },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
         ],
         "isDefaultSort": true
@@ -121,50 +139,12 @@
       ],
       "categoryAxis": [
         {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "8D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
+          "properties": {}
         }
       ],
       "valueAxis": [
         {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "8D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
+          "properties": {}
         }
       ]
     },

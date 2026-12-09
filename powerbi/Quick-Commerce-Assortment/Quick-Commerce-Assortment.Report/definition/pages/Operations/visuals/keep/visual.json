@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "keep",
   "position": {
     "x": 16,
     "y": 72,
-    "z": 0,
+    "z": 3000,
     "height": 240,
     "width": 616,
-    "tabOrder": 0
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "tableEx",
@@ -69,7 +69,8 @@
                 }
               },
               "queryRef": "KeepList.Order lines",
-              "nativeQueryRef": "Order lines"
+              "nativeQueryRef": "Order lines",
+              "format": "#,0"
             }
           ]
         }
@@ -124,6 +125,49 @@
                 }
               }
             }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KeepList.Order lines"
           }
         }
       ]

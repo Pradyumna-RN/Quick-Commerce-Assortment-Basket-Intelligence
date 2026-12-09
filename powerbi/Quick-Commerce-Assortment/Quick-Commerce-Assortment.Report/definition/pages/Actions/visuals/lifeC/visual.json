@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "lifeC",
   "position": {
-    "x": 644,
-    "y": 72,
-    "z": 0,
-    "height": 260,
-    "width": 620,
-    "tabOrder": 0
+    "x": 644.18787526081951,
+    "y": 10.465145987991653,
+    "z": 5000,
+    "height": 322.09393763040976,
+    "width": 619.769201288839,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "lineClusteredColumnComboChart",
@@ -141,50 +141,12 @@
       ],
       "categoryAxis": [
         {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
+          "properties": {}
         }
       ],
       "valueAxis": [
         {
-          "properties": {
-            "labelFontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "9D"
-                }
-              }
-            },
-            "labelFontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5B6B62'"
-                    }
-                  }
-                }
-              }
-            }
-          }
+          "properties": {}
         }
       ],
       "legend": [
@@ -217,13 +179,6 @@
       "lineStyles": [
         {
           "properties": {
-            "smoothing": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
             "strokeWidth": {
               "expr": {
                 "Literal": {

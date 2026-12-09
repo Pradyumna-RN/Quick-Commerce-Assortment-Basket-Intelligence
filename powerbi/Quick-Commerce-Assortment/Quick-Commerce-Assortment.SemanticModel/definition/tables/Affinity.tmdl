@@ -37,7 +37,6 @@ table Affinity
 
 		annotation SummarizationSetBy = Automatic
 
-
 	partition Affinity = m
 		mode: import
 		source =

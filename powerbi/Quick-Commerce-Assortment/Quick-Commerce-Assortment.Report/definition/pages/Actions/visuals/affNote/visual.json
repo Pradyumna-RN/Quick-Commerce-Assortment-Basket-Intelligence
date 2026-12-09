@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "affNote",
   "position": {
     "x": 16,
@@ -21,9 +21,9 @@
                   {
                     "value": "Affinity covers the top 120 products only",
                     "textStyle": {
-                      "fontSize": "10pt",
                       "fontWeight": "bold",
-                      "color": "#0B3D2E"
+                      "fontSize": "10pt",
+                      "color": "#0b3d2e"
                     }
                   }
                 ]

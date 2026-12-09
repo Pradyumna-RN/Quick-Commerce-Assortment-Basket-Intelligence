@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "lcard",
   "position": {
     "x": 728,
     "y": 344,
-    "z": 0,
+    "z": 4000,
     "height": 238,
     "width": 536,
-    "tabOrder": 0
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,56 +19,87 @@
               {
                 "textRuns": [
                   {
-                    "value": "How to read lift",
+                    "value": "  How to read lift",
                     "textStyle": {
+                      "fontWeight": "bold",
                       "fontSize": "12pt",
+                      "color": "#12211a"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "  1.0× = bought together as often as chance would predict",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#12211a"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ],
+                "indent": 1
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "  Above 1.0× = bought together more often than chance",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#12211a"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "  "
+                  }
+                ],
+                "indent": 1
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "  Example: frozen blueberries and strawberries, 23.1×",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#12211a"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ],
+                "indent": 1
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "  Next step: test the bundle and measure whether sales increase",
+                    "textStyle": {
                       "fontWeight": "bold",
-                      "color": "#12211A"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "1.0× = bought together as often as chance would predict",
-                    "textStyle": {
                       "fontSize": "10.5pt",
-                      "color": "#12211A"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Above 1.0× = bought together more often than chance",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#12211A"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Example: frozen blueberries and strawberries, 23.1×",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#12211A"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Next step: test the bundle and measure whether sales increase",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "fontWeight": "bold",
-                      "color": "#0B3D2E"
+                      "color": "#0b3d2e"
                     }
                   }
                 ]
