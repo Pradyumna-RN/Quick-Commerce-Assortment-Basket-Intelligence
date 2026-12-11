@@ -10,3 +10,5 @@ data/raw/
 **/localSettings.json
 **/editorSettings.json
 **/diagramLayout.json
+.DS_Store
+Thumbs.db

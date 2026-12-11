@@ -8,6 +8,7 @@ Run:  python src/build.py
 """
 from __future__ import annotations
 
+import os
 import pathlib
 import time
 
@@ -19,6 +20,7 @@ DB = ROOT / "data" / "instacart.duckdb"
 
 
 def main() -> None:
+    os.chdir(ROOT)  # 00_build.sql uses paths relative to the repo root
     DB.parent.mkdir(parents=True, exist_ok=True)
     DB.unlink(missing_ok=True)
     con = duckdb.connect(str(DB))
